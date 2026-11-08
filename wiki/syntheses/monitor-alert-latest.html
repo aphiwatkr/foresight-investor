@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Monitor Alert — 2026-11-06 — Foresight Investor</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2316233B'/%3E%3Cpath d='M8 22 L14 14 L19 18 L25 9' stroke='%23F3F4F6' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='9' r='2.6' fill='%239A5B00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F4F6; --surface:#FFFFFF; --ink:#16233B; --ink-2:#5A6472; --ink-3:#8A93A0;
+  --rule:#D8DCE2; --rule-2:#B9BFC8; --link:#1F4E8C; --link-hov:#0F2F5C;
+  --ok:#1A7F4B; --warn:#9A5B00; --bad:#B3261E; --wash:#E9ECEF; --wash-navy:#EEF1F6;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:"Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+     font-size:15.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--link-hov);text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){
+  .topstrip,.rail,.crumb{animation:none}
+}
+
+/* ── chrome ─────────────────────────────────────────────────────────────── */
+.topstrip{position:fixed;top:0;left:0;right:0;height:52px;z-index:40;display:flex;align-items:center;
+  gap:14px;padding:0 16px;background:var(--surface);border-bottom:1px solid var(--rule)}
+.brand{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink);white-space:nowrap}
+.brand:hover{text-decoration:none;color:var(--ink)}
+.brand .bmark{color:var(--link)}
+.crumb{font-size:12.5px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  flex:1;min-width:0}
+.crumb a{color:var(--ink-3)}
+.searchbox{position:relative;width:min(320px,34vw)}
+.searchbox input{width:100%;height:32px;padding:0 30px 0 30px;font:inherit;font-size:13.5px;color:var(--ink);
+  background:var(--paper);border:1px solid var(--rule);border-radius:3px}
+.searchbox input:focus{outline:2px solid var(--link);outline-offset:-1px;background:var(--surface)}
+.searchbox .sicon{position:absolute;left:9px;top:7px;color:var(--ink-3);font-size:13px;pointer-events:none}
+.searchbox kbd{position:absolute;right:7px;top:7px;font:600 10.5px var(--sans);color:var(--ink-3);
+  border:1px solid var(--rule);border-radius:3px;padding:1px 5px;background:var(--surface)}
+.sresults{position:fixed;top:56px;right:12px;width:min(440px,92vw);max-height:70vh;overflow:auto;
+  background:var(--surface);border:1px solid var(--rule-2);border-radius:4px;box-shadow:0 10px 28px rgba(22,35,59,.14);
+  display:none;z-index:60}
+.sresults.open{display:block}
+.sr-group{font:600 11px var(--sans);letter-spacing:.04em;color:var(--ink-3);padding:9px 14px 3px;
+  border-top:1px solid var(--rule)}
+.sr-group:first-child{border-top:none}
+.sr-item{display:block;padding:7px 14px;border-top:1px solid var(--wash)}
+.sr-item:first-child{border-top:none}
+.sr-item:hover,.sr-item.sel{background:var(--wash-navy)}
+.sr-item b{font-weight:600}
+.sr-item .sr-meta{font-size:11.5px;color:var(--ink-3)}
+.sr-item .sr-sum{font-size:12.5px;color:var(--ink-2);margin-top:1px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sr-empty{padding:16px 14px;color:var(--ink-2);font-size:13.5px}
+.rail-toggle{display:none;background:none;border:1px solid var(--rule);border-radius:3px;
+  font-size:15px;line-height:1;padding:5px 9px;color:var(--ink-2);cursor:pointer}
+
+.rail{position:fixed;top:52px;bottom:0;left:0;width:242px;overflow-y:auto;z-index:30;
+  background:var(--surface);border-right:1px solid var(--rule);padding:10px 0 40px;
+  scrollbar-width:thin}
+.rail section{margin:2px 0 14px}
+.rail h3{font:600 11px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);
+  margin:10px 16px 4px}
+.rail a{display:flex;justify-content:space-between;gap:8px;align-items:baseline;
+  padding:4px 16px 4px 18px;font-size:13.2px;color:var(--ink-2);border-left:2px solid transparent}
+.rail a:hover{color:var(--ink);background:var(--wash-navy);text-decoration:none}
+.rail a.active{color:var(--ink);font-weight:600;border-left-color:var(--link);background:var(--wash-navy)}
+.rail a small{font-size:10.5px;color:var(--ink-3);font-weight:400}
+.rail details{margin:0}
+.rail summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;
+  padding:4px 16px 4px 18px;font-size:13.2px;color:var(--ink-2)}
+.rail summary:hover{color:var(--ink);background:var(--wash-navy)}
+.rail summary .n{font-size:10.5px;color:var(--ink-3)}
+.rail details[open] summary{color:var(--ink);font-weight:600}
+.rail details a{padding-left:28px}
+
+.page{margin:52px 0 0 242px;min-height:calc(100vh - 52px)}
+.pwrap{max-width:960px;padding:30px 34px 90px}
+.pwrap.wide{max-width:1180px}
+
+
+/* ── content ────────────────────────────────────────────────────────────── */
+h1{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.22;margin:0 0 6px;
+   letter-spacing:-.01em}
+.docmeta{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:0 0 26px;
+  font-size:12px;color:var(--ink-3)}
+.stamp{display:inline-block;border:1px solid var(--rule-2);border-radius:3px;padding:1.5px 8px;
+  font-size:11.5px;color:var(--ink-2);background:var(--surface)}
+h2{font-family:var(--serif);font-weight:600;font-size:21px;margin:34px 0 10px;padding-top:14px;
+   border-top:1px solid var(--rule)}
+h3{font-size:16px;font-weight:600;margin:22px 0 8px}
+p{margin:.65em 0;max-width:76ch}
+li{max-width:76ch}
+code{background:var(--wash);padding:2px 5px;border-radius:3px;font-size:.86em;
+     font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace}
+pre{background:var(--wash);padding:14px 16px;border:1px solid var(--rule);border-radius:4px;
+    overflow-x:auto;font-size:13px}
+pre code{background:none;padding:0}
+blockquote{border-left:3px solid var(--rule-2);margin:1.1em 0;padding:4px 16px;color:var(--ink-2)}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:13.5px;
+      font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--ink-2);border-bottom:1px solid var(--rule-2);background:var(--surface)}
+tbody tr:hover{background:var(--wash-navy)}
+.fm{border:1px solid var(--rule);border-left:3px solid var(--rule-2);background:var(--surface);
+    border-radius:3px;padding:8px 12px;font-size:11.5px;color:var(--ink-3);margin:0 0 22px;
+    font-family:ui-monospace,Menlo,monospace;white-space:pre-wrap;max-width:76ch}
+.toc{border:1px solid var(--rule);border-radius:3px;background:var(--surface);padding:12px 18px;
+     margin:0 0 26px;font-size:13px}
+.toc a{display:block;padding:2px 0}
+hr{border:none;border-top:1px solid var(--rule);margin:2.2em 0}
+img{max-width:100%}
+
+/* Obsidian vernacular: resolved wiki-links keep their brackets */
+p a, li a, td a, .sr-item b a{white-space:nowrap}
+.wikilink::before{content:"[[ ";color:var(--ink-3)}
+.wikilink::after{content:" ]]";color:var(--ink-3)}
+
+/* console */
+.stategrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:6px 0 8px;
+  border:1px solid var(--rule-2);border-radius:4px;overflow:hidden;background:var(--surface)}
+.statecell{padding:14px 16px;border-right:1px solid var(--rule)}
+.statecell:last-child{border-right:none}
+@media (max-width:1080px){
+  .stategrid{grid-template-columns:1fr 1fr}
+  .statecell:nth-child(n+3){border-top:1px solid var(--rule)}
+  .statecell:nth-child(2n){border-right:none}
+}
+.statecell .k{font-size:12px;color:var(--ink-2);margin-bottom:6px}
+.statecell .v{font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.15;
+  font-variant-numeric:tabular-nums}
+.statecell .s{font-size:11.5px;color:var(--ink-3);margin-top:4px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dot.ok{background:var(--ok)}.dot.warn{background:var(--warn)}.dot.bad{background:var(--bad)}
+.dot.off{background:var(--ink-3)}
+.modgroup{margin:26px 0 0}
+.modgroup h2{margin-top:0}
+.modgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0;
+  border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.mod{display:block;background:var(--surface);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:13px 16px 12px;min-height:88px}
+.mod:hover{background:var(--wash-navy);text-decoration:none}
+.mod b{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:14.5px;color:var(--ink)}
+.mod b .arr{color:var(--ink-3);font-weight:400}
+.mod span{display:block;font-size:12.5px;color:var(--ink-2);margin-top:3px;line-height:1.45}
+.chain td:first-child{white-space:nowrap;font-weight:600}
+.chain td{font-size:13px}
+.chain code{font-size:11.5px}
+.foot{margin-top:46px;padding-top:14px;border-top:1px solid var(--rule);
+  font-size:12px;color:var(--ink-3);max-width:76ch}
+
+/* portal button injected into the app dashboards */
+.portal-home{position:fixed;left:12px;bottom:12px;z-index:99;width:38px;height:38px;display:flex;
+  align-items:center;justify-content:center;background:var(--surface);color:var(--ink);
+  border:1px solid var(--rule-2);border-radius:4px;box-shadow:0 4px 14px rgba(22,35,59,.16);
+  font-size:17px;text-decoration:none}
+.portal-home:hover{background:var(--wash-navy);text-decoration:none;color:var(--ink)}
+
+@media (max-width:1080px){
+  .rail{transform:translateX(-100%);transition:transform .18s ease;width:262px}
+  .rail.open{transform:none;box-shadow:8px 0 24px rgba(22,35,59,.12)}
+  .page{margin-left:0}
+  .rail-toggle{display:block}
+  .crumb{display:none}
+  .searchbox{margin-left:auto}
+  .pwrap{padding:22px 18px 80px}
+}</style>
+</head>
+<body data-depth="../../">
+<div class="topstrip">
+  <button class="rail-toggle" id="railtoggle" aria-label="Toggle module map">☰</button>
+  <a class="brand" href="../../index.html"><span class="bmark">◼</span> Foresight Investor</a>
+  <div class="crumb"><a href="../../index.html">Console</a> › Signal Monitor Alert — 2026-11-06</div>
+  <div class="searchbox">
+    <span class="sicon">⌕</span>
+    <input id="sbox" type="search" placeholder="Search the vault…" autocomplete="off" aria-label="Search the vault">
+    <kbd>⌘K</kbd>
+  </div>
+</div>
+<nav class="rail" id="rail" aria-label="Module map">
+<section>
+<h3>Today</h3>
+<div style="font-size:10.5px;color:var(--ink-3);margin:-2px 16px 4px 18px">live surfaces</div>
+<a href="../../index.html" title="Home — live state, module map, search">Console</a>
+<a href="../../analyst-workbench.html" title="11 tabs: ratings, allocator, review">Analyst Workbench</a>
+<a href="../../outlook-dashboard.html" title="Market outlook, themes, indicators">Outlook Dashboard</a>
+<a href="../../quant-desk.html" title="QAE factor engine + today&#x27;s book">Quant Desk</a>
+<a href="../../continuous-research.html" title="Recommendations + alerts feed">Continuous Research</a>
+<a href="../../ic-report.html" title="Fund-grade top-10 write-ups">IC Report</a>
+<a href="../../architecture-diagram.html" title="One-page block diagram">System Diagram</a>
+</section>
+<section>
+<h3>Research desk</h3>
+<div style="font-size:10.5px;color:var(--ink-3);margin:-2px 16px 4px 18px">decisions & syntheses</div>
+<a href="ic-book-2026-10-05.html" title="Ranked sleeve with EV math">IC Book — Top 10</a>
+<a href="q4-action-plan-2026-10-11.html" title="The current operating plan">Q4 Action Plan</a>
+<a href="decision-register.html" title="Sized actions per ticker">Decision Register</a>
+<a href="prediction-ledger.html" title="Dated, falsifiable calls">Prediction Ledger</a>
+<a href="track-record.html" title="Scored outcomes + calibration">Track Record</a>
+<a href="trend-radar.html" title="Themes × conviction × stage">Trend Radar</a>
+<a href="watchlist.html" title="Entry triggers + invalidations">Watchlist</a>
+<a href="signal-monitor.html" title="Sensor thresholds, weekly">Signal Monitor</a>
+<a href="regime-monitor.html" title="Cycle-act verdict">Regime Monitor</a>
+</section>
+<section>
+<h3>Knowledge base</h3>
+<div style="font-size:10.5px;color:var(--ink-3);margin:-2px 16px 4px 18px">reference</div>
+<a href="instrument-universe.html" title="Master table, ~347 instruments">Instrument Universe</a>
+<a href="../concepts/foresight-factor-model.html" title="6-factor rating engine">Foresight Factor Model</a>
+<a href="../concepts/mdaem-framework-v4.html" title="10 gates → 10 dims → sizing">MDAEM v4</a>
+<a href="strategy-sleeves.html" title="4 sleeves + entry/exit rules">Strategy Sleeves</a>
+<a href="portfolio-blueprint.html" title="Caps + construction">Portfolio Blueprint</a>
+<a href="theme-linkage-map.html" title="Cross-theme dependencies">Theme Linkage Map</a>
+<a href="macro-regime.html" title="Rates / cycle overlay">Macro Regime</a>
+</section>
+<section>
+<h3>Engines</h3>
+<div style="font-size:10.5px;color:var(--ink-3);margin:-2px 16px 4px 18px">quant layers</div>
+<a href="../concepts/quant-alpha-methodology.html" title="Cross-sectional alpha spec">QAE v1 Methodology</a>
+<a href="backtest-results-2026-07-18.html" title="5y walk-forward, 4 sleeves">Backtest Results</a>
+<a href="hundred-x-hunt-framework.html" title="Rubric: Gate 0 + 5 pillars">100x Hunt — Framework</a>
+<a href="hundredx-anatomy-2026-10-29.html" title="22 winners × SEC data + replay">100x Anatomy</a>
+<a href="security-sourcing-pipeline.html" title="Screen → memo → decision">Sourcing Pipeline</a>
+</section>
+<section>
+<h3>System</h3>
+<div style="font-size:10.5px;color:var(--ink-3);margin:-2px 16px 4px 18px">how it runs</div>
+<a href="../../ARCHITECTURE.html" title="System map + change protocol">Architecture</a>
+<a href="../../AGENTS.html" title="Schema, ops, guardrails">Operations Manual</a>
+<a href="../../CADENCE.html" title="The staleness contract">Cadence</a>
+<a href="../../SYSTEM-RESEARCH-LOG.html" title="Dated system findings">System Research Log</a>
+<a href="../../home.html" title="The original orientation page">Start Here</a>
+<a href="../../catalog.html" title="index.md — all pages, one line each">Vault Catalog</a>
+<a href="../../hotcache.html" title="Operator state summary">Hotcache</a>
+</section>
+<section><details open>
+<summary>Themes <span class='n'>31</span></summary>
+<details><summary>M1 · Compute &amp; AI stack <span class='n'>5</span></summary>
+<a href="../concepts/ai-infrastructure.html">AI Infrastructure</a>
+<a href="../concepts/semiconductors.html">Semiconductors</a>
+<a href="../concepts/ai-software-agents.html">AI Software &amp; Agents</a>
+<a href="../concepts/networking-optical.html">Networking &amp; Optical (AI-cluster interconnect)</a>
+<a href="../concepts/cybersecurity.html">Cybersecurity</a>
+</details>
+<details><summary>M2 · Energy, power &amp; materials <span class='n'>6</span></summary>
+<a href="../concepts/power-grid-electrification.html">Power Grid &amp; Electrification</a>
+<a href="../concepts/nuclear-uranium.html">Nuclear &amp; Uranium</a>
+<a href="../concepts/renewables-storage.html">Renewables &amp; Storage</a>
+<a href="../concepts/natural-gas-lng.html">Natural Gas &amp; LNG</a>
+<a href="../concepts/data-center-cooling.html">Data-Center Cooling</a>
+<a href="../concepts/critical-minerals.html">Critical Minerals</a>
+</details>
+<details><summary>M3 · Reindustrialization &amp; defense <span class='n'>5</span></summary>
+<a href="../concepts/defense-security.html">Defense &amp; Security</a>
+<a href="../concepts/infrastructure-capex.html">Infrastructure &amp; Capex Super-Cycle</a>
+<a href="../concepts/automation-robotics.html">Automation &amp; Robotics</a>
+<a href="../concepts/humanoid-robotics.html">Humanoid Robotics &amp; Physical AI</a>
+<a href="../concepts/reshoring-supply-chain.html">Reshoring &amp; Supply-Chain Reconfiguration</a>
+</details>
+<details><summary>M4 · Health &amp; demographics <span class='n'>4</span></summary>
+<a href="../concepts/glp1-obesity-metabolic.html">GLP-1 / Obesity / Metabolic</a>
+<a href="../concepts/medtech-devices.html">MedTech &amp; Devices</a>
+<a href="../concepts/biotech-genomics.html">Biotech &amp; Genomics</a>
+<a href="../concepts/healthcare-aging-services.html">Healthcare &amp; Aging / Services</a>
+</details>
+<details><summary>M5 · Financial transformation <span class='n'>2</span></summary>
+<a href="../concepts/fintech-payments.html">Fintech &amp; Payments</a>
+<a href="../concepts/tokenization-digital-assets.html">Tokenization &amp; Digital Assets</a>
+</details>
+<details><summary>M6 · Geographies <span class='n'>5</span></summary>
+<a href="../concepts/india-em-growth.html">India &amp; EM Growth</a>
+<a href="../concepts/japan-corporate-reform.html">Japan Corporate Reform</a>
+<a href="../concepts/us-megacap-quality.html">US Megacap Quality</a>
+<a href="../concepts/asean-thailand.html">ASEAN &amp; Thailand</a>
+<a href="../concepts/china-contrarian.html">China Contrarian</a>
+</details>
+<details><summary>M7 · Cross-cutting &amp; real assets <span class='n'>4</span></summary>
+<a href="../concepts/water-resource-scarcity.html">Water &amp; Resource Scarcity</a>
+<a href="../concepts/commodities-gold-real-assets.html">Commodities, Gold &amp; Real Assets</a>
+<a href="../concepts/space-economy.html">Space Economy</a>
+<a href="../concepts/quantum-computing.html">Quantum Computing</a>
+</details>
+</details></section>
+</nav>
+<main class="page"><div class="pwrap">
+<div class="docmeta"><span class="stamp">synthesis</span><span class="stamp">dated 2026-11-06</span><span class="stamp">investing</span><span class="stamp">monitor</span><span class="stamp">alerts</span><span class="stamp">signals</span><span class="stamp">site rebuilt 2026-11-08</span></div>
+<h1 id="signal-monitor-alert-2026-11-06">Signal Monitor Alert — 2026-11-06</h1>
+<blockquote>
+<p><strong>Continuous monitoring output.</strong> Auto-generated by comparing the latest signal snapshot against the previous run. Review high-severity alerts first.</p>
+</blockquote>
+<p><strong>As-of:</strong> 2026-11-06 · <strong>Previous:</strong> 2026-10-30 · <strong>Threshold:</strong> 15% percentile move</p>
+<h2 id="summary">Summary</h2>
+<p><strong>536 alerts</strong> — 🔴 255 high · 🟡 281 medium · 🟢 0 low</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top-decile entries</td>
+<td style="text-align: right;">78</td>
+</tr>
+<tr>
+<td>Top-decile exits</td>
+<td style="text-align: right;">83</td>
+</tr>
+<tr>
+<td>Significant moves</td>
+<td style="text-align: right;">373</td>
+</tr>
+<tr>
+<td>Tier changes</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="high-severity-255">🔴 HIGH Severity (255)</h2>
+<ul>
+<li><strong>USDTHB=X</strong> — USDTHB=X entered top decile in macro sleeve (65% → 95%)</li>
+<li><strong>AUDUSD=X</strong> — AUDUSD=X entered top decile in macro sleeve (49% → 97%)</li>
+<li><strong>XYZ</strong> — XYZ entered top decile in value sleeve (83% → 97%)</li>
+<li><strong>RSP</strong> — RSP entered top decile in macro sleeve (71% → 97%)</li>
+<li><strong>VOO</strong> — VOO entered top decile in macro sleeve (66% → 96%)</li>
+<li><strong>REET</strong> — REET entered top decile in macro sleeve (48% → 96%)</li>
+<li><strong>SMIN</strong> — SMIN entered top decile in contrarian sleeve (74% → 96%)</li>
+<li><strong>SPY</strong> — SPY entered top decile in macro sleeve (65% → 96%)</li>
+<li><strong>FXE</strong> — FXE entered top decile in macro sleeve (42% → 99%)</li>
+<li><strong>IGF</strong> — IGF entered top decile in macro sleeve (49% → 96%)</li>
+<li><strong>BEN</strong> — BEN entered top decile in value sleeve (89% → 98%)</li>
+<li><strong>GBPUSD=X</strong> — GBPUSD=X entered top decile in macro sleeve (52% → 99%)</li>
+<li><strong>EURUSD=X</strong> — EURUSD=X entered top decile in macro sleeve (43% → 98%)</li>
+<li><strong>CPN.BK</strong> — CPN.BK entered top decile in value sleeve (89% → 95%)</li>
+<li><strong>V</strong> — V entered top decile in mom sleeve (89% → 96%)</li>
+<li><strong>MDT</strong> — MDT entered top decile in mom sleeve (88% → 97%)</li>
+<li><strong>MDT</strong> — MDT entered top decile in value sleeve (90% → 96%)</li>
+<li><strong>USDCAD=X</strong> — USDCAD=X entered top decile in macro sleeve (60% → 98%)</li>
+<li><strong>SGOV</strong> — SGOV entered top decile in macro sleeve (58% → 100%)</li>
+<li><strong>UUP</strong> — UUP entered top decile in macro sleeve (66% → 98%)</li>
+<li><strong>USDINR=X</strong> — USDINR=X entered top decile in macro sleeve (57% → 99%)</li>
+<li><strong>BIL</strong> — BIL entered top decile in macro sleeve (57% → 100%)</li>
+<li><strong>QUAL</strong> — QUAL entered top decile in macro sleeve (69% → 97%)</li>
+<li><strong>USDJPY=X</strong> — USDJPY=X entered top decile in macro sleeve (55% → 98%)</li>
+<li><strong>SONY</strong> — SONY entered top decile in mom sleeve (88% → 96%)</li>
+<li><strong>NEM</strong> — NEM entered top decile in longterm sleeve (90% → 96%)</li>
+<li><strong>VLTO</strong> — VLTO entered top decile in mom sleeve (90% → 98%)</li>
+<li><strong>EW</strong> — EW entered top decile in mom sleeve (76% → 95%)</li>
+<li><strong>MCK</strong> — MCK entered top decile in mom sleeve (89% → 99%)</li>
+<li><strong>USDTHB=X</strong> — USDTHB=X dropped out of top decile in contrarian sleeve (98% → 79%)</li>
+<li><strong>BZ=F</strong> — BZ=F dropped out of top decile in contrarian sleeve (96% → 79%)</li>
+<li><strong>SEZL</strong> — SEZL dropped out of top decile in macro sleeve (95% → 14%)</li>
+<li><strong>MRVL</strong> — MRVL dropped out of top decile in longterm sleeve (96% → 80%)</li>
+<li><strong>WCLD</strong> — WCLD dropped out of top decile in macro sleeve (96% → 28%)</li>
+<li><strong>FCG</strong> — FCG dropped out of top decile in contrarian sleeve (99% → 79%)</li>
+<li><strong>OKTA</strong> — OKTA dropped out of top decile in macro sleeve (100% → 3%)</li>
+<li><strong>DELL</strong> — DELL dropped out of top decile in mom sleeve (97% → 57%)</li>
+<li><strong>DELL</strong> — DELL dropped out of top decile in macro sleeve (98% → 15%)</li>
+<li><strong>ARKG</strong> — ARKG dropped out of top decile in macro sleeve (96% → 16%)</li>
+<li><strong>ECO</strong> — ECO dropped out of top decile in macro sleeve (99% → 46%)</li>
+<li><strong>PTTEP.BK</strong> — PTTEP.BK dropped out of top decile in value sleeve (99% → 88%)</li>
+<li><strong>CRWD</strong> — CRWD dropped out of top decile in macro sleeve (100% → 23%)</li>
+<li><strong>BUG</strong> — BUG dropped out of top decile in macro sleeve (98% → 39%)</li>
+<li><strong>S</strong> — S dropped out of top decile in mom sleeve (96% → 85%)</li>
+<li><strong>S</strong> — S dropped out of top decile in macro sleeve (97% → 8%)</li>
+<li><strong>BIL</strong> — BIL dropped out of top decile in contrarian sleeve (99% → 79%)</li>
+<li><strong>HACK</strong> — HACK dropped out of top decile in mom sleeve (95% → 82%)</li>
+<li><strong>HACK</strong> — HACK dropped out of top decile in macro sleeve (95% → 57%)</li>
+<li><strong>LNG</strong> — LNG dropped out of top decile in value sleeve (96% → 73%)</li>
+<li><strong>ILMN</strong> — ILMN dropped out of top decile in macro sleeve (97% → 11%)</li>
+<li><strong>DDOG</strong> — DDOG dropped out of top decile in macro sleeve (96% → 19%)</li>
+<li><strong>ZS</strong> — ZS dropped out of top decile in mom sleeve (99% → 90%)</li>
+<li><strong>ZS</strong> — ZS dropped out of top decile in macro sleeve (97% → 12%)</li>
+<li><strong>PANW</strong> — PANW dropped out of top decile in mom sleeve (98% → 87%)</li>
+<li><strong>PANW</strong> — PANW dropped out of top decile in macro sleeve (99% → 28%)</li>
+<li><strong>SNOW</strong> — SNOW dropped out of top decile in macro sleeve (99% → 16%)</li>
+<li><strong>DBC</strong> — DBC dropped out of top decile in contrarian sleeve (96% → 79%)</li>
+<li><strong>MLPX</strong> — MLPX dropped out of top decile in contrarian sleeve (98% → 79%)</li>
+<li><strong>FRO</strong> — FRO dropped out of top decile in mom sleeve (99% → 0%)</li>
+<li><strong>FRO</strong> — FRO dropped out of top decile in value sleeve (98% → 0%)</li>
+<li><strong>FRO</strong> — FRO dropped out of top decile in quality sleeve (96% → 0%)</li>
+<li><strong>FRO</strong> — FRO dropped out of top decile in macro sleeve (98% → 0%)</li>
+<li><strong>FRO</strong> — FRO dropped out of top decile in longterm sleeve (99% → 0%)</li>
+<li><strong>PSX</strong> — PSX dropped out of top decile in value sleeve (97% → 82%)</li>
+<li><strong>PSX</strong> — PSX dropped out of top decile in macro sleeve (96% → 66%)</li>
+<li><strong>PDBC</strong> — PDBC dropped out of top decile in contrarian sleeve (96% → 79%)</li>
+<li><strong>HPE</strong> — HPE dropped out of top decile in mom sleeve (98% → 80%)</li>
+<li><strong>HPE</strong> — HPE dropped out of top decile in macro sleeve (98% → 23%)</li>
+<li><strong>OKTA</strong> — OKTA ▼ macro: 100% → 3% (-97%)</li>
+<li><strong>S</strong> — S ▼ macro: 97% → 8% (-90%)</li>
+<li><strong>ILMN</strong> — ILMN ▼ macro: 97% → 11% (-86%)</li>
+<li><strong>ZS</strong> — ZS ▼ macro: 97% → 12% (-85%)</li>
+<li><strong>DELL</strong> — DELL ▼ macro: 98% → 15% (-84%)</li>
+<li><strong>SNOW</strong> — SNOW ▼ macro: 99% → 16% (-84%)</li>
+<li><strong>SEZL</strong> — SEZL ▼ macro: 95% → 14% (-82%)</li>
+<li><strong>ARKG</strong> — ARKG ▼ macro: 96% → 16% (-80%)</li>
+<li><strong>CRWD</strong> — CRWD ▼ macro: 100% → 23% (-77%)</li>
+<li><strong>DDOG</strong> — DDOG ▼ macro: 96% → 19% (-77%)</li>
+<li><strong>HPE</strong> — HPE ▼ macro: 98% → 23% (-75%)</li>
+<li><strong>SWKS</strong> — SWKS ▼ macro: 92% → 19% (-74%)</li>
+<li><strong>MU</strong> — MU ▼ macro: 95% → 23% (-72%)</li>
+<li><strong>PANW</strong> — PANW ▼ macro: 99% → 28% (-71%)</li>
+<li><strong>SMCI</strong> — SMCI ▼ macro: 76% → 6% (-70%)</li>
+<li><strong>AMD</strong> — AMD ▼ macro: 93% → 24% (-69%)</li>
+<li><strong>MRVL</strong> — MRVL ▼ macro: 78% → 10% (-68%)</li>
+<li><strong>WCLD</strong> — WCLD ▼ macro: 96% → 28% (-67%)</li>
+<li><strong>FTNT</strong> — FTNT ▼ macro: 94% → 27% (-67%)</li>
+<li><strong>VG</strong> — VG ▼ macro: 82% → 15% (-67%)</li>
+<li><strong>CNC</strong> — CNC ▼ macro: 91% → 25% (-66%)</li>
+<li><strong>CRM</strong> — CRM ▼ macro: 86% → 20% (-66%)</li>
+<li><strong>DDOG</strong> — DDOG ▼ mom: 91% → 28% (-63%)</li>
+<li><strong>ASHR</strong> — ASHR ▲ macro: 26% → 88% (+62%)</li>
+<li><strong>GPN</strong> — GPN ▼ macro: 93% → 32% (-61%)</li>
+<li><strong>NET</strong> — NET ▼ macro: 87% → 26% (-61%)</li>
+<li><strong>PYPL</strong> — PYPL ▼ macro: 79% → 18% (-60%)</li>
+<li><strong>DXCM</strong> — DXCM ▼ macro: 87% → 27% (-60%)</li>
+<li><strong>AFRM</strong> — AFRM ▼ macro: 75% → 15% (-60%)</li>
+<li><strong>BUG</strong> — BUG ▼ macro: 98% → 39% (-59%)</li>
+<li><strong>PLTR</strong> — PLTR ▼ macro: 89% → 31% (-58%)</li>
+<li><strong>VNQI</strong> — VNQI ▲ macro: 34% → 92% (+58%)</li>
+<li><strong>FXE</strong> — FXE ▲ macro: 42% → 99% (+56%)</li>
+<li><strong>EWM</strong> — EWM ▲ macro: 39% → 95% (+56%)</li>
+<li><strong>EURUSD=X</strong> — EURUSD=X ▲ macro: 43% → 98% (+55%)</li>
+<li><strong>MU</strong> — MU ▼ mom: 94% → 38% (-55%)</li>
+<li><strong>REGN</strong> — REGN ▼ macro: 92% → 38% (-55%)</li>
+<li><strong>BZ=F</strong> — BZ=F ▼ macro: 83% → 30% (-53%)</li>
+<li><strong>XYZ</strong> — XYZ ▼ macro: 70% → 17% (-53%)</li>
+<li><strong>ECO</strong> — ECO ▼ macro: 99% → 46% (-53%)</li>
+<li><strong>000660.KS</strong> — 000660.KS ▼ macro: 64% → 11% (-52%)</li>
+<li><strong>MCHI</strong> — MCHI ▲ macro: 27% → 79% (+52%)</li>
+<li><strong>GC=F</strong> — GC=F ▲ macro: 23% → 75% (+52%)</li>
+<li><strong>VNM</strong> — VNM ▲ macro: 32% → 83% (+51%)</li>
+<li><strong>HIMS</strong> — HIMS ▼ macro: 58% → 7% (-51%)</li>
+<li><strong>ADC</strong> — ADC ▲ macro: 32% → 83% (+51%)</li>
+<li><strong>O</strong> — O ▲ macro: 36% → 87% (+51%)</li>
+<li><strong>2318.HK</strong> — 2318.HK ▲ macro: 22% → 73% (+50%)</li>
+<li><strong>NOW</strong> — NOW ▼ macro: 62% → 12% (-50%)</li>
+<li><strong>LIT</strong> — LIT ▲ macro: 13% → 63% (+50%)</li>
+<li><strong>IRWD</strong> — IRWD ▲ mom: 17% → 66% (+49%)</li>
+<li><strong>6324.T</strong> — 6324.T ▼ macro: 68% → 20% (-48%)</li>
+<li><strong>MRVL</strong> — MRVL ▼ mom: 69% → 20% (-48%)</li>
+<li><strong>ROP</strong> — ROP ▼ macro: 93% → 44% (-48%)</li>
+<li><strong>CHKP</strong> — CHKP ▼ macro: 86% → 38% (-48%)</li>
+<li><strong>CL=F</strong> — CL=F ▼ macro: 76% → 28% (-48%)</li>
+<li><strong>AUDUSD=X</strong> — AUDUSD=X ▲ macro: 49% → 97% (+48%)</li>
+<li><strong>GBPUSD=X</strong> — GBPUSD=X ▲ macro: 52% → 99% (+48%)</li>
+<li><strong>RIO</strong> — RIO ▲ macro: 23% → 71% (+48%)</li>
+<li><strong>IGF</strong> — IGF ▲ macro: 49% → 96% (+47%)</li>
+<li><strong>REET</strong> — REET ▲ macro: 48% → 96% (+47%)</li>
+<li><strong>XLI</strong> — XLI ▲ macro: 45% → 92% (+47%)</li>
+<li><strong>FXI</strong> — FXI ▲ macro: 34% → 80% (+46%)</li>
+<li><strong>ADVANC.BK</strong> — ADVANC.BK ▲ macro: 47% → 93% (+46%)</li>
+<li><strong>6324.T</strong> — 6324.T ▼ mom: 68% → 22% (-46%)</li>
+<li><strong>PLD</strong> — PLD ▲ macro: 36% → 81% (+45%)</li>
+<li><strong>ICLN</strong> — ICLN ▲ macro: 15% → 60% (+45%)</li>
+<li><strong>BOTZ</strong> — BOTZ ▲ macro: 25% → 70% (+45%)</li>
+<li><strong>CGW</strong> — CGW ▲ macro: 49% → 95% (+45%)</li>
+<li><strong>TT</strong> — TT ▲ macro: 27% → 72% (+45%)</li>
+<li><strong>IAU</strong> — IAU ▲ macro: 24% → 68% (+45%)</li>
+<li><strong>GLD</strong> — GLD ▲ macro: 24% → 68% (+45%)</li>
+<li><strong>PAVE</strong> — PAVE ▲ macro: 42% → 86% (+45%)</li>
+<li><strong>EPI</strong> — EPI ▲ macro: 41% → 85% (+44%)</li>
+<li><strong>SMCI</strong> — SMCI ▼ mom: 80% → 36% (-44%)</li>
+<li><strong>NEE</strong> — NEE ▲ macro: 35% → 78% (+44%)</li>
+<li><strong>FTNT</strong> — FTNT ▼ mom: 85% → 41% (-44%)</li>
+<li><strong>PPA</strong> — PPA ▲ macro: 40% → 84% (+43%)</li>
+<li><strong>USO</strong> — USO ▼ macro: 92% → 48% (-44%)</li>
+<li><strong>EPHE</strong> — EPHE ▲ macro: 34% → 78% (+43%)</li>
+<li><strong>WIT</strong> — WIT ▼ macro: 69% → 26% (-43%)</li>
+<li><strong>CIEN</strong> — CIEN ▼ longterm: 78% → 35% (-43%)</li>
+<li><strong>IYR</strong> — IYR ▲ macro: 51% → 93% (+43%)</li>
+<li><strong>USDJPY=X</strong> — USDJPY=X ▲ macro: 55% → 98% (+43%)</li>
+<li><strong>WMB</strong> — WMB ▼ mom: 71% → 29% (-42%)</li>
+<li><strong>SGOV</strong> — SGOV ▲ macro: 58% → 100% (+42%)</li>
+<li><strong>USDINR=X</strong> — USDINR=X ▲ macro: 57% → 99% (+42%)</li>
+<li><strong>BIL</strong> — BIL ▲ macro: 57% → 100% (+42%)</li>
+<li><strong>GOOGL</strong> — GOOGL ▲ macro: 15% → 56% (+42%)</li>
+<li><strong>VNQ</strong> — VNQ ▲ macro: 53% → 94% (+41%)</li>
+<li><strong>ITA</strong> — ITA ▲ macro: 39% → 80% (+41%)</li>
+<li><strong>RELIANCE.NS</strong> — RELIANCE.NS ▲ macro: 23% → 63% (+41%)</li>
+<li><strong>BTC-USD</strong> — BTC-USD ▼ macro: 83% → 42% (-40%)</li>
+<li><strong>ECO</strong> — ECO ▼ contrarian: 87% → 46% (-40%)</li>
+<li><strong>GRID</strong> — GRID ▲ macro: 30% → 70% (+40%)</li>
+<li><strong>DELL</strong> — DELL ▼ mom: 97% → 57% (-40%)</li>
+<li><strong>SCC.BK</strong> — SCC.BK ▼ macro: 80% → 40% (-40%)</li>
+<li><strong>INDA</strong> — INDA ▲ macro: 45% → 84% (+39%)</li>
+<li><strong>USDCAD=X</strong> — USDCAD=X ▲ macro: 60% → 98% (+38%)</li>
+<li><strong>HDFCBANK.NS</strong> — HDFCBANK.NS ▲ macro: 29% → 67% (+38%)</li>
+<li><strong>HACK</strong> — HACK ▼ macro: 95% → 57% (-38%)</li>
+<li><strong>ASEA</strong> — ASEA ▲ macro: 56% → 94% (+38%)</li>
+<li><strong>1299.HK</strong> — 1299.HK ▲ macro: 36% → 74% (+38%)</li>
+<li><strong>LNG</strong> — LNG ▼ contrarian: 88% → 50% (-37%)</li>
+<li><strong>CQQQ</strong> — CQQQ ▲ macro: 14% → 50% (+37%)</li>
+<li><strong>SHLD</strong> — SHLD ▲ macro: 39% → 76% (+37%)</li>
+<li><strong>NTLA</strong> — NTLA ▼ macro: 40% → 4% (-35%)</li>
+<li><strong>INDY</strong> — INDY ▲ macro: 46% → 81% (+35%)</li>
+<li><strong>VG</strong> — VG ▼ mom: 86% → 52% (-35%)</li>
+<li><strong>000660.KS</strong> — 000660.KS ▼ mom: 63% → 28% (-34%)</li>
+<li><strong>ROBO</strong> — ROBO ▲ macro: 35% → 70% (+34%)</li>
+<li><strong>KWEB</strong> — KWEB ▲ macro: 18% → 52% (+34%)</li>
+<li><strong>HDB</strong> — HDB ▲ mom: 28% → 62% (+34%)</li>
+<li><strong>THD</strong> — THD ▲ macro: 47% → 82% (+34%)</li>
+<li><strong>CIBR</strong> — CIBR ▼ macro: 94% → 60% (-34%)</li>
+<li><strong>HDFCBANK.NS</strong> — HDFCBANK.NS ▲ mom: 28% → 62% (+33%)</li>
+<li><strong>UNH</strong> — UNH ▼ macro: 77% → 44% (-33%)</li>
+<li><strong>HUMN</strong> — HUMN ▲ macro: 20% → 53% (+33%)</li>
+<li><strong>REMX</strong> — REMX ▲ macro: 2% → 35% (+33%)</li>
+<li><strong>PSX</strong> — PSX ▼ contrarian: 85% → 52% (-33%)</li>
+<li><strong>SNDK</strong> — SNDK ▼ macro: 38% → 6% (-32%)</li>
+<li><strong>PTTEP.BK</strong> — PTTEP.BK ▼ contrarian: 90% → 58% (-32%)</li>
+<li><strong>ARKX</strong> — ARKX ▲ macro: 33% → 65% (+32%)</li>
+<li><strong>URI</strong> — URI ▼ macro: 88% → 56% (-32%)</li>
+<li><strong>UUP</strong> — UUP ▲ macro: 66% → 98% (+32%)</li>
+<li><strong>USDCNH=X</strong> — USDCNH=X ▼ macro: 60% → 29% (-32%)</li>
+<li><strong>AMD</strong> — AMD ▼ mom: 85% → 54% (-31%)</li>
+<li><strong>KOID</strong> — KOID ▲ macro: 32% → 63% (+31%)</li>
+<li><strong>SYK</strong> — SYK ▲ mom: 37% → 68% (+31%)</li>
+<li><strong>IRWD</strong> — IRWD ▲ value: 61% → 92% (+31%)</li>
+<li><strong>LNG</strong> — LNG ▼ macro: 91% → 60% (-31%)</li>
+<li><strong>USDTHB=X</strong> — USDTHB=X ▲ macro: 65% → 95% (+30%)</li>
+<li><strong>VOO</strong> — VOO ▲ macro: 66% → 96% (+30%)</li>
+<li><strong>SPY</strong> — SPY ▲ macro: 65% → 96% (+30%)</li>
+<li><strong>XYZ</strong> — XYZ ▲ contrarian: 60% → 90% (+30%)</li>
+<li><strong>PSX</strong> — PSX ▼ macro: 96% → 66% (-30%)</li>
+<li><strong>FIW</strong> — FIW ▲ mom: 52% → 82% (+30%)</li>
+<li><strong>DLR</strong> — DLR ▲ macro: 41% → 72% (+30%)</li>
+<li><strong>0700.HK</strong> — 0700.HK ▲ macro: 17% → 48% (+30%)</li>
+<li><strong>NG=F</strong> — NG=F ▼ macro: 50% → 20% (-30%)</li>
+<li><strong>ECO</strong> — ECO ▼ value: 95% → 64% (-30%)</li>
+<li><strong>AMLP</strong> — AMLP ▲ macro: 64% → 94% (+30%)</li>
+<li><strong>AMZN</strong> — AMZN ▲ macro: 38% → 68% (+30%)</li>
+<li><strong>MSFT</strong> — MSFT ▼ macro: 88% → 59% (-30%)</li>
+<li><strong>ADBE</strong> — ADBE ▼ macro: 52% → 22% (-30%)</li>
+<li><strong>SNDK</strong> — SNDK ▼ mom: 40% → 10% (-30%)</li>
+<li><strong>NLR</strong> — NLR ▲ macro: 8% → 38% (+30%)</li>
+<li><strong>ELV</strong> — ELV ▼ macro: 78% → 49% (-30%)</li>
+<li><strong>6324.T</strong> — 6324.T ▼ longterm: 71% → 41% (-30%)</li>
+<li><strong>ARKQ</strong> — ARKQ ▲ macro: 28% → 57% (+29%)</li>
+<li><strong>CFG</strong> — CFG ▲ macro: 51% → 80% (+29%)</li>
+<li><strong>ANET</strong> — ANET ▲ mom: 45% → 75% (+29%)</li>
+<li><strong>CRH</strong> — CRH ▲ macro: 22% → 51% (+29%)</li>
+<li><strong>UFO</strong> — UFO ▲ macro: 20% → 49% (+29%)</li>
+<li><strong>TM</strong> — TM ▲ mom: 49% → 78% (+29%)</li>
+<li><strong>URA</strong> — URA ▲ macro: 6% → 35% (+29%)</li>
+<li><strong>FLEX</strong> — FLEX ▼ mom: 32% → 3% (-29%)</li>
+<li><strong>NBIS</strong> — NBIS ▼ macro: 37% → 8% (-29%)</li>
+<li><strong>SONY</strong> — SONY ▼ macro: 86% → 58% (-29%)</li>
+<li><strong>QUAL</strong> — QUAL ▲ macro: 69% → 97% (+28%)</li>
+<li><strong>CRCL</strong> — CRCL ▼ mom: 45% → 17% (-28%)</li>
+<li><strong>IGV</strong> — IGV ▼ macro: 81% → 53% (-28%)</li>
+<li><strong>300750.SZ</strong> — 300750.SZ ▲ macro: 4% → 32% (+28%)</li>
+<li><strong>CAT</strong> — CAT ▲ macro: 13% → 40% (+28%)</li>
+<li><strong>RTX</strong> — RTX ▼ mom: 74% → 46% (-28%)</li>
+<li><strong>VG</strong> — VG ▼ value: 79% → 51% (-28%)</li>
+<li><strong>BEN</strong> — BEN ▲ contrarian: 62% → 90% (+27%)</li>
+<li><strong>ARM</strong> — ARM ▼ macro: 37% → 10% (-27%)</li>
+<li><strong>BEAM</strong> — BEAM ▼ macro: 36% → 8% (-27%)</li>
+<li><strong>LLY</strong> — LLY ▼ macro: 94% → 67% (-27%)</li>
+<li><strong>PWR</strong> — PWR ▼ mom: 43% → 16% (-27%)</li>
+<li><strong>SI=F</strong> — SI=F ▲ macro: 6% → 33% (+27%)</li>
+<li><strong>RSP</strong> — RSP ▲ macro: 71% → 97% (+27%)</li>
+<li><strong>XYL</strong> — XYL ▲ macro: 17% → 44% (+27%)</li>
+<li><strong>VXX</strong> — VXX ▲ mom: 19% → 46% (+27%)</li>
+<li><strong>BABA</strong> — BABA ▲ macro: 14% → 41% (+26%)</li>
+<li><strong>601318.SS</strong> — 601318.SS ▲ macro: 40% → 67% (+26%)</li>
+<li><strong>MLM</strong> — MLM ▲ macro: 33% → 59% (+26%)</li>
+<li><strong>IRWD</strong> — IRWD ▲ contrarian: 28% → 55% (+26%)</li>
+<li><strong>EWJ</strong> — EWJ ▲ macro: 63% → 89% (+26%)</li>
+<li><strong>SMIN</strong> — SMIN ▲ macro: 51% → 77% (+26%)</li>
+<li><strong>QQQ</strong> — QQQ ▲ macro: 59% → 85% (+26%)</li>
+<li><strong>VKTX</strong> — VKTX ▼ macro: 28% → 2% (-26%)</li>
+<li><strong>BKR</strong> — BKR ▲ macro: 26% → 51% (+25%)</li>
+<li><strong>J</strong> — J ▼ macro: 84% → 58% (-25%)</li>
+<li><strong>HEWJ</strong> — HEWJ ▲ macro: 64% → 90% (+25%)</li>
+<li>VIX entered stress regime: 19.4 → 25.6</li>
+</ul>
+<h2 id="medium-severity-281">🟡 MEDIUM Severity (281)</h2>
+<ul>
+<li><strong>EPI</strong> — EPI entered top decile in contrarian sleeve (86% → 93%)</li>
+<li><strong>XYZ</strong> — XYZ entered top decile in contrarian sleeve (60% → 90%)</li>
+<li><strong>FIW</strong> — FIW entered top decile in macro sleeve (66% → 91%)</li>
+<li><strong>INDY</strong> — INDY entered top decile in contrarian sleeve (84% → 93%)</li>
+<li><strong>ASEA</strong> — ASEA entered top decile in macro sleeve (56% → 94%)</li>
+<li><strong>IRWD</strong> — IRWD entered top decile in value sleeve (61% → 92%)</li>
+<li><strong>000333.SZ</strong> — 000333.SZ entered top decile in contrarian sleeve (88% → 92%)</li>
+<li><strong>O</strong> — O entered top decile in longterm sleeve (88% → 93%)</li>
+<li><strong>JNJ</strong> — JNJ entered top decile in mom sleeve (84% → 91%)</li>
+<li><strong>IPAY</strong> — IPAY entered top decile in contrarian sleeve (88% → 95%)</li>
+<li><strong>VRTX</strong> — VRTX entered top decile in longterm sleeve (89% → 90%)</li>
+<li><strong>IHI</strong> — IHI entered top decile in contrarian sleeve (83% → 91%)</li>
+<li><strong>XBI</strong> — XBI entered top decile in contrarian sleeve (89% → 92%)</li>
+<li><strong>AMLP</strong> — AMLP entered top decile in macro sleeve (64% → 94%)</li>
+<li><strong>D05.SI</strong> — D05.SI entered top decile in macro sleeve (85% → 93%)</li>
+<li><strong>VNQ</strong> — VNQ entered top decile in macro sleeve (53% → 94%)</li>
+<li><strong>EURUSD=X</strong> — EURUSD=X entered top decile in contrarian sleeve (74% → 94%)</li>
+<li><strong>CPN.BK</strong> — CPN.BK entered top decile in longterm sleeve (88% → 90%)</li>
+<li><strong>EWM</strong> — EWM entered top decile in macro sleeve (39% → 95%)</li>
+<li><strong>EWM</strong> — EWM entered top decile in contrarian sleeve (74% → 92%)</li>
+<li><strong>PHO</strong> — PHO entered top decile in macro sleeve (72% → 91%)</li>
+<li><strong>JD</strong> — JD entered top decile in value sleeve (72% → 94%)</li>
+<li><strong>XLI</strong> — XLI entered top decile in macro sleeve (45% → 92%)</li>
+<li><strong>FXI</strong> — FXI entered top decile in contrarian sleeve (71% → 90%)</li>
+<li><strong>VNQI</strong> — VNQI entered top decile in macro sleeve (34% → 92%)</li>
+<li><strong>PLD</strong> — PLD entered top decile in longterm sleeve (89% → 91%)</li>
+<li><strong>CGW</strong> — CGW entered top decile in macro sleeve (49% → 95%)</li>
+<li><strong>SCCO</strong> — SCCO entered top decile in longterm sleeve (88% → 91%)</li>
+<li><strong>USDINR=X</strong> — USDINR=X entered top decile in quality sleeve (90% → 91%)</li>
+<li><strong>IBN</strong> — IBN entered top decile in mom sleeve (74% → 94%)</li>
+<li><strong>IBN</strong> — IBN entered top decile in contrarian sleeve (70% → 92%)</li>
+<li><strong>VNM</strong> — VNM entered top decile in contrarian sleeve (74% → 91%)</li>
+<li><strong>ABT</strong> — ABT entered top decile in mom sleeve (81% → 92%)</li>
+<li><strong>PYPL</strong> — PYPL entered top decile in mom sleeve (75% → 92%)</li>
+<li><strong>PYPL</strong> — PYPL entered top decile in value sleeve (80% → 93%)</li>
+<li><strong>INDA</strong> — INDA entered top decile in contrarian sleeve (85% → 94%)</li>
+<li><strong>600519.SS</strong> — 600519.SS entered top decile in longterm sleeve (87% → 92%)</li>
+<li><strong>DXJ</strong> — DXJ entered top decile in macro sleeve (68% → 92%)</li>
+<li><strong>NEM</strong> — NEM entered top decile in value sleeve (70% → 91%)</li>
+<li><strong>MSFT</strong> — MSFT entered top decile in mom sleeve (85% → 90%)</li>
+<li><strong>IYR</strong> — IYR entered top decile in macro sleeve (51% → 93%)</li>
+<li><strong>XLV</strong> — XLV entered top decile in macro sleeve (88% → 91%)</li>
+<li><strong>PTT.BK</strong> — PTT.BK entered top decile in macro sleeve (85% → 92%)</li>
+<li><strong>MCK</strong> — MCK entered top decile in value sleeve (87% → 93%)</li>
+<li><strong>AWK</strong> — AWK entered top decile in mom sleeve (83% → 93%)</li>
+<li><strong>0939.HK</strong> — 0939.HK entered top decile in mom sleeve (83% → 93%)</li>
+<li><strong>0939.HK</strong> — 0939.HK entered top decile in macro sleeve (83% → 90%)</li>
+<li><strong>IHE</strong> — IHE entered top decile in macro sleeve (84% → 90%)</li>
+<li><strong>ADVANC.BK</strong> — ADVANC.BK entered top decile in macro sleeve (47% → 93%)</li>
+<li><strong>FXY</strong> — FXY dropped out of top decile in contrarian sleeve (94% → 0%)</li>
+<li><strong>PLTR</strong> — PLTR dropped out of top decile in mom sleeve (94% → 70%)</li>
+<li><strong>AUDUSD=X</strong> — AUDUSD=X dropped out of top decile in contrarian sleeve (95% → 79%)</li>
+<li><strong>BZ=F</strong> — BZ=F dropped out of top decile in mom sleeve (91% → 70%)</li>
+<li><strong>WCLD</strong> — WCLD dropped out of top decile in contrarian sleeve (92% → 79%)</li>
+<li><strong>MA</strong> — MA dropped out of top decile in macro sleeve (91% → 78%)</li>
+<li><strong>SWKS</strong> — SWKS dropped out of top decile in value sleeve (93% → 84%)</li>
+<li><strong>SWKS</strong> — SWKS dropped out of top decile in macro sleeve (92% → 19%)</li>
+<li><strong>ROP</strong> — ROP dropped out of top decile in macro sleeve (93% → 44%)</li>
+<li><strong>REGN</strong> — REGN dropped out of top decile in macro sleeve (92% → 38%)</li>
+<li><strong>AMGN</strong> — AMGN dropped out of top decile in value sleeve (93% → 89%)</li>
+<li><strong>AMGN</strong> — AMGN dropped out of top decile in macro sleeve (94% → 71%)</li>
+<li><strong>ASML</strong> — ASML dropped out of top decile in longterm sleeve (91% → 89%)</li>
+<li><strong>AMD</strong> — AMD dropped out of top decile in macro sleeve (93% → 24%)</li>
+<li><strong>GILD</strong> — GILD dropped out of top decile in macro sleeve (92% → 73%)</li>
+<li><strong>GILD</strong> — GILD dropped out of top decile in longterm sleeve (90% → 90%)</li>
+<li><strong>VRTX</strong> — VRTX dropped out of top decile in macro sleeve (90% → 74%)</li>
+<li><strong>FTNT</strong> — FTNT dropped out of top decile in macro sleeve (94% → 27%)</li>
+<li><strong>ECO</strong> — ECO dropped out of top decile in value sleeve (95% → 64%)</li>
+<li><strong>GPN</strong> — GPN dropped out of top decile in macro sleeve (93% → 32%)</li>
+<li><strong>AMLP</strong> — AMLP dropped out of top decile in contrarian sleeve (93% → 79%)</li>
+<li><strong>PTTEP.BK</strong> — PTTEP.BK dropped out of top decile in contrarian sleeve (90% → 58%)</li>
+<li><strong>CIBR</strong> — CIBR dropped out of top decile in mom sleeve (91% → 74%)</li>
+<li><strong>CIBR</strong> — CIBR dropped out of top decile in macro sleeve (94% → 60%)</li>
+<li><strong>SBLK</strong> — SBLK dropped out of top decile in value sleeve (90% → 84%)</li>
+<li><strong>BUG</strong> — BUG dropped out of top decile in contrarian sleeve (92% → 79%)</li>
+<li><strong>J</strong> — J dropped out of top decile in value sleeve (91% → 83%)</li>
+<li><strong>LLY</strong> — LLY dropped out of top decile in macro sleeve (94% → 67%)</li>
+<li><strong>CSCO</strong> — CSCO dropped out of top decile in longterm sleeve (92% → 89%)</li>
+<li><strong>HACK</strong> — HACK dropped out of top decile in contrarian sleeve (91% → 78%)</li>
+<li><strong>LNG</strong> — LNG dropped out of top decile in mom sleeve (93% → 83%)</li>
+<li><strong>LNG</strong> — LNG dropped out of top decile in macro sleeve (91% → 60%)</li>
+<li><strong>DDOG</strong> — DDOG dropped out of top decile in mom sleeve (91% → 28%)</li>
+<li><strong>USO</strong> — USO dropped out of top decile in mom sleeve (92% → 86%)</li>
+<li><strong>USO</strong> — USO dropped out of top decile in macro sleeve (92% → 48%)</li>
+<li><strong>MU</strong> — MU dropped out of top decile in mom sleeve (94% → 38%)</li>
+<li><strong>MU</strong> — MU dropped out of top decile in macro sleeve (95% → 23%)</li>
+<li><strong>CNC</strong> — CNC dropped out of top decile in macro sleeve (91% → 25%)</li>
+<li><strong>USDJPY=X</strong> — USDJPY=X dropped out of top decile in contrarian sleeve (94% → 79%)</li>
+<li><strong>NEM</strong> — NEM dropped out of top decile in quality sleeve (90% → 90%)</li>
+<li><strong>PANW</strong> — PANW dropped out of top decile in longterm sleeve (91% → 86%)</li>
+<li><strong>WMB</strong> — WMB dropped out of top decile in longterm sleeve (91% → 84%)</li>
+<li><strong>AMAT</strong> — AMAT dropped out of top decile in longterm sleeve (90% → 77%)</li>
+<li><strong>IBB</strong> — IBB dropped out of top decile in macro sleeve (90% → 82%)</li>
+<li><strong>ROBO</strong> — ROBO ▼ mom: 45% → 20% (-25%)</li>
+<li><strong>LMT</strong> — LMT ▼ macro: 84% → 60% (-25%)</li>
+<li><strong>UVXY</strong> — UVXY ▲ mom: 12% → 37% (+25%)</li>
+<li><strong>CCJ</strong> — CCJ ▲ macro: 9% → 34% (+25%)</li>
+<li><strong>INDY</strong> — INDY ▲ mom: 41% → 65% (+24%)</li>
+<li><strong>PDD</strong> — PDD ▲ macro: 21% → 45% (+24%)</li>
+<li><strong>COPX</strong> — COPX ▲ macro: 29% → 54% (+24%)</li>
+<li><strong>PLTR</strong> — PLTR ▼ mom: 94% → 70% (-24%)</li>
+<li><strong>FIW</strong> — FIW ▲ macro: 66% → 91% (+24%)</li>
+<li><strong>CGNX</strong> — CGNX ▼ macro: 48% → 24% (-24%)</li>
+<li><strong>TSLA</strong> — TSLA ▼ mom: 64% → 40% (-24%)</li>
+<li><strong>JD</strong> — JD ▲ mom: 19% → 43% (+24%)</li>
+<li><strong>XYZ</strong> — XYZ ▲ mom: 64% → 88% (+24%)</li>
+<li><strong>CGNX</strong> — CGNX ▼ mom: 48% → 24% (-24%)</li>
+<li><strong>MU</strong> — MU ▼ value: 71% → 47% (-24%)</li>
+<li><strong>TAN</strong> — TAN ▲ macro: 11% → 34% (+24%)</li>
+<li><strong>VG</strong> — VG ▼ contrarian: 52% → 29% (-24%)</li>
+<li><strong>AMZN</strong> — AMZN ▲ mom: 41% → 65% (+24%)</li>
+<li><strong>SLV</strong> — SLV ▲ macro: 7% → 30% (+24%)</li>
+<li><strong>LRCX</strong> — LRCX ▼ longterm: 84% → 60% (-23%)</li>
+<li><strong>NVT</strong> — NVT ▼ longterm: 49% → 26% (-23%)</li>
+<li><strong>FLR</strong> — FLR ▲ mom: 46% → 69% (+23%)</li>
+<li><strong>DXJ</strong> — DXJ ▲ macro: 68% → 92% (+23%)</li>
+<li><strong>RELIANCE.NS</strong> — RELIANCE.NS ▲ mom: 23% → 46% (+23%)</li>
+<li><strong>CRSP</strong> — CRSP ▼ macro: 48% → 25% (-23%)</li>
+<li><strong>AMGN</strong> — AMGN ▼ macro: 94% → 71% (-23%)</li>
+<li><strong>LNG</strong> — LNG ▼ value: 96% → 73% (-23%)</li>
+<li><strong>JD</strong> — JD ▲ value: 72% → 94% (+23%)</li>
+<li><strong>URNM</strong> — URNM ▲ macro: 7% → 30% (+23%)</li>
+<li><strong>MSTR</strong> — MSTR ▼ macro: 24% → 2% (-23%)</li>
+<li><strong>NEM</strong> — NEM ▲ contrarian: 45% → 67% (+23%)</li>
+<li><strong>IHI</strong> — IHI ▲ mom: 51% → 74% (+22%)</li>
+<li><strong>ACM</strong> — ACM ▲ macro: 17% → 40% (+22%)</li>
+<li><strong>DDOG</strong> — DDOG ▼ longterm: 86% → 63% (-22%)</li>
+<li><strong>AEM</strong> — AEM ▲ mom: 54% → 76% (+22%)</li>
+<li><strong>GSAT</strong> — GSAT ▲ macro: 64% → 86% (+22%)</li>
+<li><strong>INFY</strong> — INFY ▼ macro: 55% → 32% (-22%)</li>
+<li><strong>HPE</strong> — HPE ▼ value: 62% → 40% (-22%)</li>
+<li><strong>3690.HK</strong> — 3690.HK ▲ mom: 21% → 43% (+22%)</li>
+<li><strong>AVGO</strong> — AVGO ▲ macro: 21% → 43% (+22%)</li>
+<li><strong>FBTC</strong> — FBTC ▼ macro: 56% → 34% (-22%)</li>
+<li><strong>SMIN</strong> — SMIN ▲ contrarian: 74% → 96% (+22%)</li>
+<li><strong>000858.SZ</strong> — 000858.SZ ▲ macro: 19% → 41% (+22%)</li>
+<li><strong>ABT</strong> — ABT ▼ macro: 78% → 56% (-22%)</li>
+<li><strong>SOXX</strong> — SOXX ▼ mom: 49% → 27% (-22%)</li>
+<li><strong>IBN</strong> — IBN ▲ contrarian: 70% → 92% (+22%)</li>
+<li><strong>MLPX</strong> — MLPX ▲ macro: 68% → 90% (+22%)</li>
+<li><strong>ROK</strong> — ROK ▼ mom: 62% → 40% (-22%)</li>
+<li><strong>CPN.BK</strong> — CPN.BK ▲ macro: 54% → 76% (+22%)</li>
+<li><strong>BLOK</strong> — BLOK ▲ macro: 24% → 46% (+22%)</li>
+<li><strong>EQIX</strong> — EQIX ▲ macro: 46% → 68% (+21%)</li>
+<li><strong>IBIT</strong> — IBIT ▼ macro: 55% → 34% (-21%)</li>
+<li><strong>9988.HK</strong> — 9988.HK ▲ macro: 14% → 35% (+21%)</li>
+<li><strong>005930.KS</strong> — 005930.KS ▼ mom: 56% → 34% (-21%)</li>
+<li><strong>EIDO</strong> — EIDO ▲ macro: 10% → 31% (+21%)</li>
+<li><strong>NEM</strong> — NEM ▲ value: 70% → 91% (+21%)</li>
+<li><strong>DELTA.BK</strong> — DELTA.BK ▲ macro: 11% → 32% (+21%)</li>
+<li><strong>CSCO</strong> — CSCO ▼ mom: 65% → 44% (-21%)</li>
+<li><strong>FSLR</strong> — FSLR ▲ mom: 18% → 39% (+21%)</li>
+<li><strong>PTTEP.BK</strong> — PTTEP.BK ▼ mom: 84% → 63% (-21%)</li>
+<li><strong>BZ=F</strong> — BZ=F ▼ mom: 91% → 70% (-21%)</li>
+<li><strong>SOXQ</strong> — SOXQ ▼ mom: 50% → 29% (-21%)</li>
+<li><strong>FCG</strong> — FCG ▼ mom: 80% → 59% (-21%)</li>
+<li><strong>RELIANCE.NS</strong> — RELIANCE.NS ▲ value: 50% → 71% (+21%)</li>
+<li><strong>EQT</strong> — EQT ▲ macro: 46% → 66% (+20%)</li>
+<li><strong>DELL</strong> — DELL ▼ value: 53% → 33% (-20%)</li>
+<li><strong>005930.KS</strong> — 005930.KS ▼ macro: 43% → 22% (-20%)</li>
+<li><strong>NTLA</strong> — NTLA ▼ mom: 47% → 26% (-20%)</li>
+<li><strong>EURUSD=X</strong> — EURUSD=X ▲ contrarian: 74% → 94% (+20%)</li>
+<li><strong>IBN</strong> — IBN ▲ mom: 74% → 94% (+20%)</li>
+<li><strong>PTT.BK</strong> — PTT.BK ▼ contrarian: 89% → 69% (-20%)</li>
+<li><strong>MAGS</strong> — MAGS ▲ macro: 61% → 80% (+20%)</li>
+<li><strong>BEN</strong> — BEN ▲ mom: 61% → 81% (+20%)</li>
+<li><strong>TCS.NS</strong> — TCS.NS ▼ macro: 62% → 42% (-20%)</li>
+<li><strong>SCC.BK</strong> — SCC.BK ▼ mom: 77% → 57% (-20%)</li>
+<li><strong>KMI</strong> — KMI ▼ contrarian: 72% → 53% (-20%)</li>
+<li><strong>MDT</strong> — MDT ▲ contrarian: 69% → 89% (+20%)</li>
+<li><strong>MCK</strong> — MCK ▲ contrarian: 69% → 89% (+20%)</li>
+<li><strong>PWR</strong> — PWR ▼ longterm: 50% → 30% (-20%)</li>
+<li><strong>HDB</strong> — HDB ▲ macro: 27% → 47% (+20%)</li>
+<li><strong>EW</strong> — EW ▲ mom: 76% → 95% (+20%)</li>
+<li><strong>MDT</strong> — MDT ▼ macro: 82% → 62% (-20%)</li>
+<li><strong>FCG</strong> — FCG ▼ contrarian: 99% → 79% (-19%)</li>
+<li><strong>TSLA</strong> — TSLA ▼ macro: 61% → 42% (-20%)</li>
+<li><strong>BIL</strong> — BIL ▼ contrarian: 99% → 79% (-19%)</li>
+<li><strong>SMH</strong> — SMH ▼ mom: 52% → 33% (-19%)</li>
+<li><strong>URI</strong> — URI ▼ contrarian: 74% → 54% (-19%)</li>
+<li><strong>KMI</strong> — KMI ▼ value: 86% → 67% (-19%)</li>
+<li><strong>HDFCBANK.NS</strong> — HDFCBANK.NS ▲ value: 54% → 73% (+19%)</li>
+<li><strong>COST</strong> — COST ▲ macro: 60% → 79% (+19%)</li>
+<li><strong>ALB</strong> — ALB ▲ macro: 3% → 22% (+19%)</li>
+<li><strong>PHO</strong> — PHO ▲ macro: 72% → 91% (+19%)</li>
+<li><strong>FXI</strong> — FXI ▲ contrarian: 71% → 90% (+19%)</li>
+<li><strong>SYK</strong> — SYK ▲ value: 52% → 71% (+19%)</li>
+<li><strong>XHE</strong> — XHE ▼ macro: 74% → 54% (-19%)</li>
+<li><strong>PTTEP.BK</strong> — PTTEP.BK ▼ macro: 81% → 62% (-19%)</li>
+<li><strong>JD</strong> — JD ▲ contrarian: 43% → 62% (+19%)</li>
+<li><strong>WMB</strong> — WMB ▼ value: 67% → 48% (-19%)</li>
+<li><strong>BHP</strong> — BHP ▲ macro: 54% → 73% (+19%)</li>
+<li><strong>INDA</strong> — INDA ▲ mom: 39% → 58% (+19%)</li>
+<li><strong>WMB</strong> — WMB ▼ contrarian: 58% → 40% (-19%)</li>
+<li><strong>ARM</strong> — ARM ▼ mom: 40% → 21% (-19%)</li>
+<li><strong>USDTHB=X</strong> — USDTHB=X ▼ contrarian: 98% → 79% (-19%)</li>
+<li><strong>HCA</strong> — HCA ▼ macro: 72% → 54% (-19%)</li>
+<li><strong>MCK</strong> — MCK ▼ macro: 84% → 66% (-19%)</li>
+<li><strong>GILD</strong> — GILD ▼ macro: 92% → 73% (-19%)</li>
+<li><strong>LMT</strong> — LMT ▼ contrarian: 67% → 49% (-19%)</li>
+<li><strong>GDXJ</strong> — GDXJ ▲ longterm: 33% → 51% (+18%)</li>
+<li><strong>EWM</strong> — EWM ▲ contrarian: 74% → 92% (+18%)</li>
+<li><strong>MLPX</strong> — MLPX ▼ contrarian: 98% → 79% (-18%)</li>
+<li><strong>FLR</strong> — FLR ▲ macro: 34% → 52% (+18%)</li>
+<li><strong>IBM</strong> — IBM ▼ macro: 73% → 55% (-18%)</li>
+<li><strong>COST</strong> — COST ▲ mom: 50% → 68% (+18%)</li>
+<li><strong>EW</strong> — EW ▼ macro: 73% → 55% (-18%)</li>
+<li><strong>AMAT</strong> — AMAT ▼ mom: 38% → 20% (-18%)</li>
+<li><strong>VMC</strong> — VMC ▲ macro: 47% → 65% (+18%)</li>
+<li><strong>WIT</strong> — WIT ▲ mom: 59% → 77% (+18%)</li>
+<li><strong>AUDUSD=X</strong> — AUDUSD=X ▼ mom: 60% → 42% (-18%)</li>
+<li><strong>ELV</strong> — ELV ▲ contrarian: 70% → 88% (+18%)</li>
+<li><strong>LMT</strong> — LMT ▼ value: 85% → 67% (-18%)</li>
+<li><strong>BZ=F</strong> — BZ=F ▼ contrarian: 96% → 79% (-18%)</li>
+<li><strong>600519.SS</strong> — 600519.SS ▲ mom: 51% → 68% (+18%)</li>
+<li><strong>EPI</strong> — EPI ▲ mom: 36% → 54% (+18%)</li>
+<li><strong>1299.HK</strong> — 1299.HK ▲ mom: 34% → 52% (+18%)</li>
+<li><strong>O</strong> — O ▲ mom: 32% → 50% (+18%)</li>
+<li><strong>CRDO</strong> — CRDO ▼ mom: 22% → 4% (-18%)</li>
+<li><strong>AOT.BK</strong> — AOT.BK ▲ mom: 62% → 80% (+18%)</li>
+<li><strong>JCI</strong> — JCI ▼ longterm: 73% → 55% (-18%)</li>
+<li><strong>OKTA</strong> — OKTA ▼ contrarian: 38% → 21% (-18%)</li>
+<li><strong>FSLR</strong> — FSLR ▲ macro: 19% → 37% (+18%)</li>
+<li><strong>ASML</strong> — ASML ▼ mom: 59% → 42% (-17%)</li>
+<li><strong>AMAT</strong> — AMAT ▼ macro: 38% → 21% (-17%)</li>
+<li><strong>HPE</strong> — HPE ▼ mom: 98% → 80% (-17%)</li>
+<li><strong>SEZL</strong> — SEZL ▲ quality: 37% → 54% (+17%)</li>
+<li><strong>CIBR</strong> — CIBR ▼ mom: 91% → 74% (-17%)</li>
+<li><strong>GULF.BK</strong> — GULF.BK ▲ macro: 67% → 84% (+17%)</li>
+<li><strong>VNM</strong> — VNM ▲ contrarian: 74% → 91% (+17%)</li>
+<li><strong>MU</strong> — MU ▼ contrarian: 39% → 22% (-17%)</li>
+<li><strong>DBC</strong> — DBC ▼ contrarian: 96% → 79% (-17%)</li>
+<li><strong>LMT</strong> — LMT ▼ mom: 78% → 61% (-17%)</li>
+<li><strong>FSLR</strong> — FSLR ▲ value: 36% → 53% (+17%)</li>
+<li><strong>VRTX</strong> — VRTX ▼ macro: 90% → 74% (-17%)</li>
+<li><strong>CRDO</strong> — CRDO ▼ macro: 21% → 4% (-17%)</li>
+<li><strong>S</strong> — S ▼ longterm: 50% → 34% (-17%)</li>
+<li><strong>CL=F</strong> — CL=F ▼ contrarian: 90% → 73% (-17%)</li>
+<li><strong>PYPL</strong> — PYPL ▲ mom: 75% → 92% (+17%)</li>
+<li><strong>LRCX</strong> — LRCX ▼ mom: 33% → 17% (-17%)</li>
+<li><strong>VLTO</strong> — VLTO ▼ macro: 89% → 72% (-17%)</li>
+<li><strong>ISRG</strong> — ISRG ▲ mom: 48% → 64% (+17%)</li>
+<li><strong>TM</strong> — TM ▲ value: 67% → 84% (+17%)</li>
+<li><strong>0700.HK</strong> — 0700.HK ▲ mom: 16% → 33% (+17%)</li>
+<li><strong>PDBC</strong> — PDBC ▼ contrarian: 96% → 79% (-17%)</li>
+<li><strong>601012.SS</strong> — 601012.SS ▲ mom: 14% → 30% (+16%)</li>
+<li><strong>J</strong> — J ▼ contrarian: 84% → 68% (-16%)</li>
+<li><strong>ROK</strong> — ROK ▼ value: 54% → 38% (-16%)</li>
+<li><strong>PNR</strong> — PNR ▲ mom: 37% → 53% (+16%)</li>
+<li><strong>AEM</strong> — AEM ▲ value: 45% → 62% (+16%)</li>
+<li><strong>SOXX</strong> — SOXX ▼ longterm: 81% → 64% (-16%)</li>
+<li><strong>CPALL.BK</strong> — CPALL.BK ▲ macro: 46% → 62% (+16%)</li>
+<li><strong>NEE</strong> — NEE ▲ mom: 36% → 52% (+16%)</li>
+<li><strong>601012.SS</strong> — 601012.SS ▲ macro: 8% → 24% (+16%)</li>
+<li><strong>MRVL</strong> — MRVL ▼ longterm: 96% → 80% (-16%)</li>
+<li><strong>META</strong> — META ▲ longterm: 62% → 78% (+16%)</li>
+<li><strong>HG=F</strong> — HG=F ▲ macro: 70% → 86% (+16%)</li>
+<li><strong>KMI</strong> — KMI ▼ mom: 76% → 60% (-16%)</li>
+<li><strong>FLEX</strong> — FLEX ▼ macro: 30% → 14% (-16%)</li>
+<li><strong>BKR</strong> — BKR ▼ longterm: 47% → 31% (-16%)</li>
+<li><strong>S</strong> — S ▼ contrarian: 44% → 28% (-16%)</li>
+<li><strong>ROK</strong> — ROK ▼ longterm: 72% → 56% (-16%)</li>
+<li><strong>REGN</strong> — REGN ▼ contrarian: 88% → 72% (-16%)</li>
+<li><strong>FCX</strong> — FCX ▼ mom: 64% → 48% (-16%)</li>
+<li><strong>FXI</strong> — FXI ▲ mom: 29% → 45% (+16%)</li>
+<li><strong>AMZN</strong> — AMZN ▲ value: 59% → 74% (+16%)</li>
+<li><strong>INFY.NS</strong> — INFY.NS ▲ mom: 51% → 67% (+16%)</li>
+<li><strong>2318.HK</strong> — 2318.HK ▲ mom: 21% → 36% (+16%)</li>
+<li><strong>AUDUSD=X</strong> — AUDUSD=X ▼ contrarian: 95% → 79% (-15%)</li>
+<li><strong>GSAT</strong> — GSAT ▲ mom: 60% → 75% (+15%)</li>
+<li><strong>TCS.NS</strong> — TCS.NS ▲ mom: 53% → 69% (+15%)</li>
+<li><strong>HDFCBANK.NS</strong> — HDFCBANK.NS ▲ contrarian: 30% → 46% (+15%)</li>
+<li><strong>JCI</strong> — JCI ▼ value: 80% → 65% (-15%)</li>
+<li><strong>ACM</strong> — ACM ▲ mom: 22% → 37% (+15%)</li>
+<li><strong>SOXQ</strong> — SOXQ ▼ longterm: 76% → 61% (-15%)</li>
+<li><strong>AEM</strong> — AEM ▲ contrarian: 25% → 40% (+15%)</li>
+<li><strong>TM</strong> — TM ▲ contrarian: 44% → 59% (+15%)</li>
+<li><strong>SPG</strong> — SPG ▲ mom: 73% → 88% (+15%)</li>
+<li><strong>SBLK</strong> — SBLK ▼ macro: 79% → 64% (-15%)</li>
+<li><strong>SYK</strong> — SYK ▲ contrarian: 35% → 50% (+15%)</li>
+<li>S&amp;P 500 dipped -2.7%: 7580 → 7377</li>
+</ul>
+<hr />
+<h2 id="how-to-respond">How to respond</h2>
+<ol>
+<li><strong>🔴 High:</strong> Review immediately. Check if the alert triggers a DECIDE operation (<a class="wikilink" href="decision-register.html">decision-register</a> + <a class="wikilink" href="prediction-ledger.html">prediction-ledger</a>).</li>
+<li><strong>🟡 Medium:</strong> Note for the next MONITOR pass (weekly). May warrant a theme-page refresh.</li>
+<li><strong>🟢 Low:</strong> Informational. Batch into the monthly SCAN.</li>
+</ol>
+<h2 id="connections">Connections</h2>
+<ul>
+<li>Pipeline: <a class="wikilink" href="security-sourcing-pipeline.html">security-sourcing-pipeline</a> · <a class="wikilink" href="signal-monitor.html">signal-monitor</a></li>
+<li>Actions: <a class="wikilink" href="decision-register.html">decision-register</a> · <a class="wikilink" href="regime-monitor.html">regime-monitor</a></li>
+</ul>
+</div></main>
+<div class="sresults" id="sresults" role="listbox"></div>
+<script>
+(function(){
+  var box=document.getElementById('sbox'),panel=document.getElementById('sresults'),data=null,sel=-1,cur=[];
+  function rel(p){var d=document.body.dataset.depth||'';return d+p;}
+  function fetchIndex(){
+    if(data)return Promise.resolve(data);
+    return fetch(rel('_search.json')).then(function(r){return r.json();}).catch(function(){return null;});
+  }
+  function open(p){panel.classList.toggle('open',p);}
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function render(q,items){
+    if(!items.length){panel.innerHTML='<div class="sr-empty">No pages match “'+esc(q)+'”. Try a ticker, a theme, or a report name.</div>';return;}
+    var last=null,html='';
+    items.forEach(function(it,i){
+      if(it.group!==last){html+='<div class="sr-group">'+esc(it.group)+'</div>';last=it.group;}
+      html+='<a class="sr-item'+(i===sel?' sel':'')+'" data-i="'+i+'" href="'+rel(it.url)+'"><b>'+esc(it.title)+'</b>'+
+            '<span class="sr-meta"> — '+esc(it.type)+(it.date?' · '+it.date:'')+'</span>'+
+            (it.summary?'<div class="sr-sum">'+esc(it.summary)+'</div>':'')+'</a>';
+    });
+    panel.innerHTML=html;
+  }
+  function search(q){
+    if(!data){fetchIndex().then(function(d){if(d){data=d;search(q);}});return;}
+    if(!q){open(false);return;}
+    q=q.toLowerCase();var scored=[];
+    data.pages.forEach(function(p){
+      var t=(p.title||'').toLowerCase(),s=(p.search||'').toLowerCase();
+      var sc=-1;
+      if(t.indexOf(q)===0)sc=100;else if(t.indexOf(q)>=0)sc=70;
+      else if(s.indexOf(q)>=0)sc=40;
+      else if(q.split(' ').every(function(w){return w&&(t.indexOf(w)>=0||s.indexOf(w)>=0);}))sc=20;
+      if(p.type==='decision')sc+=15;  // the decision view is a name's landing spot — outrank its own note/memo on ties
+      if(sc>=0)scored.push([sc,p]);
+    });
+    scored.sort(function(a,b){return b[0]-a[0]||((b[1].date||'').localeCompare(a[1].date||''));});
+    cur=scored.slice(0,12).map(function(x){return x[1];});sel=cur.length?0:-1;
+    render(q,cur);open(true);
+  }
+  box.addEventListener('input',function(){search(box.value.trim());});
+  box.addEventListener('focus',fetchIndex);
+  box.addEventListener('keydown',function(e){
+    if(e.key==='ArrowDown'){sel=Math.min(sel+1,cur.length-1);render(box.value.trim(),cur);e.preventDefault();}
+    else if(e.key==='ArrowUp'){sel=Math.max(sel-1,0);render(box.value.trim(),cur);e.preventDefault();}
+    else if(e.key==='Enter'&&cur[sel]){location.href=rel(cur[sel].url);}
+    else if(e.key==='Escape'){open(false);box.blur();}
+  });
+  document.addEventListener('keydown',function(e){
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();box.focus();box.select();}
+  });
+  document.addEventListener('click',function(e){if(!panel.contains(e.target)&&e.target!==box)open(false);});
+  var tg=document.getElementById('railtoggle'),railEl=document.getElementById('rail');
+  if(tg)tg.addEventListener('click',function(){railEl.classList.toggle('open');});
+})();
+</script>
+</body>
+</html>

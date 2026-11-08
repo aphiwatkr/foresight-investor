@@ -1,0 +1,3003 @@
+{
+  "as_of": "2026-11-06",
+  "tickers": 333,
+  "scores": {
+    "000333.SZ": {
+      "mom": 0.861,
+      "value": 0.986,
+      "quality": 0.521,
+      "macro": 0.88,
+      "contrarian": 0.925,
+      "longterm": 0.688,
+      "regime": "bear"
+    },
+    "000660.KS": {
+      "mom": 0.283,
+      "value": 0.283,
+      "quality": 0.916,
+      "macro": 0.114,
+      "contrarian": 0.111,
+      "longterm": 0.994,
+      "regime": "bear"
+    },
+    "000858.SZ": {
+      "mom": 0.34,
+      "value": 0.352,
+      "quality": 0.889,
+      "macro": 0.411,
+      "contrarian": 0.246,
+      "longterm": 0.396,
+      "regime": "bear"
+    },
+    "005930.KS": {
+      "mom": 0.343,
+      "value": 0.411,
+      "quality": 0.608,
+      "macro": 0.225,
+      "contrarian": 0.198,
+      "longterm": 0.976,
+      "regime": "bear"
+    },
+    "0700.HK": {
+      "mom": 0.331,
+      "value": 0.502,
+      "quality": 0.738,
+      "macro": 0.477,
+      "contrarian": 0.279,
+      "longterm": 0.312,
+      "regime": "bear"
+    },
+    "0939.HK": {
+      "mom": 0.931,
+      "value": 1.0,
+      "quality": 0.72,
+      "macro": 0.901,
+      "contrarian": 0.967,
+      "longterm": 0.847,
+      "regime": "bear"
+    },
+    "1299.HK": {
+      "mom": 0.515,
+      "value": 0.895,
+      "quality": 0.759,
+      "macro": 0.739,
+      "contrarian": 0.631,
+      "longterm": 0.691,
+      "regime": "bear"
+    },
+    "2318.HK": {
+      "mom": 0.361,
+      "value": 0.781,
+      "quality": 0.479,
+      "macro": 0.727,
+      "contrarian": 0.447,
+      "longterm": 0.408,
+      "regime": "bear"
+    },
+    "300750.SZ": {
+      "mom": 0.081,
+      "value": 0.347,
+      "quality": 0.208,
+      "macro": 0.318,
+      "contrarian": 0.195,
+      "longterm": 0.12,
+      "regime": "bear"
+    },
+    "3690.HK": {
+      "mom": 0.434,
+      "value": 0.603,
+      "quality": 0.102,
+      "macro": 0.189,
+      "contrarian": 0.39,
+      "longterm": 0.096,
+      "regime": "bear"
+    },
+    "600519.SS": {
+      "mom": 0.684,
+      "value": 0.872,
+      "quality": 0.991,
+      "macro": 0.616,
+      "contrarian": 0.724,
+      "longterm": 0.925,
+      "regime": "bear"
+    },
+    "601012.SS": {
+      "mom": 0.301,
+      "value": 0.201,
+      "quality": 0.039,
+      "macro": 0.237,
+      "contrarian": 0.15,
+      "longterm": 0.027,
+      "regime": "bear"
+    },
+    "601318.SS": {
+      "mom": 0.467,
+      "value": 0.776,
+      "quality": 0.455,
+      "macro": 0.667,
+      "contrarian": 0.453,
+      "longterm": 0.384,
+      "regime": "bear"
+    },
+    "6324.T": {
+      "mom": 0.22,
+      "value": 0.032,
+      "quality": 0.148,
+      "macro": 0.198,
+      "contrarian": 0.021,
+      "longterm": 0.414,
+      "regime": "bear"
+    },
+    "6594.T": {
+      "mom": 0.078,
+      "value": 0.356,
+      "quality": 0.036,
+      "macro": 0.123,
+      "contrarian": 0.201,
+      "longterm": 0.03,
+      "regime": "bear"
+    },
+    "9880.HK": {
+      "mom": 0.105,
+      "value": 0.073,
+      "quality": 0.078,
+      "macro": 0.132,
+      "contrarian": 0.048,
+      "longterm": 0.045,
+      "regime": "bear"
+    },
+    "9988.HK": {
+      "mom": 0.217,
+      "value": 0.402,
+      "quality": 0.259,
+      "macro": 0.354,
+      "contrarian": 0.222,
+      "longterm": 0.126,
+      "regime": "bear"
+    },
+    "AAPL": {
+      "mom": 0.873,
+      "value": 0.612,
+      "quality": 0.904,
+      "macro": 0.868,
+      "contrarian": 0.616,
+      "longterm": 0.883,
+      "regime": "bear"
+    },
+    "ABT": {
+      "mom": 0.922,
+      "value": 0.735,
+      "quality": 0.599,
+      "macro": 0.556,
+      "contrarian": 0.529,
+      "longterm": 0.444,
+      "regime": "bear"
+    },
+    "ACM": {
+      "mom": 0.367,
+      "value": 0.315,
+      "quality": 0.123,
+      "macro": 0.396,
+      "contrarian": 0.171,
+      "longterm": 0.066,
+      "regime": "bear"
+    },
+    "ADBE": {
+      "mom": 0.563,
+      "value": 0.557,
+      "quality": 0.798,
+      "macro": 0.222,
+      "contrarian": 0.315,
+      "longterm": 0.426,
+      "regime": "bear"
+    },
+    "ADC": {
+      "mom": 0.437,
+      "value": 0.479,
+      "quality": 0.982,
+      "macro": 0.832,
+      "contrarian": 0.441,
+      "longterm": 0.895,
+      "regime": "bear"
+    },
+    "ADVANC.BK": {
+      "mom": 0.449,
+      "value": 0.795,
+      "quality": 0.864,
+      "macro": 0.928,
+      "contrarian": 0.613,
+      "longterm": 0.838,
+      "regime": "bear"
+    },
+    "AEM": {
+      "mom": 0.765,
+      "value": 0.616,
+      "quality": 0.877,
+      "macro": 0.306,
+      "contrarian": 0.399,
+      "longterm": 0.877,
+      "regime": "bear"
+    },
+    "AFRM": {
+      "mom": 0.666,
+      "value": 0.639,
+      "quality": 0.467,
+      "macro": 0.153,
+      "contrarian": 0.438,
+      "longterm": 0.393,
+      "regime": "bear"
+    },
+    "AIQ": {
+      "mom": 0.482,
+      "value": 0,
+      "quality": 0.645,
+      "macro": 0.754,
+      "contrarian": 0.739,
+      "longterm": 0.559,
+      "regime": "bear"
+    },
+    "ALB": {
+      "mom": 0.09,
+      "value": 0.297,
+      "quality": 0.13,
+      "macro": 0.219,
+      "contrarian": 0.147,
+      "longterm": 0.228,
+      "regime": "bear"
+    },
+    "AMAT": {
+      "mom": 0.196,
+      "value": 0.174,
+      "quality": 0.431,
+      "macro": 0.213,
+      "contrarian": 0.108,
+      "longterm": 0.769,
+      "regime": "bear"
+    },
+    "AMD": {
+      "mom": 0.539,
+      "value": 0.292,
+      "quality": 0.364,
+      "macro": 0.243,
+      "contrarian": 0.228,
+      "longterm": 0.94,
+      "regime": "bear"
+    },
+    "AMGN": {
+      "mom": 0.973,
+      "value": 0.89,
+      "quality": 0.937,
+      "macro": 0.709,
+      "contrarian": 0.736,
+      "longterm": 0.958,
+      "regime": "bear"
+    },
+    "AMLP": {
+      "mom": 0.593,
+      "value": 0,
+      "quality": 0.813,
+      "macro": 0.943,
+      "contrarian": 0.793,
+      "longterm": 0.721,
+      "regime": "bear"
+    },
+    "AMZN": {
+      "mom": 0.648,
+      "value": 0.744,
+      "quality": 0.687,
+      "macro": 0.679,
+      "contrarian": 0.592,
+      "longterm": 0.616,
+      "regime": "bear"
+    },
+    "ANET": {
+      "mom": 0.747,
+      "value": 0.361,
+      "quality": 0.846,
+      "macro": 0.426,
+      "contrarian": 0.345,
+      "longterm": 0.85,
+      "regime": "bear"
+    },
+    "AOT.BK": {
+      "mom": 0.801,
+      "value": 0.598,
+      "quality": 0.873,
+      "macro": 0.532,
+      "contrarian": 0.495,
+      "longterm": 0.946,
+      "regime": "bear"
+    },
+    "ARKF": {
+      "mom": 0.627,
+      "value": 0,
+      "quality": 0.497,
+      "macro": 0.502,
+      "contrarian": 0.715,
+      "longterm": 0.246,
+      "regime": "bear"
+    },
+    "ARKG": {
+      "mom": 0.943,
+      "value": 0,
+      "quality": 0.217,
+      "macro": 0.165,
+      "contrarian": 0.727,
+      "longterm": 0.655,
+      "regime": "bear"
+    },
+    "ARKQ": {
+      "mom": 0.184,
+      "value": 0,
+      "quality": 0.548,
+      "macro": 0.574,
+      "contrarian": 0.622,
+      "longterm": 0.318,
+      "regime": "bear"
+    },
+    "ARKX": {
+      "mom": 0.211,
+      "value": 0,
+      "quality": 0.593,
+      "macro": 0.646,
+      "contrarian": 0.664,
+      "longterm": 0.402,
+      "regime": "bear"
+    },
+    "ARM": {
+      "mom": 0.214,
+      "value": 0.009,
+      "quality": 0.596,
+      "macro": 0.102,
+      "contrarian": 0.006,
+      "longterm": 0.733,
+      "regime": "bear"
+    },
+    "ASEA": {
+      "mom": 0.575,
+      "value": 0,
+      "quality": 0.81,
+      "macro": 0.94,
+      "contrarian": 0.793,
+      "longterm": 0.697,
+      "regime": "bear"
+    },
+    "ASHR": {
+      "mom": 0.256,
+      "value": 0,
+      "quality": 0.744,
+      "macro": 0.877,
+      "contrarian": 0.751,
+      "longterm": 0.486,
+      "regime": "bear"
+    },
+    "ASML": {
+      "mom": 0.416,
+      "value": 0.374,
+      "quality": 0.75,
+      "macro": 0.48,
+      "contrarian": 0.303,
+      "longterm": 0.886,
+      "regime": "bear"
+    },
+    "ASTS": {
+      "mom": 0.012,
+      "value": 0.16,
+      "quality": 0.09,
+      "macro": 0.048,
+      "contrarian": 0.036,
+      "longterm": 0.057,
+      "regime": "bear"
+    },
+    "AUDUSD=X": {
+      "mom": 0.422,
+      "value": 0,
+      "quality": 0.852,
+      "macro": 0.967,
+      "contrarian": 0.793,
+      "longterm": 0.622,
+      "regime": "bear"
+    },
+    "AVAV": {
+      "mom": 0.084,
+      "value": 0.078,
+      "quality": 0.072,
+      "macro": 0.141,
+      "contrarian": 0.015,
+      "longterm": 0.036,
+      "regime": "bear"
+    },
+    "AVGO": {
+      "mom": 0.114,
+      "value": 0.333,
+      "quality": 0.94,
+      "macro": 0.432,
+      "contrarian": 0.21,
+      "longterm": 0.658,
+      "regime": "bear"
+    },
+    "AWK": {
+      "mom": 0.928,
+      "value": 0.881,
+      "quality": 0.867,
+      "macro": 0.694,
+      "contrarian": 0.784,
+      "longterm": 0.826,
+      "regime": "bear"
+    },
+    "BABA": {
+      "mom": 0.247,
+      "value": 0.461,
+      "quality": 0.286,
+      "macro": 0.408,
+      "contrarian": 0.249,
+      "longterm": 0.162,
+      "regime": "bear"
+    },
+    "BBCA.JK": {
+      "mom": 0.25,
+      "value": 0.475,
+      "quality": 0.28,
+      "macro": 0.294,
+      "contrarian": 0.258,
+      "longterm": 0.153,
+      "regime": "bear"
+    },
+    "BDMS.BK": {
+      "mom": 0.807,
+      "value": 0.863,
+      "quality": 0.476,
+      "macro": 0.607,
+      "contrarian": 0.703,
+      "longterm": 0.456,
+      "regime": "bear"
+    },
+    "BEAM": {
+      "mom": 0.352,
+      "value": 0.758,
+      "quality": 0.003,
+      "macro": 0.084,
+      "contrarian": 0.387,
+      "longterm": 0.009,
+      "regime": "bear"
+    },
+    "BEN": {
+      "mom": 0.81,
+      "value": 0.977,
+      "quality": 0.473,
+      "macro": 0.664,
+      "contrarian": 0.895,
+      "longterm": 0.871,
+      "regime": "bear"
+    },
+    "BHP": {
+      "mom": 0.584,
+      "value": 0.68,
+      "quality": 0.961,
+      "macro": 0.733,
+      "contrarian": 0.477,
+      "longterm": 0.967,
+      "regime": "bear"
+    },
+    "BIL": {
+      "mom": 0.711,
+      "value": 0,
+      "quality": 0.925,
+      "macro": 0.997,
+      "contrarian": 0.793,
+      "longterm": 0.706,
+      "regime": "bear"
+    },
+    "BITQ": {
+      "mom": 0.232,
+      "value": 0,
+      "quality": 0.289,
+      "macro": 0.255,
+      "contrarian": 0.505,
+      "longterm": 0.135,
+      "regime": "bear"
+    },
+    "BKR": {
+      "mom": 0.157,
+      "value": 0.416,
+      "quality": 0.271,
+      "macro": 0.511,
+      "contrarian": 0.3,
+      "longterm": 0.309,
+      "regime": "bear"
+    },
+    "BLK": {
+      "mom": 0.825,
+      "value": 0.904,
+      "quality": 0.774,
+      "macro": 0.745,
+      "contrarian": 0.763,
+      "longterm": 0.742,
+      "regime": "bear"
+    },
+    "BLOK": {
+      "mom": 0.31,
+      "value": 0,
+      "quality": 0.464,
+      "macro": 0.459,
+      "contrarian": 0.61,
+      "longterm": 0.219,
+      "regime": "bear"
+    },
+    "BOTZ": {
+      "mom": 0.178,
+      "value": 0,
+      "quality": 0.627,
+      "macro": 0.7,
+      "contrarian": 0.649,
+      "longterm": 0.324,
+      "regime": "bear"
+    },
+    "BSX": {
+      "mom": 0.244,
+      "value": 0.196,
+      "quality": 0.554,
+      "macro": 0.279,
+      "contrarian": 0.099,
+      "longterm": 0.204,
+      "regime": "bear"
+    },
+    "BTC-USD": {
+      "mom": 0.798,
+      "value": 0,
+      "quality": 0.437,
+      "macro": 0.423,
+      "contrarian": 0.793,
+      "longterm": 0.468,
+      "regime": "bear"
+    },
+    "BUG": {
+      "mom": 0.916,
+      "value": 0,
+      "quality": 0.419,
+      "macro": 0.393,
+      "contrarian": 0.79,
+      "longterm": 0.595,
+      "regime": "bear"
+    },
+    "BZ=F": {
+      "mom": 0.702,
+      "value": 0,
+      "quality": 0.328,
+      "macro": 0.297,
+      "contrarian": 0.787,
+      "longterm": 0.775,
+      "regime": "bear"
+    },
+    "CAT": {
+      "mom": 0.075,
+      "value": 0.256,
+      "quality": 0.283,
+      "macro": 0.402,
+      "contrarian": 0.159,
+      "longterm": 0.294,
+      "regime": "bear"
+    },
+    "CCJ": {
+      "mom": 0.093,
+      "value": 0.096,
+      "quality": 0.244,
+      "macro": 0.336,
+      "contrarian": 0.102,
+      "longterm": 0.18,
+      "regime": "bear"
+    },
+    "CEG": {
+      "mom": 0.262,
+      "value": 0.37,
+      "quality": 0.196,
+      "macro": 0.372,
+      "contrarian": 0.252,
+      "longterm": 0.123,
+      "regime": "bear"
+    },
+    "CFG": {
+      "mom": 0.636,
+      "value": 0.854,
+      "quality": 0.395,
+      "macro": 0.802,
+      "contrarian": 0.565,
+      "longterm": 0.541,
+      "regime": "bear"
+    },
+    "CGNX": {
+      "mom": 0.235,
+      "value": 0.301,
+      "quality": 0.488,
+      "macro": 0.24,
+      "contrarian": 0.213,
+      "longterm": 0.664,
+      "regime": "bear"
+    },
+    "CGW": {
+      "mom": 0.497,
+      "value": 0,
+      "quality": 0.816,
+      "macro": 0.946,
+      "contrarian": 0.946,
+      "longterm": 0.58,
+      "regime": "bear"
+    },
+    "CHKP": {
+      "mom": 0.786,
+      "value": 0.548,
+      "quality": 0.943,
+      "macro": 0.375,
+      "contrarian": 0.333,
+      "longterm": 0.589,
+      "regime": "bear"
+    },
+    "CIBR": {
+      "mom": 0.744,
+      "value": 0,
+      "quality": 0.557,
+      "macro": 0.601,
+      "contrarian": 0.772,
+      "longterm": 0.628,
+      "regime": "bear"
+    },
+    "CIEN": {
+      "mom": 0.021,
+      "value": 0.1,
+      "quality": 0.133,
+      "macro": 0.066,
+      "contrarian": 0.057,
+      "longterm": 0.351,
+      "regime": "bear"
+    },
+    "CL=F": {
+      "mom": 0.726,
+      "value": 0,
+      "quality": 0.319,
+      "macro": 0.282,
+      "contrarian": 0.73,
+      "longterm": 0.751,
+      "regime": "bear"
+    },
+    "CLS": {
+      "mom": 0.045,
+      "value": 0.237,
+      "quality": 0.081,
+      "macro": 0.129,
+      "contrarian": 0.126,
+      "longterm": 0.063,
+      "regime": "bear"
+    },
+    "CNC": {
+      "mom": 0.892,
+      "value": 0.936,
+      "quality": 0.099,
+      "macro": 0.249,
+      "contrarian": 0.706,
+      "longterm": 0.76,
+      "regime": "bear"
+    },
+    "COHR": {
+      "mom": 0.048,
+      "value": 0.219,
+      "quality": 0.114,
+      "macro": 0.063,
+      "contrarian": 0.132,
+      "longterm": 0.492,
+      "regime": "bear"
+    },
+    "COIN": {
+      "mom": 0.163,
+      "value": 0.041,
+      "quality": 0.211,
+      "macro": 0.087,
+      "contrarian": 0.03,
+      "longterm": 0.108,
+      "regime": "bear"
+    },
+    "COPX": {
+      "mom": 0.364,
+      "value": 0,
+      "quality": 0.524,
+      "macro": 0.535,
+      "contrarian": 0.64,
+      "longterm": 0.61,
+      "regime": "bear"
+    },
+    "COR": {
+      "mom": 0.898,
+      "value": 0.813,
+      "quality": 0.169,
+      "macro": 0.643,
+      "contrarian": 0.607,
+      "longterm": 0.207,
+      "regime": "bear"
+    },
+    "COST": {
+      "mom": 0.681,
+      "value": 0.534,
+      "quality": 0.292,
+      "macro": 0.793,
+      "contrarian": 0.544,
+      "longterm": 0.372,
+      "regime": "bear"
+    },
+    "CPALL.BK": {
+      "mom": 0.506,
+      "value": 0.849,
+      "quality": 0.298,
+      "macro": 0.622,
+      "contrarian": 0.58,
+      "longterm": 0.282,
+      "regime": "bear"
+    },
+    "CPN.BK": {
+      "mom": 0.723,
+      "value": 0.95,
+      "quality": 0.946,
+      "macro": 0.757,
+      "contrarian": 0.733,
+      "longterm": 0.904,
+      "regime": "bear"
+    },
+    "CQQQ": {
+      "mom": 0.175,
+      "value": 0,
+      "quality": 0.5,
+      "macro": 0.505,
+      "contrarian": 0.562,
+      "longterm": 0.231,
+      "regime": "bear"
+    },
+    "CRCL": {
+      "mom": 0.172,
+      "value": 0.082,
+      "quality": 0.075,
+      "macro": 0.027,
+      "contrarian": 0.066,
+      "longterm": 0.069,
+      "regime": "bear"
+    },
+    "CRDO": {
+      "mom": 0.042,
+      "value": 0.155,
+      "quality": 0.316,
+      "macro": 0.042,
+      "contrarian": 0.078,
+      "longterm": 0.237,
+      "regime": "bear"
+    },
+    "CRH": {
+      "mom": 0.398,
+      "value": 0.562,
+      "quality": 0.377,
+      "macro": 0.514,
+      "contrarian": 0.351,
+      "longterm": 0.261,
+      "regime": "bear"
+    },
+    "CRM": {
+      "mom": 0.822,
+      "value": 0.694,
+      "quality": 0.587,
+      "macro": 0.204,
+      "contrarian": 0.462,
+      "longterm": 0.438,
+      "regime": "bear"
+    },
+    "CRSP": {
+      "mom": 0.581,
+      "value": 0.954,
+      "quality": 0.066,
+      "macro": 0.246,
+      "contrarian": 0.559,
+      "longterm": 0.093,
+      "regime": "bear"
+    },
+    "CRWD": {
+      "mom": 0.958,
+      "value": 0.027,
+      "quality": 0.413,
+      "macro": 0.228,
+      "contrarian": 0.114,
+      "longterm": 0.916,
+      "regime": "bear"
+    },
+    "CSCO": {
+      "mom": 0.443,
+      "value": 0.516,
+      "quality": 0.843,
+      "macro": 0.61,
+      "contrarian": 0.339,
+      "longterm": 0.892,
+      "regime": "bear"
+    },
+    "CVS": {
+      "mom": 0.56,
+      "value": 0.685,
+      "quality": 0.19,
+      "macro": 0.565,
+      "contrarian": 0.429,
+      "longterm": 0.285,
+      "regime": "bear"
+    },
+    "D05.SI": {
+      "mom": 0.762,
+      "value": 0.785,
+      "quality": 0.669,
+      "macro": 0.931,
+      "contrarian": 0.586,
+      "longterm": 0.781,
+      "regime": "bear"
+    },
+    "DBC": {
+      "mom": 0.738,
+      "value": 0,
+      "quality": 0.732,
+      "macro": 0.853,
+      "contrarian": 0.793,
+      "longterm": 0.856,
+      "regime": "bear"
+    },
+    "DDOG": {
+      "mom": 0.28,
+      "value": 0.037,
+      "quality": 0.446,
+      "macro": 0.192,
+      "contrarian": 0.06,
+      "longterm": 0.631,
+      "regime": "bear"
+    },
+    "DELL": {
+      "mom": 0.569,
+      "value": 0.329,
+      "quality": 0.108,
+      "macro": 0.15,
+      "contrarian": 0.186,
+      "longterm": 0.88,
+      "regime": "bear"
+    },
+    "DELTA.BK": {
+      "mom": 0.054,
+      "value": 0.046,
+      "quality": 0.223,
+      "macro": 0.321,
+      "contrarian": 0.051,
+      "longterm": 0.225,
+      "regime": "bear"
+    },
+    "DLR": {
+      "mom": 0.355,
+      "value": 0.205,
+      "quality": 0.723,
+      "macro": 0.715,
+      "contrarian": 0.309,
+      "longterm": 0.7,
+      "regime": "bear"
+    },
+    "DNN": {
+      "mom": 0.099,
+      "value": 0.42,
+      "quality": 0.012,
+      "macro": 0.201,
+      "contrarian": 0.183,
+      "longterm": 0.012,
+      "regime": "bear"
+    },
+    "DXCM": {
+      "mom": 0.843,
+      "value": 0.584,
+      "quality": 0.533,
+      "macro": 0.273,
+      "contrarian": 0.471,
+      "longterm": 0.787,
+      "regime": "bear"
+    },
+    "DXJ": {
+      "mom": 0.651,
+      "value": 0,
+      "quality": 0.789,
+      "macro": 0.916,
+      "contrarian": 0.793,
+      "longterm": 0.784,
+      "regime": "bear"
+    },
+    "ECL": {
+      "mom": 0.877,
+      "value": 0.626,
+      "quality": 0.654,
+      "macro": 0.808,
+      "contrarian": 0.598,
+      "longterm": 0.727,
+      "regime": "bear"
+    },
+    "ECO": {
+      "mom": 1.0,
+      "value": 0.644,
+      "quality": 0.973,
+      "macro": 0.462,
+      "contrarian": 0.465,
+      "longterm": 1.0,
+      "regime": "bear"
+    },
+    "EIDO": {
+      "mom": 0.136,
+      "value": 0,
+      "quality": 0.346,
+      "macro": 0.312,
+      "contrarian": 0.417,
+      "longterm": 0.114,
+      "regime": "bear"
+    },
+    "ELV": {
+      "mom": 0.849,
+      "value": 0.959,
+      "quality": 0.235,
+      "macro": 0.486,
+      "contrarian": 0.883,
+      "longterm": 0.535,
+      "regime": "bear"
+    },
+    "EMR": {
+      "mom": 0.828,
+      "value": 0.79,
+      "quality": 0.717,
+      "macro": 0.748,
+      "contrarian": 0.688,
+      "longterm": 0.808,
+      "regime": "bear"
+    },
+    "ENPH": {
+      "mom": 0.169,
+      "value": 0.137,
+      "quality": 0.084,
+      "macro": 0.054,
+      "contrarian": 0.069,
+      "longterm": 0.099,
+      "regime": "bear"
+    },
+    "EPHE": {
+      "mom": 0.377,
+      "value": 0,
+      "quality": 0.666,
+      "macro": 0.778,
+      "contrarian": 0.769,
+      "longterm": 0.474,
+      "regime": "bear"
+    },
+    "EPI": {
+      "mom": 0.536,
+      "value": 0,
+      "quality": 0.729,
+      "macro": 0.85,
+      "contrarian": 0.934,
+      "longterm": 0.462,
+      "regime": "bear"
+    },
+    "EQIX": {
+      "mom": 0.672,
+      "value": 0.32,
+      "quality": 0.675,
+      "macro": 0.676,
+      "contrarian": 0.405,
+      "longterm": 0.805,
+      "regime": "bear"
+    },
+    "EQT": {
+      "mom": 0.298,
+      "value": 0.553,
+      "quality": 0.97,
+      "macro": 0.661,
+      "contrarian": 0.357,
+      "longterm": 0.772,
+      "regime": "bear"
+    },
+    "ETN": {
+      "mom": 0.346,
+      "value": 0.452,
+      "quality": 0.352,
+      "macro": 0.453,
+      "contrarian": 0.336,
+      "longterm": 0.291,
+      "regime": "bear"
+    },
+    "EURUSD=X": {
+      "mom": 0.44,
+      "value": 0,
+      "quality": 0.898,
+      "macro": 0.985,
+      "contrarian": 0.94,
+      "longterm": 0.574,
+      "regime": "bear"
+    },
+    "EW": {
+      "mom": 0.952,
+      "value": 0.808,
+      "quality": 0.87,
+      "macro": 0.55,
+      "contrarian": 0.757,
+      "longterm": 0.868,
+      "regime": "bear"
+    },
+    "EWJ": {
+      "mom": 0.554,
+      "value": 0,
+      "quality": 0.747,
+      "macro": 0.886,
+      "contrarian": 0.793,
+      "longterm": 0.634,
+      "regime": "bear"
+    },
+    "EWM": {
+      "mom": 0.407,
+      "value": 0,
+      "quality": 0.822,
+      "macro": 0.949,
+      "contrarian": 0.922,
+      "longterm": 0.619,
+      "regime": "bear"
+    },
+    "F": {
+      "mom": 0.455,
+      "value": 0.662,
+      "quality": 0.136,
+      "macro": 0.508,
+      "contrarian": 0.384,
+      "longterm": 0.183,
+      "regime": "bear"
+    },
+    "FBTC": {
+      "mom": 0.717,
+      "value": 0,
+      "quality": 0.367,
+      "macro": 0.342,
+      "contrarian": 0.604,
+      "longterm": 0.192,
+      "regime": "bear"
+    },
+    "FCG": {
+      "mom": 0.59,
+      "value": 0,
+      "quality": 0.636,
+      "macro": 0.742,
+      "contrarian": 0.793,
+      "longterm": 0.745,
+      "regime": "bear"
+    },
+    "FCX": {
+      "mom": 0.485,
+      "value": 0.594,
+      "quality": 0.44,
+      "macro": 0.52,
+      "contrarian": 0.375,
+      "longterm": 0.829,
+      "regime": "bear"
+    },
+    "FINX": {
+      "mom": 0.605,
+      "value": 0,
+      "quality": 0.443,
+      "macro": 0.429,
+      "contrarian": 0.679,
+      "longterm": 0.216,
+      "regime": "bear"
+    },
+    "FIW": {
+      "mom": 0.819,
+      "value": 0,
+      "quality": 0.777,
+      "macro": 0.907,
+      "contrarian": 0.979,
+      "longterm": 0.556,
+      "regime": "bear"
+    },
+    "FIX": {
+      "mom": 0.036,
+      "value": 0.224,
+      "quality": 0.139,
+      "macro": 0.174,
+      "contrarian": 0.138,
+      "longterm": 0.234,
+      "regime": "bear"
+    },
+    "FLEX": {
+      "mom": 0.027,
+      "value": 0.242,
+      "quality": 0.057,
+      "macro": 0.138,
+      "contrarian": 0.123,
+      "longterm": 0.15,
+      "regime": "bear"
+    },
+    "FLNC": {
+      "mom": 0.003,
+      "value": 0.114,
+      "quality": 0.03,
+      "macro": 0.024,
+      "contrarian": 0.012,
+      "longterm": 0.015,
+      "regime": "bear"
+    },
+    "FLR": {
+      "mom": 0.69,
+      "value": 0.717,
+      "quality": 0.096,
+      "macro": 0.517,
+      "contrarian": 0.468,
+      "longterm": 0.132,
+      "regime": "bear"
+    },
+    "FN": {
+      "mom": 0.051,
+      "value": 0.215,
+      "quality": 0.054,
+      "macro": 0.078,
+      "contrarian": 0.117,
+      "longterm": 0.075,
+      "regime": "bear"
+    },
+    "FSLR": {
+      "mom": 0.389,
+      "value": 0.53,
+      "quality": 0.617,
+      "macro": 0.369,
+      "contrarian": 0.276,
+      "longterm": 0.306,
+      "regime": "bear"
+    },
+    "FTNT": {
+      "mom": 0.41,
+      "value": 0.187,
+      "quality": 0.771,
+      "macro": 0.267,
+      "contrarian": 0.174,
+      "longterm": 0.919,
+      "regime": "bear"
+    },
+    "FXE": {
+      "mom": 0.401,
+      "value": 0,
+      "quality": 0.901,
+      "macro": 0.988,
+      "contrarian": 0.793,
+      "longterm": 0.586,
+      "regime": "bear"
+    },
+    "FXI": {
+      "mom": 0.446,
+      "value": 0,
+      "quality": 0.678,
+      "macro": 0.796,
+      "contrarian": 0.904,
+      "longterm": 0.399,
+      "regime": "bear"
+    },
+    "GBPUSD=X": {
+      "mom": 0.509,
+      "value": 0,
+      "quality": 0.91,
+      "macro": 0.994,
+      "contrarian": 0.985,
+      "longterm": 0.64,
+      "regime": "bear"
+    },
+    "GC=F": {
+      "mom": 0.313,
+      "value": 0,
+      "quality": 0.639,
+      "macro": 0.751,
+      "contrarian": 0.682,
+      "longterm": 0.505,
+      "regime": "bear"
+    },
+    "GD": {
+      "mom": 0.473,
+      "value": 0.763,
+      "quality": 0.386,
+      "macro": 0.844,
+      "contrarian": 0.577,
+      "longterm": 0.363,
+      "regime": "bear"
+    },
+    "GDX": {
+      "mom": 0.425,
+      "value": 0,
+      "quality": 0.422,
+      "macro": 0.399,
+      "contrarian": 0.67,
+      "longterm": 0.547,
+      "regime": "bear"
+    },
+    "GDXJ": {
+      "mom": 0.304,
+      "value": 0,
+      "quality": 0.355,
+      "macro": 0.33,
+      "contrarian": 0.568,
+      "longterm": 0.514,
+      "regime": "bear"
+    },
+    "GEV": {
+      "mom": 0.151,
+      "value": 0.247,
+      "quality": 0.277,
+      "macro": 0.384,
+      "contrarian": 0.204,
+      "longterm": 0.625,
+      "regime": "bear"
+    },
+    "GILD": {
+      "mom": 0.967,
+      "value": 0.909,
+      "quality": 0.702,
+      "macro": 0.73,
+      "contrarian": 0.748,
+      "longterm": 0.898,
+      "regime": "bear"
+    },
+    "GLD": {
+      "mom": 0.319,
+      "value": 0,
+      "quality": 0.611,
+      "macro": 0.682,
+      "contrarian": 0.658,
+      "longterm": 0.48,
+      "regime": "bear"
+    },
+    "GLW": {
+      "mom": 0.072,
+      "value": 0.105,
+      "quality": 0.16,
+      "macro": 0.162,
+      "contrarian": 0.063,
+      "longterm": 0.381,
+      "regime": "bear"
+    },
+    "GOLD": {
+      "mom": 0.274,
+      "value": 0.434,
+      "quality": 0.093,
+      "macro": 0.291,
+      "contrarian": 0.231,
+      "longterm": 0.477,
+      "regime": "bear"
+    },
+    "GOOGL": {
+      "mom": 0.145,
+      "value": 0.466,
+      "quality": 0.949,
+      "macro": 0.562,
+      "contrarian": 0.318,
+      "longterm": 0.802,
+      "regime": "bear"
+    },
+    "GPN": {
+      "mom": 0.985,
+      "value": 0.995,
+      "quality": 0.307,
+      "macro": 0.315,
+      "contrarian": 0.931,
+      "longterm": 0.553,
+      "regime": "bear"
+    },
+    "GRID": {
+      "mom": 0.193,
+      "value": 0,
+      "quality": 0.63,
+      "macro": 0.703,
+      "contrarian": 0.7,
+      "longterm": 0.465,
+      "regime": "bear"
+    },
+    "GSAT": {
+      "mom": 0.75,
+      "value": 0.064,
+      "quality": 0.563,
+      "macro": 0.862,
+      "contrarian": 0.264,
+      "longterm": 0.937,
+      "regime": "bear"
+    },
+    "GULF.BK": {
+      "mom": 0.708,
+      "value": 0.689,
+      "quality": 0.578,
+      "macro": 0.841,
+      "contrarian": 0.553,
+      "longterm": 0.832,
+      "regime": "bear"
+    },
+    "HACK": {
+      "mom": 0.816,
+      "value": 0,
+      "quality": 0.545,
+      "macro": 0.571,
+      "contrarian": 0.781,
+      "longterm": 0.724,
+      "regime": "bear"
+    },
+    "HCA": {
+      "mom": 0.78,
+      "value": 0.868,
+      "quality": 0.449,
+      "macro": 0.538,
+      "contrarian": 0.667,
+      "longterm": 0.471,
+      "regime": "bear"
+    },
+    "HDB": {
+      "mom": 0.623,
+      "value": 0.457,
+      "quality": 0.214,
+      "macro": 0.468,
+      "contrarian": 0.291,
+      "longterm": 0.117,
+      "regime": "bear"
+    },
+    "HDFCBANK.NS": {
+      "mom": 0.617,
+      "value": 0.731,
+      "quality": 0.304,
+      "macro": 0.67,
+      "contrarian": 0.456,
+      "longterm": 0.201,
+      "regime": "bear"
+    },
+    "HEWJ": {
+      "mom": 0.566,
+      "value": 0,
+      "quality": 0.762,
+      "macro": 0.895,
+      "contrarian": 0.793,
+      "longterm": 0.73,
+      "regime": "bear"
+    },
+    "HG=F": {
+      "mom": 0.63,
+      "value": 0,
+      "quality": 0.735,
+      "macro": 0.856,
+      "contrarian": 0.793,
+      "longterm": 0.757,
+      "regime": "bear"
+    },
+    "HIMS": {
+      "mom": 0.488,
+      "value": 0.178,
+      "quality": 0.157,
+      "macro": 0.069,
+      "contrarian": 0.177,
+      "longterm": 0.102,
+      "regime": "bear"
+    },
+    "HPE": {
+      "mom": 0.804,
+      "value": 0.397,
+      "quality": 0.181,
+      "macro": 0.234,
+      "contrarian": 0.225,
+      "longterm": 0.922,
+      "regime": "bear"
+    },
+    "HSAI": {
+      "mom": 0.139,
+      "value": 0.274,
+      "quality": 0.172,
+      "macro": 0.144,
+      "contrarian": 0.153,
+      "longterm": 0.111,
+      "regime": "bear"
+    },
+    "HUMN": {
+      "mom": 0.187,
+      "value": 0,
+      "quality": 0.515,
+      "macro": 0.526,
+      "contrarian": 0.556,
+      "longterm": 0.297,
+      "regime": "bear"
+    },
+    "IAU": {
+      "mom": 0.322,
+      "value": 0,
+      "quality": 0.614,
+      "macro": 0.685,
+      "contrarian": 0.661,
+      "longterm": 0.483,
+      "regime": "bear"
+    },
+    "IBB": {
+      "mom": 0.907,
+      "value": 0,
+      "quality": 0.699,
+      "macro": 0.823,
+      "contrarian": 0.97,
+      "longterm": 0.82,
+      "regime": "bear"
+    },
+    "IBIT": {
+      "mom": 0.714,
+      "value": 0,
+      "quality": 0.361,
+      "macro": 0.339,
+      "contrarian": 0.601,
+      "longterm": 0.189,
+      "regime": "bear"
+    },
+    "IBM": {
+      "mom": 0.614,
+      "value": 0.525,
+      "quality": 0.648,
+      "macro": 0.547,
+      "contrarian": 0.363,
+      "longterm": 0.405,
+      "regime": "bear"
+    },
+    "IBN": {
+      "mom": 0.937,
+      "value": 0.982,
+      "quality": 0.337,
+      "macro": 0.718,
+      "contrarian": 0.919,
+      "longterm": 0.387,
+      "regime": "bear"
+    },
+    "ICLN": {
+      "mom": 0.253,
+      "value": 0,
+      "quality": 0.56,
+      "macro": 0.604,
+      "contrarian": 0.574,
+      "longterm": 0.345,
+      "regime": "bear"
+    },
+    "IGF": {
+      "mom": 0.494,
+      "value": 0,
+      "quality": 0.849,
+      "macro": 0.964,
+      "contrarian": 0.955,
+      "longterm": 0.67,
+      "regime": "bear"
+    },
+    "IGV": {
+      "mom": 0.693,
+      "value": 0,
+      "quality": 0.518,
+      "macro": 0.529,
+      "contrarian": 0.793,
+      "longterm": 0.303,
+      "regime": "bear"
+    },
+    "IHE": {
+      "mom": 0.886,
+      "value": 0,
+      "quality": 0.768,
+      "macro": 0.904,
+      "contrarian": 0.991,
+      "longterm": 0.874,
+      "regime": "bear"
+    },
+    "IHF": {
+      "mom": 0.867,
+      "value": 0,
+      "quality": 0.657,
+      "macro": 0.763,
+      "contrarian": 0.982,
+      "longterm": 0.712,
+      "regime": "bear"
+    },
+    "IHI": {
+      "mom": 0.735,
+      "value": 0,
+      "quality": 0.62,
+      "macro": 0.691,
+      "contrarian": 0.913,
+      "longterm": 0.42,
+      "regime": "bear"
+    },
+    "ILMN": {
+      "mom": 0.949,
+      "value": 0.265,
+      "quality": 0.334,
+      "macro": 0.108,
+      "contrarian": 0.24,
+      "longterm": 0.928,
+      "regime": "bear"
+    },
+    "INDA": {
+      "mom": 0.578,
+      "value": 0,
+      "quality": 0.714,
+      "macro": 0.838,
+      "contrarian": 0.937,
+      "longterm": 0.459,
+      "regime": "bear"
+    },
+    "INDY": {
+      "mom": 0.654,
+      "value": 0,
+      "quality": 0.693,
+      "macro": 0.811,
+      "contrarian": 0.928,
+      "longterm": 0.45,
+      "regime": "bear"
+    },
+    "INFY": {
+      "mom": 0.545,
+      "value": 0.393,
+      "quality": 0.25,
+      "macro": 0.324,
+      "contrarian": 0.237,
+      "longterm": 0.195,
+      "regime": "bear"
+    },
+    "INFY.NS": {
+      "mom": 0.669,
+      "value": 0.566,
+      "quality": 0.313,
+      "macro": 0.447,
+      "contrarian": 0.36,
+      "longterm": 0.24,
+      "regime": "bear"
+    },
+    "INTC": {
+      "mom": 0.066,
+      "value": 0.087,
+      "quality": 0.045,
+      "macro": 0.072,
+      "contrarian": 0.045,
+      "longterm": 0.342,
+      "regime": "bear"
+    },
+    "IPAY": {
+      "mom": 0.792,
+      "value": 0,
+      "quality": 0.584,
+      "macro": 0.637,
+      "contrarian": 0.949,
+      "longterm": 0.378,
+      "regime": "bear"
+    },
+    "IRWD": {
+      "mom": 0.66,
+      "value": 0.922,
+      "quality": 0.542,
+      "macro": 0.111,
+      "contrarian": 0.547,
+      "longterm": 0.982,
+      "regime": "bear"
+    },
+    "ISRG": {
+      "mom": 0.645,
+      "value": 0.324,
+      "quality": 0.753,
+      "macro": 0.438,
+      "contrarian": 0.306,
+      "longterm": 0.489,
+      "regime": "bear"
+    },
+    "ITA": {
+      "mom": 0.325,
+      "value": 0,
+      "quality": 0.681,
+      "macro": 0.799,
+      "contrarian": 0.754,
+      "longterm": 0.511,
+      "regime": "bear"
+    },
+    "IYR": {
+      "mom": 0.521,
+      "value": 0,
+      "quality": 0.801,
+      "macro": 0.934,
+      "contrarian": 0.961,
+      "longterm": 0.652,
+      "regime": "bear"
+    },
+    "J": {
+      "mom": 0.889,
+      "value": 0.831,
+      "quality": 0.253,
+      "macro": 0.583,
+      "contrarian": 0.676,
+      "longterm": 0.264,
+      "regime": "bear"
+    },
+    "JCI": {
+      "mom": 0.542,
+      "value": 0.648,
+      "quality": 0.494,
+      "macro": 0.652,
+      "contrarian": 0.486,
+      "longterm": 0.55,
+      "regime": "bear"
+    },
+    "JD": {
+      "mom": 0.428,
+      "value": 0.945,
+      "quality": 0.12,
+      "macro": 0.363,
+      "contrarian": 0.619,
+      "longterm": 0.138,
+      "regime": "bear"
+    },
+    "JNJ": {
+      "mom": 0.91,
+      "value": 0.858,
+      "quality": 0.931,
+      "macro": 0.859,
+      "contrarian": 0.778,
+      "longterm": 0.961,
+      "regime": "bear"
+    },
+    "JXN": {
+      "mom": 0.837,
+      "value": 0.991,
+      "quality": 0.569,
+      "macro": 0.766,
+      "contrarian": 0.793,
+      "longterm": 0.865,
+      "regime": "bear"
+    },
+    "KBANK.BK": {
+      "mom": 0.858,
+      "value": 0.968,
+      "quality": 0.503,
+      "macro": 0.889,
+      "contrarian": 0.76,
+      "longterm": 0.793,
+      "regime": "bear"
+    },
+    "KLAC": {
+      "mom": 0.127,
+      "value": 0.146,
+      "quality": 0.581,
+      "macro": 0.216,
+      "contrarian": 0.105,
+      "longterm": 0.685,
+      "regime": "bear"
+    },
+    "KMI": {
+      "mom": 0.602,
+      "value": 0.671,
+      "quality": 0.807,
+      "macro": 0.82,
+      "contrarian": 0.526,
+      "longterm": 0.814,
+      "regime": "bear"
+    },
+    "KOID": {
+      "mom": 0.202,
+      "value": 0,
+      "quality": 0.575,
+      "macro": 0.631,
+      "contrarian": 0.643,
+      "longterm": 0.502,
+      "regime": "bear"
+    },
+    "KWEB": {
+      "mom": 0.295,
+      "value": 0,
+      "quality": 0.512,
+      "macro": 0.523,
+      "contrarian": 0.535,
+      "longterm": 0.21,
+      "regime": "bear"
+    },
+    "LEU": {
+      "mom": 0.039,
+      "value": 0.091,
+      "quality": 0.06,
+      "macro": 0.036,
+      "contrarian": 0.027,
+      "longterm": 0.039,
+      "regime": "bear"
+    },
+    "LH.BK": {
+      "mom": 0.452,
+      "value": 0.799,
+      "quality": 0.31,
+      "macro": 0.489,
+      "contrarian": 0.52,
+      "longterm": 0.27,
+      "regime": "bear"
+    },
+    "LIT": {
+      "mom": 0.148,
+      "value": 0,
+      "quality": 0.572,
+      "macro": 0.628,
+      "contrarian": 0.538,
+      "longterm": 0.432,
+      "regime": "bear"
+    },
+    "LLY": {
+      "mom": 0.982,
+      "value": 0.703,
+      "quality": 0.976,
+      "macro": 0.673,
+      "contrarian": 0.634,
+      "longterm": 0.973,
+      "regime": "bear"
+    },
+    "LMT": {
+      "mom": 0.608,
+      "value": 0.667,
+      "quality": 0.238,
+      "macro": 0.595,
+      "contrarian": 0.489,
+      "longterm": 0.417,
+      "regime": "bear"
+    },
+    "LNG": {
+      "mom": 0.834,
+      "value": 0.726,
+      "quality": 0.461,
+      "macro": 0.598,
+      "contrarian": 0.502,
+      "longterm": 0.754,
+      "regime": "bear"
+    },
+    "LRCX": {
+      "mom": 0.166,
+      "value": 0.192,
+      "quality": 0.398,
+      "macro": 0.171,
+      "contrarian": 0.12,
+      "longterm": 0.601,
+      "regime": "bear"
+    },
+    "LUNR": {
+      "mom": 0.03,
+      "value": 0.142,
+      "quality": 0.018,
+      "macro": 0.009,
+      "contrarian": 0.033,
+      "longterm": 0.072,
+      "regime": "bear"
+    },
+    "MA": {
+      "mom": 0.961,
+      "value": 0.753,
+      "quality": 0.994,
+      "macro": 0.775,
+      "contrarian": 0.685,
+      "longterm": 0.97,
+      "regime": "bear"
+    },
+    "MAGS": {
+      "mom": 0.62,
+      "value": 0,
+      "quality": 0.69,
+      "macro": 0.805,
+      "contrarian": 0.793,
+      "longterm": 0.523,
+      "regime": "bear"
+    },
+    "MCHI": {
+      "mom": 0.37,
+      "value": 0,
+      "quality": 0.672,
+      "macro": 0.787,
+      "contrarian": 0.742,
+      "longterm": 0.333,
+      "regime": "bear"
+    },
+    "MCK": {
+      "mom": 0.991,
+      "value": 0.932,
+      "quality": 0.175,
+      "macro": 0.655,
+      "contrarian": 0.892,
+      "longterm": 0.354,
+      "regime": "bear"
+    },
+    "MDT": {
+      "mom": 0.97,
+      "value": 0.963,
+      "quality": 0.78,
+      "macro": 0.625,
+      "contrarian": 0.889,
+      "longterm": 0.79,
+      "regime": "bear"
+    },
+    "META": {
+      "mom": 0.657,
+      "value": 0.607,
+      "quality": 0.934,
+      "macro": 0.456,
+      "contrarian": 0.414,
+      "longterm": 0.778,
+      "regime": "bear"
+    },
+    "MLM": {
+      "mom": 0.392,
+      "value": 0.388,
+      "quality": 0.605,
+      "macro": 0.589,
+      "contrarian": 0.312,
+      "longterm": 0.36,
+      "regime": "bear"
+    },
+    "MLPX": {
+      "mom": 0.596,
+      "value": 0,
+      "quality": 0.765,
+      "macro": 0.898,
+      "contrarian": 0.793,
+      "longterm": 0.763,
+      "regime": "bear"
+    },
+    "MOD": {
+      "mom": 0.006,
+      "value": 0.128,
+      "quality": 0.087,
+      "macro": 0.09,
+      "contrarian": 0.042,
+      "longterm": 0.078,
+      "regime": "bear"
+    },
+    "MP": {
+      "mom": 0.06,
+      "value": 0.05,
+      "quality": 0.117,
+      "macro": 0.18,
+      "contrarian": 0.054,
+      "longterm": 0.09,
+      "regime": "bear"
+    },
+    "MRVL": {
+      "mom": 0.205,
+      "value": 0.123,
+      "quality": 0.262,
+      "macro": 0.096,
+      "contrarian": 0.081,
+      "longterm": 0.796,
+      "regime": "bear"
+    },
+    "MSFT": {
+      "mom": 0.904,
+      "value": 0.826,
+      "quality": 0.952,
+      "macro": 0.586,
+      "contrarian": 0.709,
+      "longterm": 0.835,
+      "regime": "bear"
+    },
+    "MSTR": {
+      "mom": 0.587,
+      "value": 0.384,
+      "quality": 0.127,
+      "macro": 0.015,
+      "contrarian": 0.192,
+      "longterm": 0.084,
+      "regime": "bear"
+    },
+    "MU": {
+      "mom": 0.383,
+      "value": 0.47,
+      "quality": 0.958,
+      "macro": 0.231,
+      "contrarian": 0.219,
+      "longterm": 0.997,
+      "regime": "bear"
+    },
+    "MUFG": {
+      "mom": 0.759,
+      "value": 0.676,
+      "quality": 0.383,
+      "macro": 0.772,
+      "contrarian": 0.517,
+      "longterm": 0.661,
+      "regime": "bear"
+    },
+    "NBIS": {
+      "mom": 0.19,
+      "value": 0.342,
+      "quality": 0.232,
+      "macro": 0.081,
+      "contrarian": 0.162,
+      "longterm": 0.435,
+      "regime": "bear"
+    },
+    "NEE": {
+      "mom": 0.524,
+      "value": 0.772,
+      "quality": 0.967,
+      "macro": 0.784,
+      "contrarian": 0.595,
+      "longterm": 0.862,
+      "regime": "bear"
+    },
+    "NEM": {
+      "mom": 0.777,
+      "value": 0.913,
+      "quality": 0.895,
+      "macro": 0.474,
+      "contrarian": 0.673,
+      "longterm": 0.955,
+      "regime": "bear"
+    },
+    "NET": {
+      "mom": 0.813,
+      "value": 0.018,
+      "quality": 0.325,
+      "macro": 0.261,
+      "contrarian": 0.093,
+      "longterm": 0.571,
+      "regime": "bear"
+    },
+    "NG=F": {
+      "mom": 0.599,
+      "value": 0,
+      "quality": 0.241,
+      "macro": 0.195,
+      "contrarian": 0.327,
+      "longterm": 0.129,
+      "regime": "bear"
+    },
+    "NLR": {
+      "mom": 0.117,
+      "value": 0,
+      "quality": 0.404,
+      "macro": 0.381,
+      "contrarian": 0.423,
+      "longterm": 0.156,
+      "regime": "bear"
+    },
+    "NOC": {
+      "mom": 0.431,
+      "value": 0.429,
+      "quality": 0.274,
+      "macro": 0.553,
+      "contrarian": 0.297,
+      "longterm": 0.258,
+      "regime": "bear"
+    },
+    "NOW": {
+      "mom": 0.557,
+      "value": 0.288,
+      "quality": 0.301,
+      "macro": 0.117,
+      "contrarian": 0.18,
+      "longterm": 0.165,
+      "regime": "bear"
+    },
+    "NTLA": {
+      "mom": 0.265,
+      "value": 0.63,
+      "quality": 0.027,
+      "macro": 0.045,
+      "contrarian": 0.321,
+      "longterm": 0.051,
+      "regime": "bear"
+    },
+    "NU": {
+      "mom": 0.226,
+      "value": 0.498,
+      "quality": 0.205,
+      "macro": 0.27,
+      "contrarian": 0.27,
+      "longterm": 0.147,
+      "regime": "bear"
+    },
+    "NVDA": {
+      "mom": 0.413,
+      "value": 0.653,
+      "quality": 0.988,
+      "macro": 0.568,
+      "contrarian": 0.432,
+      "longterm": 0.889,
+      "regime": "bear"
+    },
+    "NVO": {
+      "mom": 0.334,
+      "value": 0.521,
+      "quality": 0.84,
+      "macro": 0.258,
+      "contrarian": 0.294,
+      "longterm": 0.562,
+      "regime": "bear"
+    },
+    "NVT": {
+      "mom": 0.142,
+      "value": 0.306,
+      "quality": 0.193,
+      "macro": 0.207,
+      "contrarian": 0.189,
+      "longterm": 0.255,
+      "regime": "bear"
+    },
+    "O": {
+      "mom": 0.5,
+      "value": 0.507,
+      "quality": 0.979,
+      "macro": 0.871,
+      "contrarian": 0.474,
+      "longterm": 0.931,
+      "regime": "bear"
+    },
+    "OKLO": {
+      "mom": 0.009,
+      "value": 0.132,
+      "quality": 0.051,
+      "macro": 0.012,
+      "contrarian": 0.024,
+      "longterm": 0.042,
+      "regime": "bear"
+    },
+    "OKTA": {
+      "mom": 0.997,
+      "value": 0.183,
+      "quality": 0.229,
+      "macro": 0.03,
+      "contrarian": 0.207,
+      "longterm": 0.952,
+      "regime": "bear"
+    },
+    "ON": {
+      "mom": 0.111,
+      "value": 0.228,
+      "quality": 0.22,
+      "macro": 0.21,
+      "contrarian": 0.135,
+      "longterm": 0.495,
+      "regime": "bear"
+    },
+    "ORCL": {
+      "mom": 0.108,
+      "value": 0.279,
+      "quality": 0.458,
+      "macro": 0.177,
+      "contrarian": 0.141,
+      "longterm": 0.174,
+      "regime": "bear"
+    },
+    "PANW": {
+      "mom": 0.87,
+      "value": 0.068,
+      "quality": 0.452,
+      "macro": 0.276,
+      "contrarian": 0.156,
+      "longterm": 0.859,
+      "regime": "bear"
+    },
+    "PAVE": {
+      "mom": 0.292,
+      "value": 0,
+      "quality": 0.741,
+      "macro": 0.865,
+      "contrarian": 0.793,
+      "longterm": 0.592,
+      "regime": "bear"
+    },
+    "PDBC": {
+      "mom": 0.729,
+      "value": 0,
+      "quality": 0.708,
+      "macro": 0.829,
+      "contrarian": 0.793,
+      "longterm": 0.853,
+      "regime": "bear"
+    },
+    "PDD": {
+      "mom": 0.316,
+      "value": 0.493,
+      "quality": 0.602,
+      "macro": 0.45,
+      "contrarian": 0.243,
+      "longterm": 0.243,
+      "regime": "bear"
+    },
+    "PHO": {
+      "mom": 0.831,
+      "value": 0,
+      "quality": 0.783,
+      "macro": 0.91,
+      "contrarian": 0.976,
+      "longterm": 0.583,
+      "regime": "bear"
+    },
+    "PL": {
+      "mom": 0.015,
+      "value": 0.164,
+      "quality": 0.015,
+      "macro": 0.099,
+      "contrarian": 0.039,
+      "longterm": 0.06,
+      "regime": "bear"
+    },
+    "PLD": {
+      "mom": 0.349,
+      "value": 0.338,
+      "quality": 0.985,
+      "macro": 0.814,
+      "contrarian": 0.378,
+      "longterm": 0.91,
+      "regime": "bear"
+    },
+    "PLTR": {
+      "mom": 0.696,
+      "value": 0.059,
+      "quality": 0.955,
+      "macro": 0.309,
+      "contrarian": 0.165,
+      "longterm": 0.739,
+      "regime": "bear"
+    },
+    "PNR": {
+      "mom": 0.533,
+      "value": 0.438,
+      "quality": 0.331,
+      "macro": 0.36,
+      "contrarian": 0.255,
+      "longterm": 0.168,
+      "regime": "bear"
+    },
+    "PPA": {
+      "mom": 0.307,
+      "value": 0,
+      "quality": 0.711,
+      "macro": 0.835,
+      "contrarian": 0.775,
+      "longterm": 0.517,
+      "regime": "bear"
+    },
+    "PSX": {
+      "mom": 0.946,
+      "value": 0.822,
+      "quality": 0.268,
+      "macro": 0.658,
+      "contrarian": 0.523,
+      "longterm": 0.913,
+      "regime": "bear"
+    },
+    "PTT.BK": {
+      "mom": 0.774,
+      "value": 0.941,
+      "quality": 0.401,
+      "macro": 0.925,
+      "contrarian": 0.691,
+      "longterm": 0.649,
+      "regime": "bear"
+    },
+    "PTTEP.BK": {
+      "mom": 0.633,
+      "value": 0.877,
+      "quality": 0.922,
+      "macro": 0.619,
+      "contrarian": 0.583,
+      "longterm": 0.949,
+      "regime": "bear"
+    },
+    "PWR": {
+      "mom": 0.16,
+      "value": 0.311,
+      "quality": 0.142,
+      "macro": 0.357,
+      "contrarian": 0.234,
+      "longterm": 0.3,
+      "regime": "bear"
+    },
+    "PYPL": {
+      "mom": 0.919,
+      "value": 0.927,
+      "quality": 0.202,
+      "macro": 0.183,
+      "contrarian": 0.655,
+      "longterm": 0.213,
+      "regime": "bear"
+    },
+    "QBTS": {
+      "mom": 0.024,
+      "value": 0.251,
+      "quality": 0.145,
+      "macro": 0.051,
+      "contrarian": 0.075,
+      "longterm": 0.087,
+      "regime": "bear"
+    },
+    "QCOM": {
+      "mom": 0.491,
+      "value": 0.425,
+      "quality": 0.509,
+      "macro": 0.327,
+      "contrarian": 0.273,
+      "longterm": 0.423,
+      "regime": "bear"
+    },
+    "QQQ": {
+      "mom": 0.512,
+      "value": 0,
+      "quality": 0.726,
+      "macro": 0.847,
+      "contrarian": 0.793,
+      "longterm": 0.568,
+      "regime": "bear"
+    },
+    "QTUM": {
+      "mom": 0.38,
+      "value": 0,
+      "quality": 0.551,
+      "macro": 0.577,
+      "contrarian": 0.637,
+      "longterm": 0.526,
+      "regime": "bear"
+    },
+    "QUAL": {
+      "mom": 0.705,
+      "value": 0,
+      "quality": 0.855,
+      "macro": 0.97,
+      "contrarian": 0.793,
+      "longterm": 0.718,
+      "regime": "bear"
+    },
+    "QUBT": {
+      "mom": 0.12,
+      "value": 0.365,
+      "quality": 0.009,
+      "macro": 0.093,
+      "contrarian": 0.168,
+      "longterm": 0.006,
+      "regime": "bear"
+    },
+    "REET": {
+      "mom": 0.503,
+      "value": 0,
+      "quality": 0.831,
+      "macro": 0.955,
+      "contrarian": 0.943,
+      "longterm": 0.682,
+      "regime": "bear"
+    },
+    "REGN": {
+      "mom": 0.94,
+      "value": 0.918,
+      "quality": 0.566,
+      "macro": 0.378,
+      "contrarian": 0.721,
+      "longterm": 0.844,
+      "regime": "bear"
+    },
+    "RELIANCE.NS": {
+      "mom": 0.464,
+      "value": 0.708,
+      "quality": 0.392,
+      "macro": 0.634,
+      "contrarian": 0.48,
+      "longterm": 0.288,
+      "regime": "bear"
+    },
+    "REMX": {
+      "mom": 0.057,
+      "value": 0,
+      "quality": 0.373,
+      "macro": 0.348,
+      "contrarian": 0.369,
+      "longterm": 0.222,
+      "regime": "bear"
+    },
+    "RGTI": {
+      "mom": 0.096,
+      "value": 0.26,
+      "quality": 0.063,
+      "macro": 0.039,
+      "contrarian": 0.087,
+      "longterm": 0.048,
+      "regime": "bear"
+    },
+    "RIO": {
+      "mom": 0.208,
+      "value": 0.699,
+      "quality": 0.536,
+      "macro": 0.706,
+      "contrarian": 0.426,
+      "longterm": 0.715,
+      "regime": "bear"
+    },
+    "RKLB": {
+      "mom": 0.063,
+      "value": 0.005,
+      "quality": 0.048,
+      "macro": 0.105,
+      "contrarian": 0.003,
+      "longterm": 0.105,
+      "regime": "bear"
+    },
+    "ROBO": {
+      "mom": 0.199,
+      "value": 0,
+      "quality": 0.623,
+      "macro": 0.697,
+      "contrarian": 0.697,
+      "longterm": 0.498,
+      "regime": "bear"
+    },
+    "ROK": {
+      "mom": 0.404,
+      "value": 0.379,
+      "quality": 0.59,
+      "macro": 0.613,
+      "contrarian": 0.33,
+      "longterm": 0.565,
+      "regime": "bear"
+    },
+    "ROP": {
+      "mom": 0.988,
+      "value": 0.9,
+      "quality": 0.858,
+      "macro": 0.444,
+      "contrarian": 0.766,
+      "longterm": 0.766,
+      "regime": "bear"
+    },
+    "RSP": {
+      "mom": 0.756,
+      "value": 0,
+      "quality": 0.861,
+      "macro": 0.973,
+      "contrarian": 0.973,
+      "longterm": 0.748,
+      "regime": "bear"
+    },
+    "RTX": {
+      "mom": 0.461,
+      "value": 0.58,
+      "quality": 0.416,
+      "macro": 0.781,
+      "contrarian": 0.444,
+      "longterm": 0.447,
+      "regime": "bear"
+    },
+    "S": {
+      "mom": 0.852,
+      "value": 0.21,
+      "quality": 0.105,
+      "macro": 0.075,
+      "contrarian": 0.282,
+      "longterm": 0.336,
+      "regime": "bear"
+    },
+    "SBLK": {
+      "mom": 0.663,
+      "value": 0.84,
+      "quality": 0.684,
+      "macro": 0.64,
+      "contrarian": 0.532,
+      "longterm": 0.934,
+      "regime": "bear"
+    },
+    "SCC.BK": {
+      "mom": 0.572,
+      "value": 0.74,
+      "quality": 0.154,
+      "macro": 0.405,
+      "contrarian": 0.508,
+      "longterm": 0.279,
+      "regime": "bear"
+    },
+    "SCCO": {
+      "mom": 0.476,
+      "value": 0.489,
+      "quality": 0.886,
+      "macro": 0.465,
+      "contrarian": 0.366,
+      "longterm": 0.907,
+      "regime": "bear"
+    },
+    "SEDG": {
+      "mom": 0.154,
+      "value": 0.055,
+      "quality": 0.024,
+      "macro": 0.033,
+      "contrarian": 0.018,
+      "longterm": 0.021,
+      "regime": "bear"
+    },
+    "SEZL": {
+      "mom": 0.994,
+      "value": 0.575,
+      "quality": 0.539,
+      "macro": 0.135,
+      "contrarian": 0.408,
+      "longterm": 0.985,
+      "regime": "bear"
+    },
+    "SGOV": {
+      "mom": 0.72,
+      "value": 0,
+      "quality": 0.928,
+      "macro": 1.0,
+      "contrarian": 0.997,
+      "longterm": 0.709,
+      "regime": "bear"
+    },
+    "SHLD": {
+      "mom": 0.268,
+      "value": 0,
+      "quality": 0.651,
+      "macro": 0.76,
+      "contrarian": 0.652,
+      "longterm": 0.375,
+      "regime": "bear"
+    },
+    "SI=F": {
+      "mom": 0.133,
+      "value": 0,
+      "quality": 0.358,
+      "macro": 0.333,
+      "contrarian": 0.354,
+      "longterm": 0.357,
+      "regime": "bear"
+    },
+    "SLV": {
+      "mom": 0.13,
+      "value": 0,
+      "quality": 0.343,
+      "macro": 0.303,
+      "contrarian": 0.348,
+      "longterm": 0.33,
+      "regime": "bear"
+    },
+    "SMCI": {
+      "mom": 0.358,
+      "value": 0.447,
+      "quality": 0.042,
+      "macro": 0.06,
+      "contrarian": 0.216,
+      "longterm": 0.054,
+      "regime": "bear"
+    },
+    "SMH": {
+      "mom": 0.328,
+      "value": 0,
+      "quality": 0.47,
+      "macro": 0.471,
+      "contrarian": 0.571,
+      "longterm": 0.646,
+      "regime": "bear"
+    },
+    "SMIN": {
+      "mom": 0.699,
+      "value": 0,
+      "quality": 0.66,
+      "macro": 0.769,
+      "contrarian": 0.958,
+      "longterm": 0.441,
+      "regime": "bear"
+    },
+    "SMR": {
+      "mom": 0.018,
+      "value": 0.11,
+      "quality": 0.033,
+      "macro": 0.006,
+      "contrarian": 0.009,
+      "longterm": 0.018,
+      "regime": "bear"
+    },
+    "SNDK": {
+      "mom": 0.102,
+      "value": 0.233,
+      "quality": 0.819,
+      "macro": 0.057,
+      "contrarian": 0.084,
+      "longterm": 0.991,
+      "regime": "bear"
+    },
+    "SNOW": {
+      "mom": 0.976,
+      "value": 0.023,
+      "quality": 0.151,
+      "macro": 0.156,
+      "contrarian": 0.096,
+      "longterm": 0.267,
+      "regime": "bear"
+    },
+    "SONY": {
+      "mom": 0.955,
+      "value": 0.721,
+      "quality": 0.295,
+      "macro": 0.58,
+      "contrarian": 0.55,
+      "longterm": 0.273,
+      "regime": "bear"
+    },
+    "SOXQ": {
+      "mom": 0.289,
+      "value": 0,
+      "quality": 0.425,
+      "macro": 0.414,
+      "contrarian": 0.514,
+      "longterm": 0.607,
+      "regime": "bear"
+    },
+    "SOXX": {
+      "mom": 0.271,
+      "value": 0,
+      "quality": 0.41,
+      "macro": 0.39,
+      "contrarian": 0.492,
+      "longterm": 0.643,
+      "regime": "bear"
+    },
+    "SPG": {
+      "mom": 0.883,
+      "value": 0.658,
+      "quality": 1.0,
+      "macro": 0.883,
+      "contrarian": 0.646,
+      "longterm": 0.988,
+      "regime": "bear"
+    },
+    "SPY": {
+      "mom": 0.639,
+      "value": 0,
+      "quality": 0.834,
+      "macro": 0.958,
+      "contrarian": 0.793,
+      "longterm": 0.676,
+      "regime": "bear"
+    },
+    "SWKS": {
+      "mom": 0.925,
+      "value": 0.845,
+      "quality": 0.178,
+      "macro": 0.186,
+      "contrarian": 0.625,
+      "longterm": 0.327,
+      "regime": "bear"
+    },
+    "SYK": {
+      "mom": 0.678,
+      "value": 0.712,
+      "quality": 0.663,
+      "macro": 0.498,
+      "contrarian": 0.498,
+      "longterm": 0.529,
+      "regime": "bear"
+    },
+    "TAN": {
+      "mom": 0.238,
+      "value": 0,
+      "quality": 0.37,
+      "macro": 0.345,
+      "contrarian": 0.483,
+      "longterm": 0.252,
+      "regime": "bear"
+    },
+    "TCS.NS": {
+      "mom": 0.687,
+      "value": 0.621,
+      "quality": 0.428,
+      "macro": 0.42,
+      "contrarian": 0.42,
+      "longterm": 0.276,
+      "regime": "bear"
+    },
+    "THD": {
+      "mom": 0.53,
+      "value": 0,
+      "quality": 0.696,
+      "macro": 0.817,
+      "contrarian": 0.793,
+      "longterm": 0.637,
+      "regime": "bear"
+    },
+    "TM": {
+      "mom": 0.783,
+      "value": 0.836,
+      "quality": 0.265,
+      "macro": 0.592,
+      "contrarian": 0.589,
+      "longterm": 0.321,
+      "regime": "bear"
+    },
+    "TSLA": {
+      "mom": 0.395,
+      "value": 0.014,
+      "quality": 0.166,
+      "macro": 0.417,
+      "contrarian": 0.072,
+      "longterm": 0.141,
+      "regime": "bear"
+    },
+    "TSM": {
+      "mom": 0.47,
+      "value": 0.589,
+      "quality": 0.964,
+      "macro": 0.541,
+      "contrarian": 0.393,
+      "longterm": 0.943,
+      "regime": "bear"
+    },
+    "TT": {
+      "mom": 0.229,
+      "value": 0.539,
+      "quality": 0.53,
+      "macro": 0.724,
+      "contrarian": 0.402,
+      "longterm": 0.39,
+      "regime": "bear"
+    },
+    "UEC": {
+      "mom": 0.033,
+      "value": 0.269,
+      "quality": 0.006,
+      "macro": 0.126,
+      "contrarian": 0.09,
+      "longterm": 0.003,
+      "regime": "bear"
+    },
+    "UFO": {
+      "mom": 0.181,
+      "value": 0,
+      "quality": 0.485,
+      "macro": 0.492,
+      "contrarian": 0.45,
+      "longterm": 0.453,
+      "regime": "bear"
+    },
+    "UNH": {
+      "mom": 0.753,
+      "value": 0.817,
+      "quality": 0.187,
+      "macro": 0.441,
+      "contrarian": 0.628,
+      "longterm": 0.348,
+      "regime": "bear"
+    },
+    "URA": {
+      "mom": 0.087,
+      "value": 0,
+      "quality": 0.38,
+      "macro": 0.351,
+      "contrarian": 0.411,
+      "longterm": 0.171,
+      "regime": "bear"
+    },
+    "URI": {
+      "mom": 0.771,
+      "value": 0.749,
+      "quality": 0.506,
+      "macro": 0.559,
+      "contrarian": 0.541,
+      "longterm": 0.703,
+      "regime": "bear"
+    },
+    "URNM": {
+      "mom": 0.123,
+      "value": 0,
+      "quality": 0.34,
+      "macro": 0.3,
+      "contrarian": 0.381,
+      "longterm": 0.198,
+      "regime": "bear"
+    },
+    "USDCAD=X": {
+      "mom": 0.732,
+      "value": 0,
+      "quality": 0.892,
+      "macro": 0.982,
+      "contrarian": 0.793,
+      "longterm": 0.598,
+      "regime": "bear"
+    },
+    "USDCNH=X": {
+      "mom": 0,
+      "value": 0,
+      "quality": 0,
+      "macro": 0.288,
+      "contrarian": 0.793,
+      "longterm": 0.429,
+      "regime": "bear"
+    },
+    "USDINR=X": {
+      "mom": 0.675,
+      "value": 0,
+      "quality": 0.907,
+      "macro": 0.991,
+      "contrarian": 0.793,
+      "longterm": 0.694,
+      "regime": "bear"
+    },
+    "USDJPY=X": {
+      "mom": 0.479,
+      "value": 0,
+      "quality": 0.88,
+      "macro": 0.976,
+      "contrarian": 0.793,
+      "longterm": 0.613,
+      "regime": "bear"
+    },
+    "USDMXN=X": {
+      "mom": 0.84,
+      "value": 0,
+      "quality": 0.756,
+      "macro": 0.892,
+      "contrarian": 0.994,
+      "longterm": 0.544,
+      "regime": "bear"
+    },
+    "USDTHB=X": {
+      "mom": 0.741,
+      "value": 0,
+      "quality": 0.825,
+      "macro": 0.952,
+      "contrarian": 0.793,
+      "longterm": 0.577,
+      "regime": "bear"
+    },
+    "USO": {
+      "mom": 0.864,
+      "value": 0,
+      "quality": 0.482,
+      "macro": 0.483,
+      "contrarian": 0.91,
+      "longterm": 0.964,
+      "regime": "bear"
+    },
+    "UUP": {
+      "mom": 0.789,
+      "value": 0,
+      "quality": 0.883,
+      "macro": 0.979,
+      "contrarian": 1.0,
+      "longterm": 0.673,
+      "regime": "bear"
+    },
+    "UVXY": {
+      "mom": 0.373,
+      "value": 0,
+      "quality": 0.069,
+      "macro": 0.003,
+      "contrarian": 0.285,
+      "longterm": 0.033,
+      "regime": "bear"
+    },
+    "V": {
+      "mom": 0.964,
+      "value": 0.804,
+      "quality": 0.997,
+      "macro": 0.79,
+      "contrarian": 0.718,
+      "longterm": 0.979,
+      "regime": "bear"
+    },
+    "VG": {
+      "mom": 0.518,
+      "value": 0.511,
+      "quality": 0.247,
+      "macro": 0.147,
+      "contrarian": 0.288,
+      "longterm": 0.736,
+      "regime": "bear"
+    },
+    "VKTX": {
+      "mom": 0.241,
+      "value": 0.635,
+      "quality": 0.021,
+      "macro": 0.021,
+      "contrarian": 0.324,
+      "longterm": 0.024,
+      "regime": "bear"
+    },
+    "VLTO": {
+      "mom": 0.979,
+      "value": 0.886,
+      "quality": 0.828,
+      "macro": 0.721,
+      "contrarian": 0.886,
+      "longterm": 0.811,
+      "regime": "bear"
+    },
+    "VMC": {
+      "mom": 0.548,
+      "value": 0.571,
+      "quality": 0.434,
+      "macro": 0.649,
+      "contrarian": 0.459,
+      "longterm": 0.369,
+      "regime": "bear"
+    },
+    "VNM": {
+      "mom": 0.386,
+      "value": 0,
+      "quality": 0.705,
+      "macro": 0.826,
+      "contrarian": 0.907,
+      "longterm": 0.508,
+      "regime": "bear"
+    },
+    "VNQ": {
+      "mom": 0.527,
+      "value": 0,
+      "quality": 0.804,
+      "macro": 0.937,
+      "contrarian": 0.964,
+      "longterm": 0.667,
+      "regime": "bear"
+    },
+    "VNQI": {
+      "mom": 0.419,
+      "value": 0,
+      "quality": 0.792,
+      "macro": 0.919,
+      "contrarian": 0.898,
+      "longterm": 0.52,
+      "regime": "bear"
+    },
+    "VOO": {
+      "mom": 0.642,
+      "value": 0,
+      "quality": 0.837,
+      "macro": 0.961,
+      "contrarian": 0.793,
+      "longterm": 0.679,
+      "regime": "bear"
+    },
+    "VRT": {
+      "mom": 0.069,
+      "value": 0.169,
+      "quality": 0.184,
+      "macro": 0.159,
+      "contrarian": 0.129,
+      "longterm": 0.249,
+      "regime": "bear"
+    },
+    "VRTX": {
+      "mom": 0.913,
+      "value": 0.767,
+      "quality": 0.919,
+      "macro": 0.736,
+      "contrarian": 0.712,
+      "longterm": 0.901,
+      "regime": "bear"
+    },
+    "VST": {
+      "mom": 0.223,
+      "value": 0.443,
+      "quality": 0.226,
+      "macro": 0.252,
+      "contrarian": 0.267,
+      "longterm": 0.144,
+      "regime": "bear"
+    },
+    "VXX": {
+      "mom": 0.458,
+      "value": 0,
+      "quality": 0.111,
+      "macro": 0.018,
+      "contrarian": 0.435,
+      "longterm": 0.081,
+      "regime": "bear"
+    },
+    "WCLD": {
+      "mom": 0.901,
+      "value": 0,
+      "quality": 0.322,
+      "macro": 0.285,
+      "contrarian": 0.793,
+      "longterm": 0.411,
+      "regime": "bear"
+    },
+    "WELL": {
+      "mom": 0.855,
+      "value": 0.151,
+      "quality": 0.642,
+      "macro": 0.874,
+      "contrarian": 0.372,
+      "longterm": 0.823,
+      "regime": "bear"
+    },
+    "WIT": {
+      "mom": 0.768,
+      "value": 0.543,
+      "quality": 0.199,
+      "macro": 0.264,
+      "contrarian": 0.342,
+      "longterm": 0.177,
+      "regime": "bear"
+    },
+    "WMB": {
+      "mom": 0.286,
+      "value": 0.484,
+      "quality": 0.913,
+      "macro": 0.688,
+      "contrarian": 0.396,
+      "longterm": 0.841,
+      "regime": "bear"
+    },
+    "XBI": {
+      "mom": 0.795,
+      "value": 0,
+      "quality": 0.633,
+      "macro": 0.712,
+      "contrarian": 0.916,
+      "longterm": 0.817,
+      "regime": "bear"
+    },
+    "XHE": {
+      "mom": 0.846,
+      "value": 0,
+      "quality": 0.527,
+      "macro": 0.544,
+      "contrarian": 0.952,
+      "longterm": 0.538,
+      "regime": "bear"
+    },
+    "XLI": {
+      "mom": 0.337,
+      "value": 0,
+      "quality": 0.795,
+      "macro": 0.922,
+      "contrarian": 0.793,
+      "longterm": 0.604,
+      "regime": "bear"
+    },
+    "XLV": {
+      "mom": 0.934,
+      "value": 0,
+      "quality": 0.786,
+      "macro": 0.913,
+      "contrarian": 0.988,
+      "longterm": 0.799,
+      "regime": "bear"
+    },
+    "XSD": {
+      "mom": 0.277,
+      "value": 0,
+      "quality": 0.407,
+      "macro": 0.387,
+      "contrarian": 0.511,
+      "longterm": 0.532,
+      "regime": "bear"
+    },
+    "XYL": {
+      "mom": 0.259,
+      "value": 0.406,
+      "quality": 0.349,
+      "macro": 0.435,
+      "contrarian": 0.261,
+      "longterm": 0.186,
+      "regime": "bear"
+    },
+    "XYZ": {
+      "mom": 0.88,
+      "value": 0.973,
+      "quality": 0.163,
+      "macro": 0.168,
+      "contrarian": 0.901,
+      "longterm": 0.315,
+      "regime": "bear"
+    },
+    "ZC=F": {
+      "mom": 0.611,
+      "value": 0,
+      "quality": 0.491,
+      "macro": 0.495,
+      "contrarian": 0.745,
+      "longterm": 0.366,
+      "regime": "bear"
+    },
+    "ZS": {
+      "mom": 0.895,
+      "value": 0.119,
+      "quality": 0.256,
+      "macro": 0.12,
+      "contrarian": 0.144,
+      "longterm": 0.159,
+      "regime": "bear"
+    },
+    "ZW=F": {
+      "mom": 0.551,
+      "value": 0,
+      "quality": 0.389,
+      "macro": 0.366,
+      "contrarian": 0.694,
+      "longterm": 0.339,
+      "regime": "bear"
+    }
+  }
+}

@@ -1,0 +1,6606 @@
+{
+  "meta": {
+    "generated_utc": "2026-11-08T04:04:51Z",
+    "as_of": "2026-11-06",
+    "mdaem_as_of": "2026-10-09",
+    "universe_size": 333,
+    "book_size": 44,
+    "min_tier": "STARTER",
+    "top_n": 20
+  },
+  "summary": {
+    "add": 23,
+    "start": 87,
+    "hold": 33,
+    "watch": 68,
+    "trim": 3,
+    "reject": 0
+  },
+  "recommendations": [
+    {
+      "ticker": "BEN",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (value, contrarian); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.81,
+        "value": 0.977,
+        "quality": 0.473,
+        "macro": 0.664,
+        "contrarian": 0.895,
+        "longterm": 0.871
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.1,
+      "rev_yoy": 0.14,
+      "off_52w_high": -0.096,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 81%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "KBANK.BK",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.858,
+        "value": 0.968,
+        "quality": 0.503,
+        "macro": 0.889,
+        "contrarian": 0.76,
+        "longterm": 0.793
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.0,
+      "rev_yoy": 0.03,
+      "off_52w_high": -0.116,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 86%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XYZ",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.88,
+        "value": 0.973,
+        "quality": 0.163,
+        "macro": 0.168,
+        "contrarian": 0.901,
+        "longterm": 0.315
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.9,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.09,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 88%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AAPL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, quality); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.873,
+        "value": 0.612,
+        "quality": 0.904,
+        "macro": 0.868,
+        "contrarian": 0.616,
+        "longterm": 0.883
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 35.1,
+      "rev_yoy": 0.16,
+      "off_52w_high": -0.013,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 87%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CNC",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.892,
+        "value": 0.936,
+        "quality": 0.099,
+        "macro": 0.249,
+        "contrarian": 0.706,
+        "longterm": 0.76
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.2,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.058,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 89%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MCK",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.991,
+        "value": 0.932,
+        "quality": 0.175,
+        "macro": 0.655,
+        "contrarian": 0.892,
+        "longterm": 0.354
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.6,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.055,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 99%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PYPL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.919,
+        "value": 0.927,
+        "quality": 0.202,
+        "macro": 0.183,
+        "contrarian": 0.655,
+        "longterm": 0.213
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 9.6,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.259,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 92%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SEZL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, longterm); off 32% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 82,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.994,
+        "value": 0.575,
+        "quality": 0.539,
+        "macro": 0.135,
+        "contrarian": 0.408,
+        "longterm": 0.985
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 19.3,
+      "rev_yoy": 0.52,
+      "off_52w_high": -0.318,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 99%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ADBE",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "cheap; off 33% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.563,
+        "value": 0.557,
+        "quality": 0.798,
+        "macro": 0.222,
+        "contrarian": 0.315,
+        "longterm": 0.426
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 8.8,
+      "rev_yoy": 0.13,
+      "off_52w_high": -0.327,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AEM",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "multi-sleeve (quality, longterm); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.765,
+        "value": 0.616,
+        "quality": 0.877,
+        "macro": 0.306,
+        "contrarian": 0.399,
+        "longterm": 0.877
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.3,
+      "rev_yoy": 0.35,
+      "off_52w_high": -0.247,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GOLD",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "cheap; off 34% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.274,
+        "value": 0.434,
+        "quality": 0.093,
+        "macro": 0.291,
+        "contrarian": 0.231,
+        "longterm": 0.477
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.9,
+      "rev_yoy": 0.99,
+      "off_52w_high": -0.344,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SCCO",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "multi-sleeve (quality, longterm); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.476,
+        "value": 0.489,
+        "quality": 0.886,
+        "macro": 0.465,
+        "contrarian": 0.366,
+        "longterm": 0.907
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.8,
+      "rev_yoy": 0.41,
+      "off_52w_high": -0.048,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ZS",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "top-mom; off 30% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.895,
+        "value": 0.119,
+        "quality": 0.256,
+        "macro": 0.12,
+        "contrarian": 0.144,
+        "longterm": 0.159
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 41.6,
+      "rev_yoy": 0.25,
+      "off_52w_high": -0.305,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 90%); fwd P/E expands above 54x (now 41.6x); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BLK",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-value; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.825,
+        "value": 0.904,
+        "quality": 0.774,
+        "macro": 0.745,
+        "contrarian": 0.763,
+        "longterm": 0.742
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.9,
+      "rev_yoy": 0.31,
+      "off_52w_high": -0.081,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 82%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRM",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.822,
+        "value": 0.694,
+        "quality": 0.587,
+        "macro": 0.204,
+        "contrarian": 0.462,
+        "longterm": 0.438
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.3,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.133,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 82%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRSP",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-value; off 29% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.581,
+        "value": 0.954,
+        "quality": 0.066,
+        "macro": 0.246,
+        "contrarian": 0.559,
+        "longterm": 0.093
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -15.2,
+      "rev_yoy": 10.41,
+      "off_52w_high": -0.287,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CSCO",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-longterm; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.443,
+        "value": 0.516,
+        "quality": 0.843,
+        "macro": 0.61,
+        "contrarian": 0.339,
+        "longterm": 0.892
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 21.1,
+      "rev_yoy": 0.18,
+      "off_52w_high": -0.082,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "D05.SI",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-macro; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.762,
+        "value": 0.785,
+        "quality": 0.669,
+        "macro": 0.931,
+        "contrarian": 0.586,
+        "longterm": 0.781
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.5,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.067,
+      "themes": [
+        "asean-thailand",
+        "reits"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "J",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-mom; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.889,
+        "value": 0.831,
+        "quality": 0.253,
+        "macro": 0.583,
+        "contrarian": 0.676,
+        "longterm": 0.264
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.8,
+      "rev_yoy": 0.34,
+      "off_52w_high": -0.145,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 89%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NU",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.226,
+        "value": 0.498,
+        "quality": 0.205,
+        "macro": 0.27,
+        "contrarian": 0.27,
+        "longterm": 0.147
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.3,
+      "rev_yoy": 0.52,
+      "off_52w_high": -0.141,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    }
+  ],
+  "full_ranking": [
+    {
+      "ticker": "BEN",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (value, contrarian); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.81,
+        "value": 0.977,
+        "quality": 0.473,
+        "macro": 0.664,
+        "contrarian": 0.895,
+        "longterm": 0.871
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.1,
+      "rev_yoy": 0.14,
+      "off_52w_high": -0.096,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 81%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "KBANK.BK",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.858,
+        "value": 0.968,
+        "quality": 0.503,
+        "macro": 0.889,
+        "contrarian": 0.76,
+        "longterm": 0.793
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.0,
+      "rev_yoy": 0.03,
+      "off_52w_high": -0.116,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 86%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XYZ",
+      "action": "ADD",
+      "confidence": 90,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.88,
+        "value": 0.973,
+        "quality": 0.163,
+        "macro": 0.168,
+        "contrarian": 0.901,
+        "longterm": 0.315
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.9,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.09,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 88%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AAPL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, quality); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.873,
+        "value": 0.612,
+        "quality": 0.904,
+        "macro": 0.868,
+        "contrarian": 0.616,
+        "longterm": 0.883
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 35.1,
+      "rev_yoy": 0.16,
+      "off_52w_high": -0.013,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 87%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CNC",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.892,
+        "value": 0.936,
+        "quality": 0.099,
+        "macro": 0.249,
+        "contrarian": 0.706,
+        "longterm": 0.76
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.2,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.058,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 89%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MCK",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.991,
+        "value": 0.932,
+        "quality": 0.175,
+        "macro": 0.655,
+        "contrarian": 0.892,
+        "longterm": 0.354
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.6,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.055,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 99%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PYPL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.919,
+        "value": 0.927,
+        "quality": 0.202,
+        "macro": 0.183,
+        "contrarian": 0.655,
+        "longterm": 0.213
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 9.6,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.259,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 92%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SEZL",
+      "action": "ADD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, longterm); off 32% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 82,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.994,
+        "value": 0.575,
+        "quality": 0.539,
+        "macro": 0.135,
+        "contrarian": 0.408,
+        "longterm": 0.985
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 19.3,
+      "rev_yoy": 0.52,
+      "off_52w_high": -0.318,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 99%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ADBE",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "cheap; off 33% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.563,
+        "value": 0.557,
+        "quality": 0.798,
+        "macro": 0.222,
+        "contrarian": 0.315,
+        "longterm": 0.426
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 8.8,
+      "rev_yoy": 0.13,
+      "off_52w_high": -0.327,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AEM",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "multi-sleeve (quality, longterm); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.765,
+        "value": 0.616,
+        "quality": 0.877,
+        "macro": 0.306,
+        "contrarian": 0.399,
+        "longterm": 0.877
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.3,
+      "rev_yoy": 0.35,
+      "off_52w_high": -0.247,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GOLD",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "cheap; off 34% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.274,
+        "value": 0.434,
+        "quality": 0.093,
+        "macro": 0.291,
+        "contrarian": 0.231,
+        "longterm": 0.477
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.9,
+      "rev_yoy": 0.99,
+      "off_52w_high": -0.344,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SCCO",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "multi-sleeve (quality, longterm); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.476,
+        "value": 0.489,
+        "quality": 0.886,
+        "macro": 0.465,
+        "contrarian": 0.366,
+        "longterm": 0.907
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.8,
+      "rev_yoy": 0.41,
+      "off_52w_high": -0.048,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ZS",
+      "action": "ADD",
+      "confidence": 80,
+      "confidence_rationale": "top-mom; off 30% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.895,
+        "value": 0.119,
+        "quality": 0.256,
+        "macro": 0.12,
+        "contrarian": 0.144,
+        "longterm": 0.159
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 41.6,
+      "rev_yoy": 0.25,
+      "off_52w_high": -0.305,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 90%); fwd P/E expands above 54x (now 41.6x); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BLK",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-value; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.825,
+        "value": 0.904,
+        "quality": 0.774,
+        "macro": 0.745,
+        "contrarian": 0.763,
+        "longterm": 0.742
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.9,
+      "rev_yoy": 0.31,
+      "off_52w_high": -0.081,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 82%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRM",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.822,
+        "value": 0.694,
+        "quality": 0.587,
+        "macro": 0.204,
+        "contrarian": 0.462,
+        "longterm": 0.438
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.3,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.133,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 82%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRSP",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-value; off 29% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.581,
+        "value": 0.954,
+        "quality": 0.066,
+        "macro": 0.246,
+        "contrarian": 0.559,
+        "longterm": 0.093
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -15.2,
+      "rev_yoy": 10.41,
+      "off_52w_high": -0.287,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CSCO",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-longterm; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.443,
+        "value": 0.516,
+        "quality": 0.843,
+        "macro": 0.61,
+        "contrarian": 0.339,
+        "longterm": 0.892
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 21.1,
+      "rev_yoy": 0.18,
+      "off_52w_high": -0.082,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "D05.SI",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-macro; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.762,
+        "value": 0.785,
+        "quality": 0.669,
+        "macro": 0.931,
+        "contrarian": 0.586,
+        "longterm": 0.781
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.5,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.067,
+      "themes": [
+        "asean-thailand",
+        "reits"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "J",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-mom; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.889,
+        "value": 0.831,
+        "quality": 0.253,
+        "macro": 0.583,
+        "contrarian": 0.676,
+        "longterm": 0.264
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.8,
+      "rev_yoy": 0.34,
+      "off_52w_high": -0.145,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 89%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NU",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.226,
+        "value": 0.498,
+        "quality": 0.205,
+        "macro": 0.27,
+        "contrarian": 0.27,
+        "longterm": 0.147
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.3,
+      "rev_yoy": 0.52,
+      "off_52w_high": -0.141,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SMCI",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; off 28% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 82,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.358,
+        "value": 0.447,
+        "quality": 0.042,
+        "macro": 0.06,
+        "contrarian": 0.216,
+        "longterm": 0.054
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 7.9,
+      "rev_yoy": 0.93,
+      "off_52w_high": -0.278,
+      "themes": [
+        "ai-infrastructure",
+        "data-center-cooling"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SONY",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "top-mom; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.955,
+        "value": 0.721,
+        "quality": 0.295,
+        "macro": 0.58,
+        "contrarian": 0.55,
+        "longterm": 0.273
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 20.3,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.203,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 96%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "VG",
+      "action": "ADD",
+      "confidence": 75,
+      "confidence_rationale": "cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.518,
+        "value": 0.511,
+        "quality": 0.247,
+        "macro": 0.147,
+        "contrarian": 0.288,
+        "longterm": 0.736
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.1,
+      "rev_yoy": 0.48,
+      "off_52w_high": -0.246,
+      "themes": [
+        "natural-gas-lng"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FBTC",
+      "action": "START",
+      "confidence": 73,
+      "confidence_rationale": "off 32% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 76,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.717,
+        "value": 0,
+        "quality": 0.367,
+        "macro": 0.342,
+        "contrarian": 0.604,
+        "longterm": 0.192
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.322,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IBIT",
+      "action": "START",
+      "confidence": 73,
+      "confidence_rationale": "off 32% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 76,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.714,
+        "value": 0,
+        "quality": 0.361,
+        "macro": 0.339,
+        "contrarian": 0.601,
+        "longterm": 0.189
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.323,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AFRM",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 77,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.666,
+        "value": 0.639,
+        "quality": 0.467,
+        "macro": 0.153,
+        "contrarian": 0.438,
+        "longterm": 0.393
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.7,
+      "rev_yoy": 0.33,
+      "off_52w_high": -0.059,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AMAT",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 30% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 76,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.196,
+        "value": 0.174,
+        "quality": 0.431,
+        "macro": 0.213,
+        "contrarian": 0.108,
+        "longterm": 0.769
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.4,
+      "rev_yoy": 0.25,
+      "off_52w_high": -0.298,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CGNX",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.235,
+        "value": 0.301,
+        "quality": 0.488,
+        "macro": 0.24,
+        "contrarian": 0.213,
+        "longterm": 0.664
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 31.0,
+      "rev_yoy": 0.17,
+      "off_52w_high": -0.13,
+      "themes": [
+        "automation-robotics"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CLS",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 78,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.045,
+        "value": 0.237,
+        "quality": 0.081,
+        "macro": 0.129,
+        "contrarian": 0.126,
+        "longterm": 0.063
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.4,
+      "rev_yoy": 0.62,
+      "off_52w_high": -0.233,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "COHR",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 27% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.048,
+        "value": 0.219,
+        "quality": 0.114,
+        "macro": 0.063,
+        "contrarian": 0.132,
+        "longterm": 0.492
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 22.3,
+      "rev_yoy": 0.34,
+      "off_52w_high": -0.268,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRDO",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 28% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 82,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.042,
+        "value": 0.155,
+        "quality": 0.316,
+        "macro": 0.042,
+        "contrarian": 0.078,
+        "longterm": 0.237
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 22.3,
+      "rev_yoy": 1.15,
+      "off_52w_high": -0.284,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "DXCM",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.843,
+        "value": 0.584,
+        "quality": 0.533,
+        "macro": 0.273,
+        "contrarian": 0.471,
+        "longterm": 0.787
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 26.9,
+      "rev_yoy": 0.13,
+      "off_52w_high": -0.089,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 84%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FIX",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 74,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.036,
+        "value": 0.224,
+        "quality": 0.139,
+        "macro": 0.174,
+        "contrarian": 0.138,
+        "longterm": 0.234
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 28.5,
+      "rev_yoy": 0.5,
+      "off_52w_high": -0.169,
+      "themes": [
+        "data-center-cooling",
+        "infrastructure-capex"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FLEX",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 79,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.027,
+        "value": 0.242,
+        "quality": 0.057,
+        "macro": 0.138,
+        "contrarian": 0.123,
+        "longterm": 0.15
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 17.0,
+      "rev_yoy": 0.21,
+      "off_52w_high": -0.261,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "LRCX",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.166,
+        "value": 0.192,
+        "quality": 0.398,
+        "macro": 0.171,
+        "contrarian": 0.12,
+        "longterm": 0.601
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.1,
+      "rev_yoy": 0.3,
+      "off_52w_high": -0.263,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MUFG",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.759,
+        "value": 0.676,
+        "quality": 0.383,
+        "macro": 0.772,
+        "contrarian": 0.517,
+        "longterm": 0.661
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 21.7,
+      "rev_yoy": 0.29,
+      "off_52w_high": -0.073,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NBIS",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 80,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.19,
+        "value": 0.342,
+        "quality": 0.232,
+        "macro": 0.081,
+        "contrarian": 0.162,
+        "longterm": 0.435
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -62.1,
+      "rev_yoy": 4.54,
+      "off_52w_high": -0.229,
+      "themes": [
+        "ai-infrastructure"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NOW",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.557,
+        "value": 0.288,
+        "quality": 0.301,
+        "macro": 0.117,
+        "contrarian": 0.18,
+        "longterm": 0.165
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 28.1,
+      "rev_yoy": 0.24,
+      "off_52w_high": -0.256,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NVT",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 77,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.142,
+        "value": 0.306,
+        "quality": 0.193,
+        "macro": 0.207,
+        "contrarian": 0.189,
+        "longterm": 0.255
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 25.7,
+      "rev_yoy": 0.53,
+      "off_52w_high": -0.091,
+      "themes": [
+        "data-center-cooling"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PWR",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 77,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.16,
+        "value": 0.311,
+        "quality": 0.142,
+        "macro": 0.357,
+        "contrarian": 0.234,
+        "longterm": 0.3
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 35.7,
+      "rev_yoy": 0.41,
+      "off_52w_high": -0.101,
+      "themes": [
+        "power-grid-electrification",
+        "infrastructure-capex",
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "QCOM",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "off 29% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.491,
+        "value": 0.425,
+        "quality": 0.509,
+        "macro": 0.327,
+        "contrarian": 0.273,
+        "longterm": 0.423
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 17.2,
+      "rev_yoy": -0.04,
+      "off_52w_high": -0.294,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SCC.BK",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.572,
+        "value": 0.74,
+        "quality": 0.154,
+        "macro": 0.405,
+        "contrarian": 0.508,
+        "longterm": 0.279
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 19.1,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.004,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "URI",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.771,
+        "value": 0.749,
+        "quality": 0.506,
+        "macro": 0.559,
+        "contrarian": 0.541,
+        "longterm": 0.703
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.4,
+      "rev_yoy": 0.12,
+      "off_52w_high": -0.093,
+      "themes": [
+        "infrastructure-capex"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "000333.SZ",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.861,
+        "value": 0.986,
+        "quality": 0.521,
+        "macro": 0.88,
+        "contrarian": 0.925,
+        "longterm": 0.688
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.5,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.073,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 86%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CPN.BK",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (value, quality); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.723,
+        "value": 0.95,
+        "quality": 0.946,
+        "macro": 0.757,
+        "contrarian": 0.733,
+        "longterm": 0.904
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.3,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.101,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GPN",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 60,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.985,
+        "value": 0.995,
+        "quality": 0.307,
+        "macro": 0.315,
+        "contrarian": 0.931,
+        "longterm": 0.553
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 5.1,
+      "rev_yoy": 0.69,
+      "off_52w_high": -0.131,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 98%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IBN",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 60,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.937,
+        "value": 0.982,
+        "quality": 0.337,
+        "macro": 0.718,
+        "contrarian": 0.919,
+        "longterm": 0.387
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.9,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.146,
+      "themes": [
+        "india-em-growth"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 94%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MDT",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.97,
+        "value": 0.963,
+        "quality": 0.78,
+        "macro": 0.625,
+        "contrarian": 0.889,
+        "longterm": 0.79
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.8,
+      "rev_yoy": 0.14,
+      "off_52w_high": -0.132,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 97%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ROP",
+      "action": "START",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap; off 29% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.988,
+        "value": 0.9,
+        "quality": 0.858,
+        "macro": 0.444,
+        "contrarian": 0.766,
+        "longterm": 0.766
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.9,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.29,
+      "themes": [
+        "water-resource-scarcity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 99%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ARKF",
+      "action": "START",
+      "confidence": 68,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.627,
+        "value": 0,
+        "quality": 0.497,
+        "macro": 0.502,
+        "contrarian": 0.715,
+        "longterm": 0.246
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.188,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BITQ",
+      "action": "START",
+      "confidence": 68,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.232,
+        "value": 0,
+        "quality": 0.289,
+        "macro": 0.255,
+        "contrarian": 0.505,
+        "longterm": 0.135
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.205,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SOXQ",
+      "action": "START",
+      "confidence": 68,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.289,
+        "value": 0,
+        "quality": 0.425,
+        "macro": 0.414,
+        "contrarian": 0.514,
+        "longterm": 0.607
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.14,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SOXX",
+      "action": "START",
+      "confidence": 68,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.271,
+        "value": 0,
+        "quality": 0.41,
+        "macro": 0.39,
+        "contrarian": 0.492,
+        "longterm": 0.643
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.145,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XSD",
+      "action": "START",
+      "confidence": 68,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.277,
+        "value": 0,
+        "quality": 0.407,
+        "macro": 0.387,
+        "contrarian": 0.511,
+        "longterm": 0.532
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.187,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MSTR",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "cheap; off 52% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 77,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.587,
+        "value": 0.384,
+        "quality": 0.127,
+        "macro": 0.015,
+        "contrarian": 0.192,
+        "longterm": 0.084
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 3.1,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.518,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CHKP",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "top-quality; cheap; off 33% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.786,
+        "value": 0.548,
+        "quality": 0.943,
+        "macro": 0.375,
+        "contrarian": 0.333,
+        "longterm": 0.589
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.2,
+      "rev_yoy": 0.01,
+      "off_52w_high": -0.329,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "EW",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, quality)",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.952,
+        "value": 0.808,
+        "quality": 0.87,
+        "macro": 0.55,
+        "contrarian": 0.757,
+        "longterm": 0.868
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 25.2,
+      "rev_yoy": 0.14,
+      "off_52w_high": -0.105,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 95%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "REGN",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.94,
+        "value": 0.918,
+        "quality": 0.566,
+        "macro": 0.378,
+        "contrarian": 0.721,
+        "longterm": 0.844
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.1,
+      "rev_yoy": 0.17,
+      "off_52w_high": -0.124,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 94%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "VLTO",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, value)",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.979,
+        "value": 0.886,
+        "quality": 0.828,
+        "macro": 0.721,
+        "contrarian": 0.886,
+        "longterm": 0.811
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 20.2,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.071,
+      "themes": [
+        "water-resource-scarcity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 98%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "VRTX",
+      "action": "START",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, quality)",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.913,
+        "value": 0.767,
+        "quality": 0.919,
+        "macro": 0.736,
+        "contrarian": 0.712,
+        "longterm": 0.901
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 25.2,
+      "rev_yoy": 0.12,
+      "off_52w_high": -0.086,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 91%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IHE",
+      "action": "START",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (mom, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.886,
+        "value": 0,
+        "quality": 0.768,
+        "macro": 0.904,
+        "contrarian": 0.991,
+        "longterm": 0.874
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.072,
+      "themes": [
+        "glp1-obesity-metabolic"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 89%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "RSP",
+      "action": "START",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.756,
+        "value": 0,
+        "quality": 0.861,
+        "macro": 0.973,
+        "contrarian": 0.973,
+        "longterm": 0.748
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.04,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SGOV",
+      "action": "START",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.72,
+        "value": 0,
+        "quality": 0.928,
+        "macro": 1.0,
+        "contrarian": 0.997,
+        "longterm": 0.709
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cash-rates"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "USO",
+      "action": "START",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (mom, contrarian)",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.864,
+        "value": 0,
+        "quality": 0.482,
+        "macro": 0.483,
+        "contrarian": 0.91,
+        "longterm": 0.964
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.084,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 86%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XLV",
+      "action": "START",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (mom, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.934,
+        "value": 0,
+        "quality": 0.786,
+        "macro": 0.913,
+        "contrarian": 0.988,
+        "longterm": 0.799
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.024,
+      "themes": [
+        "glp1-obesity-metabolic",
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 93%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "USDCNH=X",
+      "action": "START",
+      "confidence": 62,
+      "confidence_rationale": "MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0,
+        "value": 0,
+        "quality": 0,
+        "macro": 0.288,
+        "contrarian": 0.793,
+        "longterm": 0.429
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "HIMS",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "off 51% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 81,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.488,
+        "value": 0.178,
+        "quality": 0.157,
+        "macro": 0.069,
+        "contrarian": 0.177,
+        "longterm": 0.102
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 41.9,
+      "rev_yoy": 0.38,
+      "off_52w_high": -0.507,
+      "themes": [
+        "glp1-obesity-metabolic"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); fwd P/E expands above 55x (now 41.9x); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "QUBT",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "off 66% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 71,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.12,
+        "value": 0.365,
+        "quality": 0.009,
+        "macro": 0.093,
+        "contrarian": 0.168,
+        "longterm": 0.006
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -31.4,
+      "rev_yoy": 90.0,
+      "off_52w_high": -0.658,
+      "themes": [
+        "quantum-computing"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "0700.HK",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 37% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.331,
+        "value": 0.502,
+        "quality": 0.738,
+        "macro": 0.477,
+        "contrarian": 0.279,
+        "longterm": 0.312
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.8,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.366,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "300750.SZ",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 35% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.081,
+        "value": 0.347,
+        "quality": 0.208,
+        "macro": 0.318,
+        "contrarian": 0.195,
+        "longterm": 0.12
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.9,
+      "rev_yoy": 0.57,
+      "off_52w_high": -0.35,
+      "themes": [
+        "renewables-storage"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "6594.T",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 31% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.078,
+        "value": 0.356,
+        "quality": 0.036,
+        "macro": 0.123,
+        "contrarian": 0.201,
+        "longterm": 0.03
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.6,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.307,
+      "themes": [
+        "humanoid-robotics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "9988.HK",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 42% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.217,
+        "value": 0.402,
+        "quality": 0.259,
+        "macro": 0.354,
+        "contrarian": 0.222,
+        "longterm": 0.126
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.7,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.421,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AOT.BK",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "multi-sleeve (quality, longterm)",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.801,
+        "value": 0.598,
+        "quality": 0.873,
+        "macro": 0.532,
+        "contrarian": 0.495,
+        "longterm": 0.946
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 28.0,
+      "rev_yoy": -0.03,
+      "off_52w_high": -0.131,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 80%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BABA",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 38% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.247,
+        "value": 0.461,
+        "quality": 0.286,
+        "macro": 0.408,
+        "contrarian": 0.249,
+        "longterm": 0.162
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.0,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.375,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CFG",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "top-value; cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.636,
+        "value": 0.854,
+        "quality": 0.395,
+        "macro": 0.802,
+        "contrarian": 0.565,
+        "longterm": 0.541
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 9.8,
+      "rev_yoy": 0.15,
+      "off_52w_high": -0.149,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "HCA",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "top-value; cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.78,
+        "value": 0.868,
+        "quality": 0.449,
+        "macro": 0.538,
+        "contrarian": 0.667,
+        "longterm": 0.471
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.1,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.168,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "JD",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "top-value; cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.428,
+        "value": 0.945,
+        "quality": 0.12,
+        "macro": 0.363,
+        "contrarian": 0.619,
+        "longterm": 0.138
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 6.4,
+      "rev_yoy": -0.03,
+      "off_52w_high": -0.198,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NVO",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 37% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.334,
+        "value": 0.521,
+        "quality": 0.84,
+        "macro": 0.258,
+        "contrarian": 0.294,
+        "longterm": 0.562
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.7,
+      "rev_yoy": 0.02,
+      "off_52w_high": -0.366,
+      "themes": [
+        "glp1-obesity-metabolic"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PDD",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 41% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.316,
+        "value": 0.493,
+        "quality": 0.602,
+        "macro": 0.45,
+        "contrarian": 0.243,
+        "longterm": 0.243
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 6.6,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.411,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SWKS",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "top-mom; cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.925,
+        "value": 0.845,
+        "quality": 0.178,
+        "macro": 0.186,
+        "contrarian": 0.625,
+        "longterm": 0.327
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.4,
+      "rev_yoy": -0.03,
+      "off_52w_high": -0.165,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 92%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "TCS.NS",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "cheap; off 33% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.687,
+        "value": 0.621,
+        "quality": 0.428,
+        "macro": 0.42,
+        "contrarian": 0.42,
+        "longterm": 0.276
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.4,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.327,
+      "themes": [
+        "india-em-growth"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "TSM",
+      "action": "START",
+      "confidence": 60,
+      "confidence_rationale": "multi-sleeve (quality, longterm)",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.47,
+        "value": 0.589,
+        "quality": 0.964,
+        "macro": 0.541,
+        "contrarian": 0.393,
+        "longterm": 0.943
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 20.7,
+      "rev_yoy": 0.36,
+      "off_52w_high": -0.067,
+      "themes": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NG=F",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "off 57% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 81,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.599,
+        "value": 0,
+        "quality": 0.241,
+        "macro": 0.195,
+        "contrarian": 0.327,
+        "longterm": 0.129
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.568,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BIL",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.711,
+        "value": 0,
+        "quality": 0.925,
+        "macro": 0.997,
+        "contrarian": 0.793,
+        "longterm": 0.706
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cash-rates"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "DBC",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (macro, longterm)",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.738,
+        "value": 0,
+        "quality": 0.732,
+        "macro": 0.853,
+        "contrarian": 0.793,
+        "longterm": 0.856
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.021,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IBB",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (mom, contrarian)",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.907,
+        "value": 0,
+        "quality": 0.699,
+        "macro": 0.823,
+        "contrarian": 0.97,
+        "longterm": 0.82
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.048,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 91%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IHF",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (mom, contrarian)",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.867,
+        "value": 0,
+        "quality": 0.657,
+        "macro": 0.763,
+        "contrarian": 0.982,
+        "longterm": 0.712
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.021,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 87%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "USDCAD=X",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.732,
+        "value": 0,
+        "quality": 0.892,
+        "macro": 0.982,
+        "contrarian": 0.793,
+        "longterm": 0.598
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.003,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "USDINR=X",
+      "action": "START",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.675,
+        "value": 0,
+        "quality": 0.907,
+        "macro": 0.991,
+        "contrarian": 0.793,
+        "longterm": 0.694
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.001,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "6324.T",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "extreme valuation; off 30% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 70,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.22,
+        "value": 0.032,
+        "quality": 0.148,
+        "macro": 0.198,
+        "contrarian": 0.021,
+        "longterm": 0.414
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 82.2,
+      "rev_yoy": 0.24,
+      "off_52w_high": -0.299,
+      "themes": [
+        "humanoid-robotics"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); fwd P/E expands above 107x (now 82.2x); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "INTC",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "extreme valuation; off 26% from high; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.066,
+        "value": 0.087,
+        "quality": 0.045,
+        "macro": 0.072,
+        "contrarian": 0.045,
+        "longterm": 0.342
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 50.3,
+      "rev_yoy": 0.25,
+      "off_52w_high": -0.257,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); fwd P/E expands above 65x (now 50.3x); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "601318.SS",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap; off 25% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.467,
+        "value": 0.776,
+        "quality": 0.455,
+        "macro": 0.667,
+        "contrarian": 0.453,
+        "longterm": 0.384
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 6.0,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.252,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ABT",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.922,
+        "value": 0.735,
+        "quality": 0.599,
+        "macro": 0.556,
+        "contrarian": 0.529,
+        "longterm": 0.444
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.4,
+      "rev_yoy": 0.13,
+      "off_52w_high": -0.236,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 92%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ANET",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-longterm",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.747,
+        "value": 0.361,
+        "quality": 0.846,
+        "macro": 0.426,
+        "contrarian": 0.345,
+        "longterm": 0.85
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 41.5,
+      "rev_yoy": 0.38,
+      "off_52w_high": 0.0,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); fwd P/E expands above 54x (now 41.5x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AVGO",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-quality",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.114,
+        "value": 0.333,
+        "quality": 0.94,
+        "macro": 0.432,
+        "contrarian": 0.21,
+        "longterm": 0.658
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.6,
+      "rev_yoy": 0.85,
+      "off_52w_high": -0.247,
+      "themes": [
+        "ai-infrastructure",
+        "semiconductors",
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BDMS.BK",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-value",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.807,
+        "value": 0.863,
+        "quality": 0.476,
+        "macro": 0.607,
+        "contrarian": 0.703,
+        "longterm": 0.456
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 17.6,
+      "rev_yoy": 0.01,
+      "off_52w_high": -0.103,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 81%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "COR",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.898,
+        "value": 0.813,
+        "quality": 0.169,
+        "macro": 0.643,
+        "contrarian": 0.607,
+        "longterm": 0.207
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.4,
+      "rev_yoy": 0.05,
+      "off_52w_high": -0.131,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 90%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CPALL.BK",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.506,
+        "value": 0.849,
+        "quality": 0.298,
+        "macro": 0.622,
+        "contrarian": 0.58,
+        "longterm": 0.282
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.5,
+      "rev_yoy": 0.04,
+      "off_52w_high": -0.181,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CVS",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.56,
+        "value": 0.685,
+        "quality": 0.19,
+        "macro": 0.565,
+        "contrarian": 0.429,
+        "longterm": 0.285
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.1,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.216,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ECL",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.877,
+        "value": 0.626,
+        "quality": 0.654,
+        "macro": 0.808,
+        "contrarian": 0.598,
+        "longterm": 0.727
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 30.0,
+      "rev_yoy": 0.1,
+      "off_52w_high": -0.079,
+      "themes": [
+        "water-resource-scarcity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 88%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "F",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap; off 30% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.455,
+        "value": 0.662,
+        "quality": 0.136,
+        "macro": 0.508,
+        "contrarian": 0.384,
+        "longterm": 0.183
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 6.3,
+      "rev_yoy": -0.04,
+      "off_52w_high": -0.295,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FN",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "off 35% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 60,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.051,
+        "value": 0.215,
+        "quality": 0.054,
+        "macro": 0.078,
+        "contrarian": 0.117,
+        "longterm": 0.075
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 22.3,
+      "rev_yoy": 0.45,
+      "off_52w_high": -0.349,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GLW",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "off 39% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.072,
+        "value": 0.105,
+        "quality": 0.16,
+        "macro": 0.162,
+        "contrarian": 0.063,
+        "longterm": 0.381
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 35.8,
+      "rev_yoy": 0.17,
+      "off_52w_high": -0.386,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-quality",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.145,
+        "value": 0.466,
+        "quality": 0.949,
+        "macro": 0.562,
+        "contrarian": 0.318,
+        "longterm": 0.802
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 23.1,
+      "rev_yoy": 0.24,
+      "off_52w_high": -0.125,
+      "themes": [
+        "ai-infrastructure",
+        "us-megacap-quality",
+        "quantum-computing"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "HSAI",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "off 44% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.139,
+        "value": 0.274,
+        "quality": 0.172,
+        "macro": 0.144,
+        "contrarian": 0.153,
+        "longterm": 0.111
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.2,
+      "rev_yoy": 0.22,
+      "off_52w_high": -0.444,
+      "themes": [
+        "humanoid-robotics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "KLAC",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "off 35% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.127,
+        "value": 0.146,
+        "quality": 0.581,
+        "macro": 0.216,
+        "contrarian": 0.105,
+        "longterm": 0.685
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 29.0,
+      "rev_yoy": 0.15,
+      "off_52w_high": -0.351,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ON",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "off 42% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.111,
+        "value": 0.228,
+        "quality": 0.22,
+        "macro": 0.21,
+        "contrarian": 0.135,
+        "longterm": 0.495
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 17.1,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.421,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "RIO",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.208,
+        "value": 0.699,
+        "quality": 0.536,
+        "macro": 0.706,
+        "contrarian": 0.426,
+        "longterm": 0.715
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.1,
+      "rev_yoy": 0.15,
+      "off_52w_high": -0.135,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "TM",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "cheap; off 25% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.783,
+        "value": 0.836,
+        "quality": 0.265,
+        "macro": 0.592,
+        "contrarian": 0.589,
+        "longterm": 0.321
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 11.7,
+      "rev_yoy": 0.1,
+      "off_52w_high": -0.254,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "WMB",
+      "action": "START",
+      "confidence": 55,
+      "confidence_rationale": "top-quality",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.286,
+        "value": 0.484,
+        "quality": 0.913,
+        "macro": 0.688,
+        "contrarian": 0.396,
+        "longterm": 0.841
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.5,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.071,
+      "themes": [
+        "natural-gas-lng"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MU",
+      "action": "HOLD",
+      "confidence": 100,
+      "confidence_rationale": "multi-sleeve (quality, longterm); cheap; T1",
+      "tier": "T1",
+      "mdaem_composite": 92,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.383,
+        "value": 0.47,
+        "quality": 0.958,
+        "macro": 0.231,
+        "contrarian": 0.219,
+        "longterm": 0.997
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 5.0,
+      "rev_yoy": 3.79,
+      "off_52w_high": -0.152,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.02
+    },
+    {
+      "ticker": "SNDK",
+      "action": "HOLD",
+      "confidence": 100,
+      "confidence_rationale": "top-longterm; cheap; off 32% from high; T1",
+      "tier": "T1",
+      "mdaem_composite": 85,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.102,
+        "value": 0.233,
+        "quality": 0.819,
+        "macro": 0.057,
+        "contrarian": 0.084,
+        "longterm": 0.991
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 5.9,
+      "rev_yoy": 3.72,
+      "off_52w_high": -0.323,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "ECO",
+      "action": "HOLD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, quality); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 79,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 1.0,
+        "value": 0.644,
+        "quality": 0.973,
+        "macro": 0.462,
+        "contrarian": 0.465,
+        "longterm": 1.0
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.7,
+      "rev_yoy": 2.39,
+      "off_52w_high": -0.014,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 100%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.065
+    },
+    {
+      "ticker": "PSX",
+      "action": "HOLD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (mom, longterm); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 79,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.946,
+        "value": 0.822,
+        "quality": 0.268,
+        "macro": 0.658,
+        "contrarian": 0.523,
+        "longterm": 0.913
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.2,
+      "rev_yoy": 0.53,
+      "off_52w_high": -0.012,
+      "themes": [
+        "natural-gas-lng"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 95%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "PTT.BK",
+      "action": "HOLD",
+      "confidence": 85,
+      "confidence_rationale": "multi-sleeve (value, macro); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 75,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.774,
+        "value": 0.941,
+        "quality": 0.401,
+        "macro": 0.925,
+        "contrarian": 0.691,
+        "longterm": 0.649
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 10.6,
+      "rev_yoy": 0.23,
+      "off_52w_high": -0.043,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "JXN",
+      "action": "HOLD",
+      "confidence": 83,
+      "confidence_rationale": "multi-sleeve (value, longterm); cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.837,
+        "value": 0.991,
+        "quality": 0.569,
+        "macro": 0.766,
+        "contrarian": 0.793,
+        "longterm": 0.865
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 4.1,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.072,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 84%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "BHP",
+      "action": "HOLD",
+      "confidence": 80,
+      "confidence_rationale": "multi-sleeve (quality, longterm); MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 73,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.584,
+        "value": 0.68,
+        "quality": 0.961,
+        "macro": 0.733,
+        "contrarian": 0.477,
+        "longterm": 0.967
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 18.6,
+      "rev_yoy": 0.18,
+      "off_52w_high": -0.102,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "SBLK",
+      "action": "HOLD",
+      "confidence": 80,
+      "confidence_rationale": "top-longterm; cheap; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 78,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.663,
+        "value": 0.84,
+        "quality": 0.684,
+        "macro": 0.64,
+        "contrarian": 0.532,
+        "longterm": 0.934
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 8.4,
+      "rev_yoy": 0.45,
+      "off_52w_high": -0.086,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "AMD",
+      "action": "HOLD",
+      "confidence": 75,
+      "confidence_rationale": "top-longterm; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 72,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.539,
+        "value": 0.292,
+        "quality": 0.364,
+        "macro": 0.243,
+        "contrarian": 0.228,
+        "longterm": 0.94
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 38.7,
+      "rev_yoy": 0.5,
+      "off_52w_high": -0.064,
+      "themes": [
+        "ai-infrastructure",
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.02
+    },
+    {
+      "ticker": "HPE",
+      "action": "HOLD",
+      "confidence": 75,
+      "confidence_rationale": "top-longterm; MED-HIGH",
+      "tier": "MED-HIGH",
+      "mdaem_composite": 77,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.804,
+        "value": 0.397,
+        "quality": 0.181,
+        "macro": 0.234,
+        "contrarian": 0.225,
+        "longterm": 0.922
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.6,
+      "rev_yoy": 0.34,
+      "off_52w_high": 0.0,
+      "themes": [
+        "ai-infrastructure"
+      ],
+      "invalidation": "MDAEM composite drops below 55 (STARTER); momentum score falls below 50th percentile (now 80%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.06
+    },
+    {
+      "ticker": "0939.HK",
+      "action": "HOLD",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (mom, value); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.931,
+        "value": 1.0,
+        "quality": 0.72,
+        "macro": 0.901,
+        "contrarian": 0.967,
+        "longterm": 0.847
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 6.0,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.016,
+      "themes": [
+        "china-contrarian"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 93%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "PTTEP.BK",
+      "action": "HOLD",
+      "confidence": 70,
+      "confidence_rationale": "multi-sleeve (value, quality); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.633,
+        "value": 0.877,
+        "quality": 0.922,
+        "macro": 0.619,
+        "contrarian": 0.583,
+        "longterm": 0.949
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 8.1,
+      "rev_yoy": 0.37,
+      "off_52w_high": -0.062,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "ELV",
+      "action": "HOLD",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (value, contrarian); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.849,
+        "value": 0.959,
+        "quality": 0.235,
+        "macro": 0.486,
+        "contrarian": 0.883,
+        "longterm": 0.535
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 13.9,
+      "rev_yoy": 0.01,
+      "off_52w_high": -0.029,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 85%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.015
+    },
+    {
+      "ticker": "IRWD",
+      "action": "HOLD",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (value, longterm); cheap; off 29% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.66,
+        "value": 0.922,
+        "quality": 0.542,
+        "macro": 0.111,
+        "contrarian": 0.547,
+        "longterm": 0.982
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 2.5,
+      "rev_yoy": 0.33,
+      "off_52w_high": -0.291,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "LLY",
+      "action": "HOLD",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, quality)",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.982,
+        "value": 0.703,
+        "quality": 0.976,
+        "macro": 0.673,
+        "contrarian": 0.634,
+        "longterm": 0.973
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 24.8,
+      "rev_yoy": 0.48,
+      "off_52w_high": -0.079,
+      "themes": [
+        "glp1-obesity-metabolic"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 98%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.04
+    },
+    {
+      "ticker": "NVDA",
+      "action": "HOLD",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (quality, longterm); cheap",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.413,
+        "value": 0.653,
+        "quality": 0.988,
+        "macro": 0.568,
+        "contrarian": 0.432,
+        "longterm": 0.889
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 14.4,
+      "rev_yoy": 1.06,
+      "off_52w_high": -0.042,
+      "themes": [
+        "ai-infrastructure",
+        "semiconductors",
+        "automation-robotics",
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.04
+    },
+    {
+      "ticker": "SPG",
+      "action": "HOLD",
+      "confidence": 65,
+      "confidence_rationale": "multi-sleeve (mom, quality)",
+      "tier": "STARTER",
+      "mdaem_composite": 60,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.883,
+        "value": 0.658,
+        "quality": 1.0,
+        "macro": 0.883,
+        "contrarian": 0.646,
+        "longterm": 0.988
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 29.4,
+      "rev_yoy": 0.2,
+      "off_52w_high": -0.148,
+      "themes": [
+        "reits"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 88%); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.04
+    },
+    {
+      "ticker": "UUP",
+      "action": "HOLD",
+      "confidence": 63,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.789,
+        "value": 0,
+        "quality": 0.883,
+        "macro": 0.979,
+        "contrarian": 1.0,
+        "longterm": 0.673
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.001,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "ILMN",
+      "action": "HOLD",
+      "confidence": 60,
+      "confidence_rationale": "multi-sleeve (mom, longterm)",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.949,
+        "value": 0.265,
+        "quality": 0.334,
+        "macro": 0.108,
+        "contrarian": 0.24,
+        "longterm": 0.928
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 45.5,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.053,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 95%); fwd P/E expands above 59x (now 45.5x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.025
+    },
+    {
+      "ticker": "PLD",
+      "action": "HOLD",
+      "confidence": 60,
+      "confidence_rationale": "multi-sleeve (quality, longterm)",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.349,
+        "value": 0.338,
+        "quality": 0.985,
+        "macro": 0.814,
+        "contrarian": 0.378,
+        "longterm": 0.91
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 38.8,
+      "rev_yoy": 0.12,
+      "off_52w_high": -0.13,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.04
+    },
+    {
+      "ticker": "QUAL",
+      "action": "HOLD",
+      "confidence": 58,
+      "confidence_rationale": "multi-sleeve (quality, macro)",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.705,
+        "value": 0,
+        "quality": 0.855,
+        "macro": 0.97,
+        "contrarian": 0.793,
+        "longterm": 0.718
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "ASML",
+      "action": "HOLD",
+      "confidence": 55,
+      "confidence_rationale": "top-longterm",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.416,
+        "value": 0.374,
+        "quality": 0.75,
+        "macro": 0.48,
+        "contrarian": 0.303,
+        "longterm": 0.886
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 30.6,
+      "rev_yoy": 0.21,
+      "off_52w_high": -0.104,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "DELL",
+      "action": "HOLD",
+      "confidence": 55,
+      "confidence_rationale": "top-longterm",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.569,
+        "value": 0.329,
+        "quality": 0.108,
+        "macro": 0.15,
+        "contrarian": 0.186,
+        "longterm": 0.88
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 20.1,
+      "rev_yoy": 0.58,
+      "off_52w_high": -0.004,
+      "themes": [
+        "ai-infrastructure"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    },
+    {
+      "ticker": "BUG",
+      "action": "HOLD",
+      "confidence": 53,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.916,
+        "value": 0,
+        "quality": 0.419,
+        "macro": 0.393,
+        "contrarian": 0.79,
+        "longterm": 0.595
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 92%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "DXJ",
+      "action": "HOLD",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.651,
+        "value": 0,
+        "quality": 0.789,
+        "macro": 0.916,
+        "contrarian": 0.793,
+        "longterm": 0.784
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.01,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "SPY",
+      "action": "HOLD",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.639,
+        "value": 0,
+        "quality": 0.834,
+        "macro": 0.958,
+        "contrarian": 0.793,
+        "longterm": 0.676
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.001,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "VOO",
+      "action": "HOLD",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.642,
+        "value": 0,
+        "quality": 0.837,
+        "macro": 0.961,
+        "contrarian": 0.793,
+        "longterm": 0.679
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.001,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "WCLD",
+      "action": "HOLD",
+      "confidence": 53,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.901,
+        "value": 0,
+        "quality": 0.322,
+        "macro": 0.285,
+        "contrarian": 0.793,
+        "longterm": 0.411
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 90%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "CIBR",
+      "action": "HOLD",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.744,
+        "value": 0,
+        "quality": 0.557,
+        "macro": 0.601,
+        "contrarian": 0.772,
+        "longterm": 0.628
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "HACK",
+      "action": "HOLD",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.816,
+        "value": 0,
+        "quality": 0.545,
+        "macro": 0.571,
+        "contrarian": 0.781,
+        "longterm": 0.724
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 82%); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "MAGS",
+      "action": "HOLD",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.62,
+        "value": 0,
+        "quality": 0.69,
+        "macro": 0.805,
+        "contrarian": 0.793,
+        "longterm": 0.523
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.002,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.0
+    },
+    {
+      "ticker": "OKTA",
+      "action": "HOLD",
+      "confidence": 45,
+      "confidence_rationale": "multi-sleeve (mom, longterm); extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.997,
+        "value": 0.183,
+        "quality": 0.229,
+        "macro": 0.03,
+        "contrarian": 0.207,
+        "longterm": 0.952
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 53.0,
+      "rev_yoy": 0.11,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 100%); fwd P/E expands above 69x (now 53.0x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    },
+    {
+      "ticker": "FTNT",
+      "action": "HOLD",
+      "confidence": 40,
+      "confidence_rationale": "top-longterm; extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 60,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.41,
+        "value": 0.187,
+        "quality": 0.771,
+        "macro": 0.267,
+        "contrarian": 0.174,
+        "longterm": 0.919
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 51.6,
+      "rev_yoy": 0.26,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); fwd P/E expands above 67x (now 51.6x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    },
+    {
+      "ticker": "ARKG",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-mom",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.943,
+        "value": 0,
+        "quality": 0.217,
+        "macro": 0.165,
+        "contrarian": 0.727,
+        "longterm": 0.655
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.096,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "EWJ",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.554,
+        "value": 0,
+        "quality": 0.747,
+        "macro": 0.886,
+        "contrarian": 0.793,
+        "longterm": 0.634
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.015,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "HEWJ",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.566,
+        "value": 0,
+        "quality": 0.762,
+        "macro": 0.895,
+        "contrarian": 0.793,
+        "longterm": 0.73
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.011,
+      "themes": [
+        "japan-corporate-reform"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "HG=F",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.63,
+        "value": 0,
+        "quality": 0.735,
+        "macro": 0.856,
+        "contrarian": 0.793,
+        "longterm": 0.757
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.016,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IPAY",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-contrarian",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.792,
+        "value": 0,
+        "quality": 0.584,
+        "macro": 0.637,
+        "contrarian": 0.949,
+        "longterm": 0.378
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.16,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PAVE",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.292,
+        "value": 0,
+        "quality": 0.741,
+        "macro": 0.865,
+        "contrarian": 0.793,
+        "longterm": 0.592
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.107,
+      "themes": [
+        "power-grid-electrification",
+        "data-center-cooling",
+        "infrastructure-capex",
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PDBC",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-longterm",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.729,
+        "value": 0,
+        "quality": 0.708,
+        "macro": 0.829,
+        "contrarian": 0.793,
+        "longterm": 0.853
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.022,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SI=F",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "off 47% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.133,
+        "value": 0,
+        "quality": 0.358,
+        "macro": 0.333,
+        "contrarian": 0.354,
+        "longterm": 0.357
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.47,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "USDTHB=X",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-macro",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.741,
+        "value": 0,
+        "quality": 0.825,
+        "macro": 0.952,
+        "contrarian": 0.793,
+        "longterm": 0.577
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.007,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XBI",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-contrarian",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.795,
+        "value": 0,
+        "quality": 0.633,
+        "macro": 0.712,
+        "contrarian": 0.916,
+        "longterm": 0.817
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.093,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "XHE",
+      "action": "WATCH",
+      "confidence": 53,
+      "confidence_rationale": "top-contrarian",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.846,
+        "value": 0,
+        "quality": 0.527,
+        "macro": 0.544,
+        "contrarian": 0.952,
+        "longterm": 0.538
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.077,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AMZN",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.648,
+        "value": 0.744,
+        "quality": 0.687,
+        "macro": 0.679,
+        "contrarian": 0.592,
+        "longterm": 0.616
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 25.1,
+      "rev_yoy": 0.2,
+      "off_52w_high": -0.076,
+      "themes": [
+        "ai-infrastructure",
+        "us-megacap-quality"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CAT",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.075,
+        "value": 0.256,
+        "quality": 0.283,
+        "macro": 0.402,
+        "contrarian": 0.159,
+        "longterm": 0.294
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 24.7,
+      "rev_yoy": 0.24,
+      "off_52w_high": -0.247,
+      "themes": [
+        "infrastructure-capex"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CEG",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "off 26% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.262,
+        "value": 0.37,
+        "quality": 0.196,
+        "macro": 0.372,
+        "contrarian": 0.252,
+        "longterm": 0.123
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 22.4,
+      "rev_yoy": 0.23,
+      "off_52w_high": -0.258,
+      "themes": [
+        "power-grid-electrification",
+        "nuclear-uranium"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CIEN",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "off 28% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.021,
+        "value": 0.1,
+        "quality": 0.133,
+        "macro": 0.066,
+        "contrarian": 0.057,
+        "longterm": 0.351
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 38.0,
+      "rev_yoy": 0.37,
+      "off_52w_high": -0.283,
+      "themes": [
+        "networking-optical"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "EMR",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.828,
+        "value": 0.79,
+        "quality": 0.717,
+        "macro": 0.748,
+        "contrarian": 0.688,
+        "longterm": 0.808
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 22.3,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.012,
+      "themes": [
+        "automation-robotics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ETN",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.346,
+        "value": 0.452,
+        "quality": 0.352,
+        "macro": 0.453,
+        "contrarian": 0.336,
+        "longterm": 0.291
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 26.4,
+      "rev_yoy": 0.21,
+      "off_52w_high": -0.066,
+      "themes": [
+        "power-grid-electrification",
+        "infrastructure-capex",
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FCX",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.485,
+        "value": 0.594,
+        "quality": 0.44,
+        "macro": 0.52,
+        "contrarian": 0.375,
+        "longterm": 0.829
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 17.1,
+      "rev_yoy": -0.07,
+      "off_52w_high": -0.078,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FLR",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.69,
+        "value": 0.717,
+        "quality": 0.096,
+        "macro": 0.517,
+        "contrarian": 0.468,
+        "longterm": 0.132
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.1,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.119,
+      "themes": [
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GEV",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.151,
+        "value": 0.247,
+        "quality": 0.277,
+        "macro": 0.384,
+        "contrarian": 0.204,
+        "longterm": 0.625
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 39.9,
+      "rev_yoy": 0.22,
+      "off_52w_high": -0.145,
+      "themes": [
+        "power-grid-electrification"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GULF.BK",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.708,
+        "value": 0.689,
+        "quality": 0.578,
+        "macro": 0.841,
+        "contrarian": 0.553,
+        "longterm": 0.832
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 23.7,
+      "rev_yoy": 0.15,
+      "off_52w_high": -0.107,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ISRG",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "off 28% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.645,
+        "value": 0.324,
+        "quality": 0.753,
+        "macro": 0.438,
+        "contrarian": 0.306,
+        "longterm": 0.489
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 35.0,
+      "rev_yoy": 0.18,
+      "off_52w_high": -0.285,
+      "themes": [
+        "medtech-devices"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "JCI",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.542,
+        "value": 0.648,
+        "quality": 0.494,
+        "macro": 0.652,
+        "contrarian": 0.486,
+        "longterm": 0.55
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 25.8,
+      "rev_yoy": 0.09,
+      "off_52w_high": -0.008,
+      "themes": [
+        "power-grid-electrification",
+        "data-center-cooling"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "KMI",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.602,
+        "value": 0.671,
+        "quality": 0.807,
+        "macro": 0.82,
+        "contrarian": 0.526,
+        "longterm": 0.814
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 21.0,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.044,
+      "themes": [
+        "natural-gas-lng"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "LMT",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.608,
+        "value": 0.667,
+        "quality": 0.238,
+        "macro": 0.595,
+        "contrarian": 0.489,
+        "longterm": 0.417
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.6,
+      "rev_yoy": 0.1,
+      "off_52w_high": -0.237,
+      "themes": [
+        "defense-security"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MRVL",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.205,
+        "value": 0.123,
+        "quality": 0.262,
+        "macro": 0.096,
+        "contrarian": 0.081,
+        "longterm": 0.796
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 37.8,
+      "rev_yoy": 0.36,
+      "off_52w_high": -0.13,
+      "themes": [
+        "semiconductors",
+        "networking-optical"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "RELIANCE.NS",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "off 26% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.464,
+        "value": 0.708,
+        "quality": 0.392,
+        "macro": 0.634,
+        "contrarian": 0.48,
+        "longterm": 0.288
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 16.4,
+      "rev_yoy": 0.3,
+      "off_52w_high": -0.262,
+      "themes": [
+        "india-em-growth"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ROK",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.404,
+        "value": 0.379,
+        "quality": 0.59,
+        "macro": 0.613,
+        "contrarian": 0.33,
+        "longterm": 0.565
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 29.0,
+      "rev_yoy": 0.08,
+      "off_52w_high": -0.124,
+      "themes": [
+        "automation-robotics",
+        "reshoring-supply-chain"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "TT",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.229,
+        "value": 0.539,
+        "quality": 0.53,
+        "macro": 0.724,
+        "contrarian": 0.402,
+        "longterm": 0.39
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 27.1,
+      "rev_yoy": 0.11,
+      "off_52w_high": -0.05,
+      "themes": [
+        "infrastructure-capex"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "VST",
+      "action": "WATCH",
+      "confidence": 50,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.223,
+        "value": 0.443,
+        "quality": 0.226,
+        "macro": 0.252,
+        "contrarian": 0.267,
+        "longterm": 0.144
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 15.5,
+      "rev_yoy": -0.06,
+      "off_52w_high": -0.23,
+      "themes": [
+        "power-grid-electrification",
+        "nuclear-uranium"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "AIQ",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.482,
+        "value": 0,
+        "quality": 0.645,
+        "macro": 0.754,
+        "contrarian": 0.739,
+        "longterm": 0.559
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.05,
+      "themes": [
+        "ai-infrastructure"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ARKX",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.211,
+        "value": 0,
+        "quality": 0.593,
+        "macro": 0.646,
+        "contrarian": 0.664,
+        "longterm": 0.402
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.147,
+      "themes": [
+        "space-economy"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BLOK",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.31,
+        "value": 0,
+        "quality": 0.464,
+        "macro": 0.459,
+        "contrarian": 0.61,
+        "longterm": 0.219
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.19,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BTC-USD",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.798,
+        "value": 0,
+        "quality": 0.437,
+        "macro": 0.423,
+        "contrarian": 0.793,
+        "longterm": 0.468
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.047,
+      "themes": [
+        "hedging-fx-vol-crypto"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "BZ=F",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.702,
+        "value": 0,
+        "quality": 0.328,
+        "macro": 0.297,
+        "contrarian": 0.787,
+        "longterm": 0.775
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.115,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CL=F",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.726,
+        "value": 0,
+        "quality": 0.319,
+        "macro": 0.282,
+        "contrarian": 0.73,
+        "longterm": 0.751
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.187,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "COPX",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.364,
+        "value": 0,
+        "quality": 0.524,
+        "macro": 0.535,
+        "contrarian": 0.64,
+        "longterm": 0.61
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.111,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FCG",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.59,
+        "value": 0,
+        "quality": 0.636,
+        "macro": 0.742,
+        "contrarian": 0.793,
+        "longterm": 0.745
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.075,
+      "themes": [
+        "natural-gas-lng"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "FINX",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "off 28% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.605,
+        "value": 0,
+        "quality": 0.443,
+        "macro": 0.429,
+        "contrarian": 0.679,
+        "longterm": 0.216
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.285,
+      "themes": [
+        "fintech-payments"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GDX",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 63,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.425,
+        "value": 0,
+        "quality": 0.422,
+        "macro": 0.399,
+        "contrarian": 0.67,
+        "longterm": 0.547
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.229,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GDXJ",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "off 27% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.304,
+        "value": 0,
+        "quality": 0.355,
+        "macro": 0.33,
+        "contrarian": 0.568,
+        "longterm": 0.514
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.267,
+      "themes": [
+        "commodities-gold-real-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "GRID",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 58,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.193,
+        "value": 0,
+        "quality": 0.63,
+        "macro": 0.703,
+        "contrarian": 0.7,
+        "longterm": 0.465
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.089,
+      "themes": [
+        "power-grid-electrification"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "IGV",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.693,
+        "value": 0,
+        "quality": 0.518,
+        "macro": 0.529,
+        "contrarian": 0.793,
+        "longterm": 0.303
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.037,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "KOID",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.202,
+        "value": 0,
+        "quality": 0.575,
+        "macro": 0.631,
+        "contrarian": 0.643,
+        "longterm": 0.502
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.181,
+      "themes": [
+        "humanoid-robotics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "QQQ",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.512,
+        "value": 0,
+        "quality": 0.726,
+        "macro": 0.847,
+        "contrarian": 0.793,
+        "longterm": 0.568
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.011,
+      "themes": [
+        "us-megacap-quality"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "QTUM",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.38,
+        "value": 0,
+        "quality": 0.551,
+        "macro": 0.577,
+        "contrarian": 0.637,
+        "longterm": 0.526
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.095,
+      "themes": [
+        "quantum-computing"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ROBO",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.199,
+        "value": 0,
+        "quality": 0.623,
+        "macro": 0.697,
+        "contrarian": 0.697,
+        "longterm": 0.498
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.101,
+      "themes": [
+        "automation-robotics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "SMH",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.328,
+        "value": 0,
+        "quality": 0.47,
+        "macro": 0.471,
+        "contrarian": 0.571,
+        "longterm": 0.646
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.098,
+      "themes": [
+        "ai-infrastructure",
+        "semiconductors",
+        "networking-optical"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ZC=F",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 64,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.611,
+        "value": 0,
+        "quality": 0.491,
+        "macro": 0.495,
+        "contrarian": 0.745,
+        "longterm": 0.366
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.116,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ZW=F",
+      "action": "WATCH",
+      "confidence": 48,
+      "confidence_rationale": "quant screen",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "contrarian",
+      "sleeve_scores": {
+        "mom": 0.551,
+        "value": 0,
+        "quality": 0.389,
+        "macro": 0.366,
+        "contrarian": 0.694,
+        "longterm": 0.339
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": null,
+      "rev_yoy": NaN,
+      "off_52w_high": -0.125,
+      "themes": [
+        "commodities-broad"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ALB",
+      "action": "WATCH",
+      "confidence": 45,
+      "confidence_rationale": "cheap; off 53% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.09,
+        "value": 0.297,
+        "quality": 0.13,
+        "macro": 0.219,
+        "contrarian": 0.147,
+        "longterm": 0.228
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 9.0,
+      "rev_yoy": 0.31,
+      "off_52w_high": -0.528,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ORCL",
+      "action": "WATCH",
+      "confidence": 45,
+      "confidence_rationale": "cheap; off 54% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.108,
+        "value": 0.279,
+        "quality": 0.458,
+        "macro": 0.177,
+        "contrarian": 0.141,
+        "longterm": 0.174
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 12.9,
+      "rev_yoy": 0.3,
+      "off_52w_high": -0.542,
+      "themes": [
+        "ai-infrastructure"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "WELL",
+      "action": "WATCH",
+      "confidence": 45,
+      "confidence_rationale": "multi-sleeve (mom, macro); extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 66,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.855,
+        "value": 0.151,
+        "quality": 0.642,
+        "macro": 0.874,
+        "contrarian": 0.372,
+        "longterm": 0.823
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 70.9,
+      "rev_yoy": 0.39,
+      "off_52w_high": -0.102,
+      "themes": [
+        "healthcare-aging-services"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ARM",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "extreme valuation; off 39% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 62,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.214,
+        "value": 0.009,
+        "quality": 0.596,
+        "macro": 0.102,
+        "contrarian": 0.006,
+        "longterm": 0.733
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 86.9,
+      "rev_yoy": 0.22,
+      "off_52w_high": -0.394,
+      "themes": [
+        "semiconductors"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "ASTS",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "off 62% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.012,
+        "value": 0.16,
+        "quality": 0.09,
+        "macro": 0.048,
+        "contrarian": 0.036,
+        "longterm": 0.057
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -39.6,
+      "rev_yoy": 26.27,
+      "off_52w_high": -0.617,
+      "themes": [
+        "space-economy"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "CRCL",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "extreme valuation; off 44% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.172,
+        "value": 0.082,
+        "quality": 0.075,
+        "macro": 0.027,
+        "contrarian": 0.066,
+        "longterm": 0.069
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 59.8,
+      "rev_yoy": 0.07,
+      "off_52w_high": -0.438,
+      "themes": [
+        "tokenization-digital-assets"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "LUNR",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "off 71% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.03,
+        "value": 0.142,
+        "quality": 0.018,
+        "macro": 0.009,
+        "contrarian": 0.033,
+        "longterm": 0.072
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -85.1,
+      "rev_yoy": 3.1,
+      "off_52w_high": -0.711,
+      "themes": [
+        "space-economy"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NTLA",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "off 53% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 59,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.265,
+        "value": 0.63,
+        "quality": 0.027,
+        "macro": 0.045,
+        "contrarian": 0.321,
+        "longterm": 0.051
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -5.1,
+      "rev_yoy": -0.46,
+      "off_52w_high": -0.533,
+      "themes": [
+        "biotech-genomics"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PL",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "off 67% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.015,
+        "value": 0.164,
+        "quality": 0.015,
+        "macro": 0.099,
+        "contrarian": 0.039,
+        "longterm": 0.06
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -13744.0,
+      "rev_yoy": 0.58,
+      "off_52w_high": -0.666,
+      "themes": [
+        "space-economy"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "PLTR",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "top-quality; extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 67,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.696,
+        "value": 0.059,
+        "quality": 0.955,
+        "macro": 0.309,
+        "contrarian": 0.165,
+        "longterm": 0.739
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 88.9,
+      "rev_yoy": 0.93,
+      "off_52w_high": 0.0,
+      "themes": [
+        "ai-software-agents",
+        "defense-security"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "RGTI",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "off 75% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 68,
+      "best_sleeve": "value",
+      "sleeve_scores": {
+        "mom": 0.096,
+        "value": 0.26,
+        "quality": 0.063,
+        "macro": 0.039,
+        "contrarian": 0.087,
+        "longterm": 0.048
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": -68.1,
+      "rev_yoy": 1.85,
+      "off_52w_high": -0.751,
+      "themes": [
+        "quantum-computing"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "S",
+      "action": "WATCH",
+      "confidence": 40,
+      "confidence_rationale": "top-mom; extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 69,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.852,
+        "value": 0.21,
+        "quality": 0.105,
+        "macro": 0.075,
+        "contrarian": 0.282,
+        "longterm": 0.336
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 57.0,
+      "rev_yoy": 0.21,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "DELTA.BK",
+      "action": "WATCH",
+      "confidence": 35,
+      "confidence_rationale": "extreme valuation; off 26% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 55,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.054,
+        "value": 0.046,
+        "quality": 0.223,
+        "macro": 0.321,
+        "contrarian": 0.051,
+        "longterm": 0.225
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 66.2,
+      "rev_yoy": 0.47,
+      "off_52w_high": -0.264,
+      "themes": [
+        "asean-thailand"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "DLR",
+      "action": "WATCH",
+      "confidence": 35,
+      "confidence_rationale": "extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "quality",
+      "sleeve_scores": {
+        "mom": 0.355,
+        "value": 0.205,
+        "quality": 0.723,
+        "macro": 0.715,
+        "contrarian": 0.309,
+        "longterm": 0.7
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 64.7,
+      "rev_yoy": 0.3,
+      "off_52w_high": -0.111,
+      "themes": [
+        "reits"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "EQIX",
+      "action": "WATCH",
+      "confidence": 35,
+      "confidence_rationale": "extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.672,
+        "value": 0.32,
+        "quality": 0.675,
+        "macro": 0.676,
+        "contrarian": 0.405,
+        "longterm": 0.805
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 55.4,
+      "rev_yoy": 0.17,
+      "off_52w_high": -0.076,
+      "themes": [
+        "reits"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "MP",
+      "action": "WATCH",
+      "confidence": 25,
+      "confidence_rationale": "extreme valuation; off 53% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.06,
+        "value": 0.05,
+        "quality": 0.117,
+        "macro": 0.18,
+        "contrarian": 0.054,
+        "longterm": 0.09
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 57.8,
+      "rev_yoy": 1.2,
+      "off_52w_high": -0.532,
+      "themes": [
+        "critical-minerals"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "NET",
+      "action": "WATCH",
+      "confidence": 20,
+      "confidence_rationale": "extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.813,
+        "value": 0.018,
+        "quality": 0.325,
+        "macro": 0.261,
+        "contrarian": 0.093,
+        "longterm": 0.571
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 215.3,
+      "rev_yoy": 0.36,
+      "off_52w_high": 0.0,
+      "themes": [
+        "cybersecurity"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "RKLB",
+      "action": "WATCH",
+      "confidence": 10,
+      "confidence_rationale": "extreme valuation; off 55% from high",
+      "tier": "STARTER",
+      "mdaem_composite": 56,
+      "best_sleeve": "macro",
+      "sleeve_scores": {
+        "mom": 0.063,
+        "value": 0.005,
+        "quality": 0.048,
+        "macro": 0.105,
+        "contrarian": 0.003,
+        "longterm": 0.105
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 1158.5,
+      "rev_yoy": 0.62,
+      "off_52w_high": -0.546,
+      "themes": [
+        "space-economy"
+      ],
+      "invalidation": "n/a \u2014 not in book",
+      "in_book": false,
+      "book_weight": 0
+    },
+    {
+      "ticker": "DDOG",
+      "action": "TRIM",
+      "confidence": 35,
+      "confidence_rationale": "extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 57,
+      "best_sleeve": "longterm",
+      "sleeve_scores": {
+        "mom": 0.28,
+        "value": 0.037,
+        "quality": 0.446,
+        "macro": 0.192,
+        "contrarian": 0.06,
+        "longterm": 0.631
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 98.6,
+      "rev_yoy": 0.36,
+      "off_52w_high": 0.0,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); fwd P/E expands above 128x (now 98.6x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    },
+    {
+      "ticker": "CRWD",
+      "action": "TRIM",
+      "confidence": 30,
+      "confidence_rationale": "multi-sleeve (mom, longterm); extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 61,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.958,
+        "value": 0.027,
+        "quality": 0.413,
+        "macro": 0.228,
+        "contrarian": 0.114,
+        "longterm": 0.916
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 171.3,
+      "rev_yoy": 0.26,
+      "off_52w_high": -0.014,
+      "themes": [
+        "ai-software-agents",
+        "cybersecurity"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 96%); fwd P/E expands above 223x (now 171.3x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    },
+    {
+      "ticker": "SNOW",
+      "action": "TRIM",
+      "confidence": 25,
+      "confidence_rationale": "top-mom; extreme valuation",
+      "tier": "STARTER",
+      "mdaem_composite": 65,
+      "best_sleeve": "mom",
+      "sleeve_scores": {
+        "mom": 0.976,
+        "value": 0.023,
+        "quality": 0.151,
+        "macro": 0.156,
+        "contrarian": 0.096,
+        "longterm": 0.267
+      },
+      "price": null,
+      "mkt_cap_b": null,
+      "fwd_pe": 122.8,
+      "rev_yoy": 0.35,
+      "off_52w_high": 0.0,
+      "themes": [
+        "ai-software-agents"
+      ],
+      "invalidation": "MDAEM composite drops below 40 (PASS); momentum score falls below 50th percentile (now 98%); fwd P/E expands above 160x (now 122.8x); price breaks below 200-day SMA; market regime flips to bear (VIX>25 + SPX<-15%)",
+      "in_book": true,
+      "book_weight": 0.045
+    }
+  ]
+}

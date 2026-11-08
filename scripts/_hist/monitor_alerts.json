@@ -1,0 +1,5220 @@
+{
+  "meta": {
+    "generated_utc": "2026-11-08T04:04:51Z",
+    "as_of": "2026-11-06",
+    "threshold": 0.15,
+    "previous_as_of": "2026-10-30"
+  },
+  "summary": {
+    "total": 536,
+    "high": 255,
+    "medium": 281,
+    "low": 0,
+    "entries": 78,
+    "exits": 83,
+    "moves": 373,
+    "tier_changes": 0
+  },
+  "alerts": {
+    "high": [
+      {
+        "ticker": "USDTHB=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.647,
+        "new_score": 0.952,
+        "severity": "high",
+        "message": "USDTHB=X entered top decile in macro sleeve (65% \u2192 95%)"
+      },
+      {
+        "ticker": "AUDUSD=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.488,
+        "new_score": 0.967,
+        "severity": "high",
+        "message": "AUDUSD=X entered top decile in macro sleeve (49% \u2192 97%)"
+      },
+      {
+        "ticker": "XYZ",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.833,
+        "new_score": 0.973,
+        "severity": "high",
+        "message": "XYZ entered top decile in value sleeve (83% \u2192 97%)"
+      },
+      {
+        "ticker": "RSP",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.706,
+        "new_score": 0.973,
+        "severity": "high",
+        "message": "RSP entered top decile in macro sleeve (71% \u2192 97%)"
+      },
+      {
+        "ticker": "VOO",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.656,
+        "new_score": 0.961,
+        "severity": "high",
+        "message": "VOO entered top decile in macro sleeve (66% \u2192 96%)"
+      },
+      {
+        "ticker": "REET",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.485,
+        "new_score": 0.955,
+        "severity": "high",
+        "message": "REET entered top decile in macro sleeve (48% \u2192 96%)"
+      },
+      {
+        "ticker": "SMIN",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.958,
+        "severity": "high",
+        "message": "SMIN entered top decile in contrarian sleeve (74% \u2192 96%)"
+      },
+      {
+        "ticker": "SPY",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.653,
+        "new_score": 0.958,
+        "severity": "high",
+        "message": "SPY entered top decile in macro sleeve (65% \u2192 96%)"
+      },
+      {
+        "ticker": "FXE",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.424,
+        "new_score": 0.988,
+        "severity": "high",
+        "message": "FXE entered top decile in macro sleeve (42% \u2192 99%)"
+      },
+      {
+        "ticker": "IGF",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.491,
+        "new_score": 0.964,
+        "severity": "high",
+        "message": "IGF entered top decile in macro sleeve (49% \u2192 96%)"
+      },
+      {
+        "ticker": "BEN",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.891,
+        "new_score": 0.977,
+        "severity": "high",
+        "message": "BEN entered top decile in value sleeve (89% \u2192 98%)"
+      },
+      {
+        "ticker": "GBPUSD=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.515,
+        "new_score": 0.994,
+        "severity": "high",
+        "message": "GBPUSD=X entered top decile in macro sleeve (52% \u2192 99%)"
+      },
+      {
+        "ticker": "EURUSD=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.432,
+        "new_score": 0.985,
+        "severity": "high",
+        "message": "EURUSD=X entered top decile in macro sleeve (43% \u2192 98%)"
+      },
+      {
+        "ticker": "CPN.BK",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.887,
+        "new_score": 0.95,
+        "severity": "high",
+        "message": "CPN.BK entered top decile in value sleeve (89% \u2192 95%)"
+      },
+      {
+        "ticker": "V",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.894,
+        "new_score": 0.964,
+        "severity": "high",
+        "message": "V entered top decile in mom sleeve (89% \u2192 96%)"
+      },
+      {
+        "ticker": "MDT",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.879,
+        "new_score": 0.97,
+        "severity": "high",
+        "message": "MDT entered top decile in mom sleeve (88% \u2192 97%)"
+      },
+      {
+        "ticker": "MDT",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.896,
+        "new_score": 0.963,
+        "severity": "high",
+        "message": "MDT entered top decile in value sleeve (90% \u2192 96%)"
+      },
+      {
+        "ticker": "USDCAD=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.597,
+        "new_score": 0.982,
+        "severity": "high",
+        "message": "USDCAD=X entered top decile in macro sleeve (60% \u2192 98%)"
+      },
+      {
+        "ticker": "SGOV",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.576,
+        "new_score": 1.0,
+        "severity": "high",
+        "message": "SGOV entered top decile in macro sleeve (58% \u2192 100%)"
+      },
+      {
+        "ticker": "UUP",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.662,
+        "new_score": 0.979,
+        "severity": "high",
+        "message": "UUP entered top decile in macro sleeve (66% \u2192 98%)"
+      },
+      {
+        "ticker": "USDINR=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.568,
+        "new_score": 0.991,
+        "severity": "high",
+        "message": "USDINR=X entered top decile in macro sleeve (57% \u2192 99%)"
+      },
+      {
+        "ticker": "BIL",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.574,
+        "new_score": 0.997,
+        "severity": "high",
+        "message": "BIL entered top decile in macro sleeve (57% \u2192 100%)"
+      },
+      {
+        "ticker": "QUAL",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.691,
+        "new_score": 0.97,
+        "severity": "high",
+        "message": "QUAL entered top decile in macro sleeve (69% \u2192 97%)"
+      },
+      {
+        "ticker": "USDJPY=X",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.55,
+        "new_score": 0.976,
+        "severity": "high",
+        "message": "USDJPY=X entered top decile in macro sleeve (55% \u2192 98%)"
+      },
+      {
+        "ticker": "SONY",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.885,
+        "new_score": 0.955,
+        "severity": "high",
+        "message": "SONY entered top decile in mom sleeve (88% \u2192 96%)"
+      },
+      {
+        "ticker": "NEM",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.897,
+        "new_score": 0.955,
+        "severity": "high",
+        "message": "NEM entered top decile in longterm sleeve (90% \u2192 96%)"
+      },
+      {
+        "ticker": "VLTO",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.897,
+        "new_score": 0.979,
+        "severity": "high",
+        "message": "VLTO entered top decile in mom sleeve (90% \u2192 98%)"
+      },
+      {
+        "ticker": "EW",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.755,
+        "new_score": 0.952,
+        "severity": "high",
+        "message": "EW entered top decile in mom sleeve (76% \u2192 95%)"
+      },
+      {
+        "ticker": "MCK",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.891,
+        "new_score": 0.991,
+        "severity": "high",
+        "message": "MCK entered top decile in mom sleeve (89% \u2192 99%)"
+      },
+      {
+        "ticker": "USDTHB=X",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.979,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "USDTHB=X dropped out of top decile in contrarian sleeve (98% \u2192 79%)"
+      },
+      {
+        "ticker": "BZ=F",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.965,
+        "new_score": 0.787,
+        "severity": "high",
+        "message": "BZ=F dropped out of top decile in contrarian sleeve (96% \u2192 79%)"
+      },
+      {
+        "ticker": "SEZL",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.95,
+        "new_score": 0.135,
+        "severity": "high",
+        "message": "SEZL dropped out of top decile in macro sleeve (95% \u2192 14%)"
+      },
+      {
+        "ticker": "MRVL",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.956,
+        "new_score": 0.796,
+        "severity": "high",
+        "message": "MRVL dropped out of top decile in longterm sleeve (96% \u2192 80%)"
+      },
+      {
+        "ticker": "WCLD",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.956,
+        "new_score": 0.285,
+        "severity": "high",
+        "message": "WCLD dropped out of top decile in macro sleeve (96% \u2192 28%)"
+      },
+      {
+        "ticker": "FCG",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.988,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "FCG dropped out of top decile in contrarian sleeve (99% \u2192 79%)"
+      },
+      {
+        "ticker": "OKTA",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 1.0,
+        "new_score": 0.03,
+        "severity": "high",
+        "message": "OKTA dropped out of top decile in macro sleeve (100% \u2192 3%)"
+      },
+      {
+        "ticker": "DELL",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.968,
+        "new_score": 0.569,
+        "severity": "high",
+        "message": "DELL dropped out of top decile in mom sleeve (97% \u2192 57%)"
+      },
+      {
+        "ticker": "DELL",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.985,
+        "new_score": 0.15,
+        "severity": "high",
+        "message": "DELL dropped out of top decile in macro sleeve (98% \u2192 15%)"
+      },
+      {
+        "ticker": "ARKG",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.965,
+        "new_score": 0.165,
+        "severity": "high",
+        "message": "ARKG dropped out of top decile in macro sleeve (96% \u2192 16%)"
+      },
+      {
+        "ticker": "ECO",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.994,
+        "new_score": 0.462,
+        "severity": "high",
+        "message": "ECO dropped out of top decile in macro sleeve (99% \u2192 46%)"
+      },
+      {
+        "ticker": "PTTEP.BK",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.986,
+        "new_score": 0.877,
+        "severity": "high",
+        "message": "PTTEP.BK dropped out of top decile in value sleeve (99% \u2192 88%)"
+      },
+      {
+        "ticker": "CRWD",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.997,
+        "new_score": 0.228,
+        "severity": "high",
+        "message": "CRWD dropped out of top decile in macro sleeve (100% \u2192 23%)"
+      },
+      {
+        "ticker": "BUG",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.979,
+        "new_score": 0.393,
+        "severity": "high",
+        "message": "BUG dropped out of top decile in macro sleeve (98% \u2192 39%)"
+      },
+      {
+        "ticker": "S",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.965,
+        "new_score": 0.852,
+        "severity": "high",
+        "message": "S dropped out of top decile in mom sleeve (96% \u2192 85%)"
+      },
+      {
+        "ticker": "S",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.971,
+        "new_score": 0.075,
+        "severity": "high",
+        "message": "S dropped out of top decile in macro sleeve (97% \u2192 8%)"
+      },
+      {
+        "ticker": "BIL",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.988,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "BIL dropped out of top decile in contrarian sleeve (99% \u2192 79%)"
+      },
+      {
+        "ticker": "HACK",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.95,
+        "new_score": 0.816,
+        "severity": "high",
+        "message": "HACK dropped out of top decile in mom sleeve (95% \u2192 82%)"
+      },
+      {
+        "ticker": "HACK",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.953,
+        "new_score": 0.571,
+        "severity": "high",
+        "message": "HACK dropped out of top decile in macro sleeve (95% \u2192 57%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.955,
+        "new_score": 0.726,
+        "severity": "high",
+        "message": "LNG dropped out of top decile in value sleeve (96% \u2192 73%)"
+      },
+      {
+        "ticker": "ILMN",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.968,
+        "new_score": 0.108,
+        "severity": "high",
+        "message": "ILMN dropped out of top decile in macro sleeve (97% \u2192 11%)"
+      },
+      {
+        "ticker": "DDOG",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.959,
+        "new_score": 0.192,
+        "severity": "high",
+        "message": "DDOG dropped out of top decile in macro sleeve (96% \u2192 19%)"
+      },
+      {
+        "ticker": "ZS",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.991,
+        "new_score": 0.895,
+        "severity": "high",
+        "message": "ZS dropped out of top decile in mom sleeve (99% \u2192 90%)"
+      },
+      {
+        "ticker": "ZS",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.974,
+        "new_score": 0.12,
+        "severity": "high",
+        "message": "ZS dropped out of top decile in macro sleeve (97% \u2192 12%)"
+      },
+      {
+        "ticker": "PANW",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.979,
+        "new_score": 0.87,
+        "severity": "high",
+        "message": "PANW dropped out of top decile in mom sleeve (98% \u2192 87%)"
+      },
+      {
+        "ticker": "PANW",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.988,
+        "new_score": 0.276,
+        "severity": "high",
+        "message": "PANW dropped out of top decile in macro sleeve (99% \u2192 28%)"
+      },
+      {
+        "ticker": "SNOW",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.991,
+        "new_score": 0.156,
+        "severity": "high",
+        "message": "SNOW dropped out of top decile in macro sleeve (99% \u2192 16%)"
+      },
+      {
+        "ticker": "DBC",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.962,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "DBC dropped out of top decile in contrarian sleeve (96% \u2192 79%)"
+      },
+      {
+        "ticker": "MLPX",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.976,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "MLPX dropped out of top decile in contrarian sleeve (98% \u2192 79%)"
+      },
+      {
+        "ticker": "FRO",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.988,
+        "new_score": 0,
+        "severity": "high",
+        "message": "FRO dropped out of top decile in mom sleeve (99% \u2192 0%)"
+      },
+      {
+        "ticker": "FRO",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.977,
+        "new_score": 0,
+        "severity": "high",
+        "message": "FRO dropped out of top decile in value sleeve (98% \u2192 0%)"
+      },
+      {
+        "ticker": "FRO",
+        "type": "exit",
+        "sleeve": "quality",
+        "old_score": 0.965,
+        "new_score": 0,
+        "severity": "high",
+        "message": "FRO dropped out of top decile in quality sleeve (96% \u2192 0%)"
+      },
+      {
+        "ticker": "FRO",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.976,
+        "new_score": 0,
+        "severity": "high",
+        "message": "FRO dropped out of top decile in macro sleeve (98% \u2192 0%)"
+      },
+      {
+        "ticker": "FRO",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.991,
+        "new_score": 0,
+        "severity": "high",
+        "message": "FRO dropped out of top decile in longterm sleeve (99% \u2192 0%)"
+      },
+      {
+        "ticker": "PSX",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.968,
+        "new_score": 0.822,
+        "severity": "high",
+        "message": "PSX dropped out of top decile in value sleeve (97% \u2192 82%)"
+      },
+      {
+        "ticker": "PSX",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.962,
+        "new_score": 0.658,
+        "severity": "high",
+        "message": "PSX dropped out of top decile in macro sleeve (96% \u2192 66%)"
+      },
+      {
+        "ticker": "PDBC",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.959,
+        "new_score": 0.793,
+        "severity": "high",
+        "message": "PDBC dropped out of top decile in contrarian sleeve (96% \u2192 79%)"
+      },
+      {
+        "ticker": "HPE",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.976,
+        "new_score": 0.804,
+        "severity": "high",
+        "message": "HPE dropped out of top decile in mom sleeve (98% \u2192 80%)"
+      },
+      {
+        "ticker": "HPE",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.982,
+        "new_score": 0.234,
+        "severity": "high",
+        "message": "HPE dropped out of top decile in macro sleeve (98% \u2192 23%)"
+      },
+      {
+        "ticker": "OKTA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 1.0,
+        "new_score": 0.03,
+        "delta": -0.97,
+        "severity": "high",
+        "message": "OKTA \u25bc macro: 100% \u2192 3% (-97%)"
+      },
+      {
+        "ticker": "S",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.971,
+        "new_score": 0.075,
+        "delta": -0.896,
+        "severity": "high",
+        "message": "S \u25bc macro: 97% \u2192 8% (-90%)"
+      },
+      {
+        "ticker": "ILMN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.968,
+        "new_score": 0.108,
+        "delta": -0.86,
+        "severity": "high",
+        "message": "ILMN \u25bc macro: 97% \u2192 11% (-86%)"
+      },
+      {
+        "ticker": "ZS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.974,
+        "new_score": 0.12,
+        "delta": -0.854,
+        "severity": "high",
+        "message": "ZS \u25bc macro: 97% \u2192 12% (-85%)"
+      },
+      {
+        "ticker": "DELL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.985,
+        "new_score": 0.15,
+        "delta": -0.835,
+        "severity": "high",
+        "message": "DELL \u25bc macro: 98% \u2192 15% (-84%)"
+      },
+      {
+        "ticker": "SNOW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.991,
+        "new_score": 0.156,
+        "delta": -0.835,
+        "severity": "high",
+        "message": "SNOW \u25bc macro: 99% \u2192 16% (-84%)"
+      },
+      {
+        "ticker": "SEZL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.95,
+        "new_score": 0.135,
+        "delta": -0.815,
+        "severity": "high",
+        "message": "SEZL \u25bc macro: 95% \u2192 14% (-82%)"
+      },
+      {
+        "ticker": "ARKG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.965,
+        "new_score": 0.165,
+        "delta": -0.8,
+        "severity": "high",
+        "message": "ARKG \u25bc macro: 96% \u2192 16% (-80%)"
+      },
+      {
+        "ticker": "CRWD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.997,
+        "new_score": 0.228,
+        "delta": -0.769,
+        "severity": "high",
+        "message": "CRWD \u25bc macro: 100% \u2192 23% (-77%)"
+      },
+      {
+        "ticker": "DDOG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.959,
+        "new_score": 0.192,
+        "delta": -0.767,
+        "severity": "high",
+        "message": "DDOG \u25bc macro: 96% \u2192 19% (-77%)"
+      },
+      {
+        "ticker": "HPE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.982,
+        "new_score": 0.234,
+        "delta": -0.748,
+        "severity": "high",
+        "message": "HPE \u25bc macro: 98% \u2192 23% (-75%)"
+      },
+      {
+        "ticker": "SWKS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.921,
+        "new_score": 0.186,
+        "delta": -0.735,
+        "severity": "high",
+        "message": "SWKS \u25bc macro: 92% \u2192 19% (-74%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.947,
+        "new_score": 0.231,
+        "delta": -0.716,
+        "severity": "high",
+        "message": "MU \u25bc macro: 95% \u2192 23% (-72%)"
+      },
+      {
+        "ticker": "PANW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.988,
+        "new_score": 0.276,
+        "delta": -0.712,
+        "severity": "high",
+        "message": "PANW \u25bc macro: 99% \u2192 28% (-71%)"
+      },
+      {
+        "ticker": "SMCI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.759,
+        "new_score": 0.06,
+        "delta": -0.699,
+        "severity": "high",
+        "message": "SMCI \u25bc macro: 76% \u2192 6% (-70%)"
+      },
+      {
+        "ticker": "AMD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.932,
+        "new_score": 0.243,
+        "delta": -0.689,
+        "severity": "high",
+        "message": "AMD \u25bc macro: 93% \u2192 24% (-69%)"
+      },
+      {
+        "ticker": "MRVL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.779,
+        "new_score": 0.096,
+        "delta": -0.683,
+        "severity": "high",
+        "message": "MRVL \u25bc macro: 78% \u2192 10% (-68%)"
+      },
+      {
+        "ticker": "WCLD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.956,
+        "new_score": 0.285,
+        "delta": -0.671,
+        "severity": "high",
+        "message": "WCLD \u25bc macro: 96% \u2192 28% (-67%)"
+      },
+      {
+        "ticker": "FTNT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.935,
+        "new_score": 0.267,
+        "delta": -0.668,
+        "severity": "high",
+        "message": "FTNT \u25bc macro: 94% \u2192 27% (-67%)"
+      },
+      {
+        "ticker": "VG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.815,
+        "new_score": 0.147,
+        "delta": -0.668,
+        "severity": "high",
+        "message": "VG \u25bc macro: 82% \u2192 15% (-67%)"
+      },
+      {
+        "ticker": "CNC",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.912,
+        "new_score": 0.249,
+        "delta": -0.663,
+        "severity": "high",
+        "message": "CNC \u25bc macro: 91% \u2192 25% (-66%)"
+      },
+      {
+        "ticker": "CRM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.862,
+        "new_score": 0.204,
+        "delta": -0.658,
+        "severity": "high",
+        "message": "CRM \u25bc macro: 86% \u2192 20% (-66%)"
+      },
+      {
+        "ticker": "DDOG",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.912,
+        "new_score": 0.28,
+        "delta": -0.632,
+        "severity": "high",
+        "message": "DDOG \u25bc mom: 91% \u2192 28% (-63%)"
+      },
+      {
+        "ticker": "ASHR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.262,
+        "new_score": 0.877,
+        "delta": 0.615,
+        "severity": "high",
+        "message": "ASHR \u25b2 macro: 26% \u2192 88% (+62%)"
+      },
+      {
+        "ticker": "GPN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.929,
+        "new_score": 0.315,
+        "delta": -0.614,
+        "severity": "high",
+        "message": "GPN \u25bc macro: 93% \u2192 32% (-61%)"
+      },
+      {
+        "ticker": "NET",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.868,
+        "new_score": 0.261,
+        "delta": -0.607,
+        "severity": "high",
+        "message": "NET \u25bc macro: 87% \u2192 26% (-61%)"
+      },
+      {
+        "ticker": "PYPL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.788,
+        "new_score": 0.183,
+        "delta": -0.605,
+        "severity": "high",
+        "message": "PYPL \u25bc macro: 79% \u2192 18% (-60%)"
+      },
+      {
+        "ticker": "DXCM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.874,
+        "new_score": 0.273,
+        "delta": -0.601,
+        "severity": "high",
+        "message": "DXCM \u25bc macro: 87% \u2192 27% (-60%)"
+      },
+      {
+        "ticker": "AFRM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.753,
+        "new_score": 0.153,
+        "delta": -0.6,
+        "severity": "high",
+        "message": "AFRM \u25bc macro: 75% \u2192 15% (-60%)"
+      },
+      {
+        "ticker": "BUG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.979,
+        "new_score": 0.393,
+        "delta": -0.586,
+        "severity": "high",
+        "message": "BUG \u25bc macro: 98% \u2192 39% (-59%)"
+      },
+      {
+        "ticker": "PLTR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.894,
+        "new_score": 0.309,
+        "delta": -0.585,
+        "severity": "high",
+        "message": "PLTR \u25bc macro: 89% \u2192 31% (-58%)"
+      },
+      {
+        "ticker": "VNQI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.341,
+        "new_score": 0.919,
+        "delta": 0.578,
+        "severity": "high",
+        "message": "VNQI \u25b2 macro: 34% \u2192 92% (+58%)"
+      },
+      {
+        "ticker": "FXE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.424,
+        "new_score": 0.988,
+        "delta": 0.564,
+        "severity": "high",
+        "message": "FXE \u25b2 macro: 42% \u2192 99% (+56%)"
+      },
+      {
+        "ticker": "EWM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.388,
+        "new_score": 0.949,
+        "delta": 0.561,
+        "severity": "high",
+        "message": "EWM \u25b2 macro: 39% \u2192 95% (+56%)"
+      },
+      {
+        "ticker": "EURUSD=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.432,
+        "new_score": 0.985,
+        "delta": 0.553,
+        "severity": "high",
+        "message": "EURUSD=X \u25b2 macro: 43% \u2192 98% (+55%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.935,
+        "new_score": 0.383,
+        "delta": -0.552,
+        "severity": "high",
+        "message": "MU \u25bc mom: 94% \u2192 38% (-55%)"
+      },
+      {
+        "ticker": "REGN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.924,
+        "new_score": 0.378,
+        "delta": -0.546,
+        "severity": "high",
+        "message": "REGN \u25bc macro: 92% \u2192 38% (-55%)"
+      },
+      {
+        "ticker": "BZ=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.829,
+        "new_score": 0.297,
+        "delta": -0.532,
+        "severity": "high",
+        "message": "BZ=F \u25bc macro: 83% \u2192 30% (-53%)"
+      },
+      {
+        "ticker": "XYZ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.7,
+        "new_score": 0.168,
+        "delta": -0.532,
+        "severity": "high",
+        "message": "XYZ \u25bc macro: 70% \u2192 17% (-53%)"
+      },
+      {
+        "ticker": "ECO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.994,
+        "new_score": 0.462,
+        "delta": -0.532,
+        "severity": "high",
+        "message": "ECO \u25bc macro: 99% \u2192 46% (-53%)"
+      },
+      {
+        "ticker": "000660.KS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.635,
+        "new_score": 0.114,
+        "delta": -0.521,
+        "severity": "high",
+        "message": "000660.KS \u25bc macro: 64% \u2192 11% (-52%)"
+      },
+      {
+        "ticker": "MCHI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.268,
+        "new_score": 0.787,
+        "delta": 0.519,
+        "severity": "high",
+        "message": "MCHI \u25b2 macro: 27% \u2192 79% (+52%)"
+      },
+      {
+        "ticker": "GC=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.232,
+        "new_score": 0.751,
+        "delta": 0.519,
+        "severity": "high",
+        "message": "GC=F \u25b2 macro: 23% \u2192 75% (+52%)"
+      },
+      {
+        "ticker": "VNM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.315,
+        "new_score": 0.826,
+        "delta": 0.511,
+        "severity": "high",
+        "message": "VNM \u25b2 macro: 32% \u2192 83% (+51%)"
+      },
+      {
+        "ticker": "HIMS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.579,
+        "new_score": 0.069,
+        "delta": -0.51,
+        "severity": "high",
+        "message": "HIMS \u25bc macro: 58% \u2192 7% (-51%)"
+      },
+      {
+        "ticker": "ADC",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.324,
+        "new_score": 0.832,
+        "delta": 0.508,
+        "severity": "high",
+        "message": "ADC \u25b2 macro: 32% \u2192 83% (+51%)"
+      },
+      {
+        "ticker": "O",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.365,
+        "new_score": 0.871,
+        "delta": 0.506,
+        "severity": "high",
+        "message": "O \u25b2 macro: 36% \u2192 87% (+51%)"
+      },
+      {
+        "ticker": "2318.HK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.224,
+        "new_score": 0.727,
+        "delta": 0.503,
+        "severity": "high",
+        "message": "2318.HK \u25b2 macro: 22% \u2192 73% (+50%)"
+      },
+      {
+        "ticker": "NOW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.615,
+        "new_score": 0.117,
+        "delta": -0.498,
+        "severity": "high",
+        "message": "NOW \u25bc macro: 62% \u2192 12% (-50%)"
+      },
+      {
+        "ticker": "LIT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.132,
+        "new_score": 0.628,
+        "delta": 0.496,
+        "severity": "high",
+        "message": "LIT \u25b2 macro: 13% \u2192 63% (+50%)"
+      },
+      {
+        "ticker": "IRWD",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.171,
+        "new_score": 0.66,
+        "delta": 0.489,
+        "severity": "high",
+        "message": "IRWD \u25b2 mom: 17% \u2192 66% (+49%)"
+      },
+      {
+        "ticker": "6324.T",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.682,
+        "new_score": 0.198,
+        "delta": -0.484,
+        "severity": "high",
+        "message": "6324.T \u25bc macro: 68% \u2192 20% (-48%)"
+      },
+      {
+        "ticker": "MRVL",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.687,
+        "new_score": 0.205,
+        "delta": -0.482,
+        "severity": "high",
+        "message": "MRVL \u25bc mom: 69% \u2192 20% (-48%)"
+      },
+      {
+        "ticker": "ROP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.926,
+        "new_score": 0.444,
+        "delta": -0.482,
+        "severity": "high",
+        "message": "ROP \u25bc macro: 93% \u2192 44% (-48%)"
+      },
+      {
+        "ticker": "CHKP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.856,
+        "new_score": 0.375,
+        "delta": -0.481,
+        "severity": "high",
+        "message": "CHKP \u25bc macro: 86% \u2192 38% (-48%)"
+      },
+      {
+        "ticker": "CL=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.762,
+        "new_score": 0.282,
+        "delta": -0.48,
+        "severity": "high",
+        "message": "CL=F \u25bc macro: 76% \u2192 28% (-48%)"
+      },
+      {
+        "ticker": "AUDUSD=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.488,
+        "new_score": 0.967,
+        "delta": 0.479,
+        "severity": "high",
+        "message": "AUDUSD=X \u25b2 macro: 49% \u2192 97% (+48%)"
+      },
+      {
+        "ticker": "GBPUSD=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.515,
+        "new_score": 0.994,
+        "delta": 0.479,
+        "severity": "high",
+        "message": "GBPUSD=X \u25b2 macro: 52% \u2192 99% (+48%)"
+      },
+      {
+        "ticker": "RIO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.229,
+        "new_score": 0.706,
+        "delta": 0.477,
+        "severity": "high",
+        "message": "RIO \u25b2 macro: 23% \u2192 71% (+48%)"
+      },
+      {
+        "ticker": "IGF",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.491,
+        "new_score": 0.964,
+        "delta": 0.473,
+        "severity": "high",
+        "message": "IGF \u25b2 macro: 49% \u2192 96% (+47%)"
+      },
+      {
+        "ticker": "REET",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.485,
+        "new_score": 0.955,
+        "delta": 0.47,
+        "severity": "high",
+        "message": "REET \u25b2 macro: 48% \u2192 96% (+47%)"
+      },
+      {
+        "ticker": "XLI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.453,
+        "new_score": 0.922,
+        "delta": 0.469,
+        "severity": "high",
+        "message": "XLI \u25b2 macro: 45% \u2192 92% (+47%)"
+      },
+      {
+        "ticker": "FXI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.338,
+        "new_score": 0.796,
+        "delta": 0.458,
+        "severity": "high",
+        "message": "FXI \u25b2 macro: 34% \u2192 80% (+46%)"
+      },
+      {
+        "ticker": "ADVANC.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.471,
+        "new_score": 0.928,
+        "delta": 0.457,
+        "severity": "high",
+        "message": "ADVANC.BK \u25b2 macro: 47% \u2192 93% (+46%)"
+      },
+      {
+        "ticker": "6324.T",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.676,
+        "new_score": 0.22,
+        "delta": -0.456,
+        "severity": "high",
+        "message": "6324.T \u25bc mom: 68% \u2192 22% (-46%)"
+      },
+      {
+        "ticker": "PLD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.359,
+        "new_score": 0.814,
+        "delta": 0.455,
+        "severity": "high",
+        "message": "PLD \u25b2 macro: 36% \u2192 81% (+45%)"
+      },
+      {
+        "ticker": "ICLN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.15,
+        "new_score": 0.604,
+        "delta": 0.454,
+        "severity": "high",
+        "message": "ICLN \u25b2 macro: 15% \u2192 60% (+45%)"
+      },
+      {
+        "ticker": "BOTZ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.247,
+        "new_score": 0.7,
+        "delta": 0.453,
+        "severity": "high",
+        "message": "BOTZ \u25b2 macro: 25% \u2192 70% (+45%)"
+      },
+      {
+        "ticker": "CGW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.494,
+        "new_score": 0.946,
+        "delta": 0.452,
+        "severity": "high",
+        "message": "CGW \u25b2 macro: 49% \u2192 95% (+45%)"
+      },
+      {
+        "ticker": "TT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.274,
+        "new_score": 0.724,
+        "delta": 0.45,
+        "severity": "high",
+        "message": "TT \u25b2 macro: 27% \u2192 72% (+45%)"
+      },
+      {
+        "ticker": "IAU",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.238,
+        "new_score": 0.685,
+        "delta": 0.447,
+        "severity": "high",
+        "message": "IAU \u25b2 macro: 24% \u2192 68% (+45%)"
+      },
+      {
+        "ticker": "GLD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.235,
+        "new_score": 0.682,
+        "delta": 0.447,
+        "severity": "high",
+        "message": "GLD \u25b2 macro: 24% \u2192 68% (+45%)"
+      },
+      {
+        "ticker": "PAVE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.418,
+        "new_score": 0.865,
+        "delta": 0.447,
+        "severity": "high",
+        "message": "PAVE \u25b2 macro: 42% \u2192 86% (+45%)"
+      },
+      {
+        "ticker": "EPI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.409,
+        "new_score": 0.85,
+        "delta": 0.441,
+        "severity": "high",
+        "message": "EPI \u25b2 macro: 41% \u2192 85% (+44%)"
+      },
+      {
+        "ticker": "SMCI",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.799,
+        "new_score": 0.358,
+        "delta": -0.441,
+        "severity": "high",
+        "message": "SMCI \u25bc mom: 80% \u2192 36% (-44%)"
+      },
+      {
+        "ticker": "NEE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.347,
+        "new_score": 0.784,
+        "delta": 0.437,
+        "severity": "high",
+        "message": "NEE \u25b2 macro: 35% \u2192 78% (+44%)"
+      },
+      {
+        "ticker": "FTNT",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.847,
+        "new_score": 0.41,
+        "delta": -0.437,
+        "severity": "high",
+        "message": "FTNT \u25bc mom: 85% \u2192 41% (-44%)"
+      },
+      {
+        "ticker": "PPA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.4,
+        "new_score": 0.835,
+        "delta": 0.435,
+        "severity": "high",
+        "message": "PPA \u25b2 macro: 40% \u2192 84% (+43%)"
+      },
+      {
+        "ticker": "USO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.918,
+        "new_score": 0.483,
+        "delta": -0.435,
+        "severity": "high",
+        "message": "USO \u25bc macro: 92% \u2192 48% (-44%)"
+      },
+      {
+        "ticker": "EPHE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.344,
+        "new_score": 0.778,
+        "delta": 0.434,
+        "severity": "high",
+        "message": "EPHE \u25b2 macro: 34% \u2192 78% (+43%)"
+      },
+      {
+        "ticker": "WIT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.694,
+        "new_score": 0.264,
+        "delta": -0.43,
+        "severity": "high",
+        "message": "WIT \u25bc macro: 69% \u2192 26% (-43%)"
+      },
+      {
+        "ticker": "CIEN",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.779,
+        "new_score": 0.351,
+        "delta": -0.428,
+        "severity": "high",
+        "message": "CIEN \u25bc longterm: 78% \u2192 35% (-43%)"
+      },
+      {
+        "ticker": "IYR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.506,
+        "new_score": 0.934,
+        "delta": 0.428,
+        "severity": "high",
+        "message": "IYR \u25b2 macro: 51% \u2192 93% (+43%)"
+      },
+      {
+        "ticker": "USDJPY=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.55,
+        "new_score": 0.976,
+        "delta": 0.426,
+        "severity": "high",
+        "message": "USDJPY=X \u25b2 macro: 55% \u2192 98% (+43%)"
+      },
+      {
+        "ticker": "WMB",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.711,
+        "new_score": 0.286,
+        "delta": -0.425,
+        "severity": "high",
+        "message": "WMB \u25bc mom: 71% \u2192 29% (-42%)"
+      },
+      {
+        "ticker": "SGOV",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.576,
+        "new_score": 1.0,
+        "delta": 0.424,
+        "severity": "high",
+        "message": "SGOV \u25b2 macro: 58% \u2192 100% (+42%)"
+      },
+      {
+        "ticker": "USDINR=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.568,
+        "new_score": 0.991,
+        "delta": 0.423,
+        "severity": "high",
+        "message": "USDINR=X \u25b2 macro: 57% \u2192 99% (+42%)"
+      },
+      {
+        "ticker": "BIL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.574,
+        "new_score": 0.997,
+        "delta": 0.423,
+        "severity": "high",
+        "message": "BIL \u25b2 macro: 57% \u2192 100% (+42%)"
+      },
+      {
+        "ticker": "GOOGL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.147,
+        "new_score": 0.562,
+        "delta": 0.415,
+        "severity": "high",
+        "message": "GOOGL \u25b2 macro: 15% \u2192 56% (+42%)"
+      },
+      {
+        "ticker": "VNQ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.526,
+        "new_score": 0.937,
+        "delta": 0.411,
+        "severity": "high",
+        "message": "VNQ \u25b2 macro: 53% \u2192 94% (+41%)"
+      },
+      {
+        "ticker": "ITA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.391,
+        "new_score": 0.799,
+        "delta": 0.408,
+        "severity": "high",
+        "message": "ITA \u25b2 macro: 39% \u2192 80% (+41%)"
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.226,
+        "new_score": 0.634,
+        "delta": 0.408,
+        "severity": "high",
+        "message": "RELIANCE.NS \u25b2 macro: 23% \u2192 63% (+41%)"
+      },
+      {
+        "ticker": "BTC-USD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.826,
+        "new_score": 0.423,
+        "delta": -0.403,
+        "severity": "high",
+        "message": "BTC-USD \u25bc macro: 83% \u2192 42% (-40%)"
+      },
+      {
+        "ticker": "ECO",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.868,
+        "new_score": 0.465,
+        "delta": -0.403,
+        "severity": "high",
+        "message": "ECO \u25bc contrarian: 87% \u2192 46% (-40%)"
+      },
+      {
+        "ticker": "GRID",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.303,
+        "new_score": 0.703,
+        "delta": 0.4,
+        "severity": "high",
+        "message": "GRID \u25b2 macro: 30% \u2192 70% (+40%)"
+      },
+      {
+        "ticker": "DELL",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.968,
+        "new_score": 0.569,
+        "delta": -0.399,
+        "severity": "high",
+        "message": "DELL \u25bc mom: 97% \u2192 57% (-40%)"
+      },
+      {
+        "ticker": "SCC.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.8,
+        "new_score": 0.405,
+        "delta": -0.395,
+        "severity": "high",
+        "message": "SCC.BK \u25bc macro: 80% \u2192 40% (-40%)"
+      },
+      {
+        "ticker": "INDA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.45,
+        "new_score": 0.838,
+        "delta": 0.388,
+        "severity": "high",
+        "message": "INDA \u25b2 macro: 45% \u2192 84% (+39%)"
+      },
+      {
+        "ticker": "USDCAD=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.597,
+        "new_score": 0.982,
+        "delta": 0.385,
+        "severity": "high",
+        "message": "USDCAD=X \u25b2 macro: 60% \u2192 98% (+38%)"
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.288,
+        "new_score": 0.67,
+        "delta": 0.382,
+        "severity": "high",
+        "message": "HDFCBANK.NS \u25b2 macro: 29% \u2192 67% (+38%)"
+      },
+      {
+        "ticker": "HACK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.953,
+        "new_score": 0.571,
+        "delta": -0.382,
+        "severity": "high",
+        "message": "HACK \u25bc macro: 95% \u2192 57% (-38%)"
+      },
+      {
+        "ticker": "ASEA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.559,
+        "new_score": 0.94,
+        "delta": 0.381,
+        "severity": "high",
+        "message": "ASEA \u25b2 macro: 56% \u2192 94% (+38%)"
+      },
+      {
+        "ticker": "1299.HK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.362,
+        "new_score": 0.739,
+        "delta": 0.377,
+        "severity": "high",
+        "message": "1299.HK \u25b2 macro: 36% \u2192 74% (+38%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.876,
+        "new_score": 0.502,
+        "delta": -0.374,
+        "severity": "high",
+        "message": "LNG \u25bc contrarian: 88% \u2192 50% (-37%)"
+      },
+      {
+        "ticker": "CQQQ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.138,
+        "new_score": 0.505,
+        "delta": 0.367,
+        "severity": "high",
+        "message": "CQQQ \u25b2 macro: 14% \u2192 50% (+37%)"
+      },
+      {
+        "ticker": "SHLD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.394,
+        "new_score": 0.76,
+        "delta": 0.366,
+        "severity": "high",
+        "message": "SHLD \u25b2 macro: 39% \u2192 76% (+37%)"
+      },
+      {
+        "ticker": "NTLA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.397,
+        "new_score": 0.045,
+        "delta": -0.352,
+        "severity": "high",
+        "message": "NTLA \u25bc macro: 40% \u2192 4% (-35%)"
+      },
+      {
+        "ticker": "INDY",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.465,
+        "new_score": 0.811,
+        "delta": 0.346,
+        "severity": "high",
+        "message": "INDY \u25b2 macro: 46% \u2192 81% (+35%)"
+      },
+      {
+        "ticker": "VG",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.864,
+        "new_score": 0.518,
+        "delta": -0.346,
+        "severity": "high",
+        "message": "VG \u25bc mom: 86% \u2192 52% (-35%)"
+      },
+      {
+        "ticker": "000660.KS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.628,
+        "new_score": 0.283,
+        "delta": -0.345,
+        "severity": "high",
+        "message": "000660.KS \u25bc mom: 63% \u2192 28% (-34%)"
+      },
+      {
+        "ticker": "ROBO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.353,
+        "new_score": 0.697,
+        "delta": 0.344,
+        "severity": "high",
+        "message": "ROBO \u25b2 macro: 35% \u2192 70% (+34%)"
+      },
+      {
+        "ticker": "KWEB",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.179,
+        "new_score": 0.523,
+        "delta": 0.344,
+        "severity": "high",
+        "message": "KWEB \u25b2 macro: 18% \u2192 52% (+34%)"
+      },
+      {
+        "ticker": "HDB",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.28,
+        "new_score": 0.623,
+        "delta": 0.343,
+        "severity": "high",
+        "message": "HDB \u25b2 mom: 28% \u2192 62% (+34%)"
+      },
+      {
+        "ticker": "THD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.474,
+        "new_score": 0.817,
+        "delta": 0.343,
+        "severity": "high",
+        "message": "THD \u25b2 macro: 47% \u2192 82% (+34%)"
+      },
+      {
+        "ticker": "CIBR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.941,
+        "new_score": 0.601,
+        "delta": -0.34,
+        "severity": "high",
+        "message": "CIBR \u25bc macro: 94% \u2192 60% (-34%)"
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.283,
+        "new_score": 0.617,
+        "delta": 0.334,
+        "severity": "high",
+        "message": "HDFCBANK.NS \u25b2 mom: 28% \u2192 62% (+33%)"
+      },
+      {
+        "ticker": "UNH",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.771,
+        "new_score": 0.441,
+        "delta": -0.33,
+        "severity": "high",
+        "message": "UNH \u25bc macro: 77% \u2192 44% (-33%)"
+      },
+      {
+        "ticker": "HUMN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.197,
+        "new_score": 0.526,
+        "delta": 0.329,
+        "severity": "high",
+        "message": "HUMN \u25b2 macro: 20% \u2192 53% (+33%)"
+      },
+      {
+        "ticker": "REMX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.021,
+        "new_score": 0.348,
+        "delta": 0.327,
+        "severity": "high",
+        "message": "REMX \u25b2 macro: 2% \u2192 35% (+33%)"
+      },
+      {
+        "ticker": "PSX",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.85,
+        "new_score": 0.523,
+        "delta": -0.327,
+        "severity": "high",
+        "message": "PSX \u25bc contrarian: 85% \u2192 52% (-33%)"
+      },
+      {
+        "ticker": "SNDK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.382,
+        "new_score": 0.057,
+        "delta": -0.325,
+        "severity": "high",
+        "message": "SNDK \u25bc macro: 38% \u2192 6% (-32%)"
+      },
+      {
+        "ticker": "PTTEP.BK",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.903,
+        "new_score": 0.583,
+        "delta": -0.32,
+        "severity": "high",
+        "message": "PTTEP.BK \u25bc contrarian: 90% \u2192 58% (-32%)"
+      },
+      {
+        "ticker": "ARKX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.329,
+        "new_score": 0.646,
+        "delta": 0.317,
+        "severity": "high",
+        "message": "ARKX \u25b2 macro: 33% \u2192 65% (+32%)"
+      },
+      {
+        "ticker": "URI",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.876,
+        "new_score": 0.559,
+        "delta": -0.317,
+        "severity": "high",
+        "message": "URI \u25bc macro: 88% \u2192 56% (-32%)"
+      },
+      {
+        "ticker": "UUP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.662,
+        "new_score": 0.979,
+        "delta": 0.317,
+        "severity": "high",
+        "message": "UUP \u25b2 macro: 66% \u2192 98% (+32%)"
+      },
+      {
+        "ticker": "USDCNH=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.603,
+        "new_score": 0.288,
+        "delta": -0.315,
+        "severity": "high",
+        "message": "USDCNH=X \u25bc macro: 60% \u2192 29% (-32%)"
+      },
+      {
+        "ticker": "AMD",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.853,
+        "new_score": 0.539,
+        "delta": -0.314,
+        "severity": "high",
+        "message": "AMD \u25bc mom: 85% \u2192 54% (-31%)"
+      },
+      {
+        "ticker": "KOID",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.318,
+        "new_score": 0.631,
+        "delta": 0.313,
+        "severity": "high",
+        "message": "KOID \u25b2 macro: 32% \u2192 63% (+31%)"
+      },
+      {
+        "ticker": "SYK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.366,
+        "new_score": 0.678,
+        "delta": 0.312,
+        "severity": "high",
+        "message": "SYK \u25b2 mom: 37% \u2192 68% (+31%)"
+      },
+      {
+        "ticker": "IRWD",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.611,
+        "new_score": 0.922,
+        "delta": 0.311,
+        "severity": "high",
+        "message": "IRWD \u25b2 value: 61% \u2192 92% (+31%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.909,
+        "new_score": 0.598,
+        "delta": -0.311,
+        "severity": "high",
+        "message": "LNG \u25bc macro: 91% \u2192 60% (-31%)"
+      },
+      {
+        "ticker": "USDTHB=X",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.647,
+        "new_score": 0.952,
+        "delta": 0.305,
+        "severity": "high",
+        "message": "USDTHB=X \u25b2 macro: 65% \u2192 95% (+30%)"
+      },
+      {
+        "ticker": "VOO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.656,
+        "new_score": 0.961,
+        "delta": 0.305,
+        "severity": "high",
+        "message": "VOO \u25b2 macro: 66% \u2192 96% (+30%)"
+      },
+      {
+        "ticker": "SPY",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.653,
+        "new_score": 0.958,
+        "delta": 0.305,
+        "severity": "high",
+        "message": "SPY \u25b2 macro: 65% \u2192 96% (+30%)"
+      },
+      {
+        "ticker": "XYZ",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.597,
+        "new_score": 0.901,
+        "delta": 0.304,
+        "severity": "high",
+        "message": "XYZ \u25b2 contrarian: 60% \u2192 90% (+30%)"
+      },
+      {
+        "ticker": "PSX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.962,
+        "new_score": 0.658,
+        "delta": -0.304,
+        "severity": "high",
+        "message": "PSX \u25bc macro: 96% \u2192 66% (-30%)"
+      },
+      {
+        "ticker": "FIW",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.516,
+        "new_score": 0.819,
+        "delta": 0.303,
+        "severity": "high",
+        "message": "FIW \u25b2 mom: 52% \u2192 82% (+30%)"
+      },
+      {
+        "ticker": "DLR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.412,
+        "new_score": 0.715,
+        "delta": 0.303,
+        "severity": "high",
+        "message": "DLR \u25b2 macro: 41% \u2192 72% (+30%)"
+      },
+      {
+        "ticker": "0700.HK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.174,
+        "new_score": 0.477,
+        "delta": 0.303,
+        "severity": "high",
+        "message": "0700.HK \u25b2 macro: 17% \u2192 48% (+30%)"
+      },
+      {
+        "ticker": "NG=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.497,
+        "new_score": 0.195,
+        "delta": -0.302,
+        "severity": "high",
+        "message": "NG=F \u25bc macro: 50% \u2192 20% (-30%)"
+      },
+      {
+        "ticker": "ECO",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.946,
+        "new_score": 0.644,
+        "delta": -0.302,
+        "severity": "high",
+        "message": "ECO \u25bc value: 95% \u2192 64% (-30%)"
+      },
+      {
+        "ticker": "AMLP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.641,
+        "new_score": 0.943,
+        "delta": 0.302,
+        "severity": "high",
+        "message": "AMLP \u25b2 macro: 64% \u2192 94% (+30%)"
+      },
+      {
+        "ticker": "AMZN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.379,
+        "new_score": 0.679,
+        "delta": 0.3,
+        "severity": "high",
+        "message": "AMZN \u25b2 macro: 38% \u2192 68% (+30%)"
+      },
+      {
+        "ticker": "MSFT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.885,
+        "new_score": 0.586,
+        "delta": -0.299,
+        "severity": "high",
+        "message": "MSFT \u25bc macro: 88% \u2192 59% (-30%)"
+      },
+      {
+        "ticker": "ADBE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.518,
+        "new_score": 0.222,
+        "delta": -0.296,
+        "severity": "high",
+        "message": "ADBE \u25bc macro: 52% \u2192 22% (-30%)"
+      },
+      {
+        "ticker": "SNDK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.398,
+        "new_score": 0.102,
+        "delta": -0.296,
+        "severity": "high",
+        "message": "SNDK \u25bc mom: 40% \u2192 10% (-30%)"
+      },
+      {
+        "ticker": "NLR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.085,
+        "new_score": 0.381,
+        "delta": 0.296,
+        "severity": "high",
+        "message": "NLR \u25b2 macro: 8% \u2192 38% (+30%)"
+      },
+      {
+        "ticker": "ELV",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.782,
+        "new_score": 0.486,
+        "delta": -0.296,
+        "severity": "high",
+        "message": "ELV \u25bc macro: 78% \u2192 49% (-30%)"
+      },
+      {
+        "ticker": "6324.T",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.709,
+        "new_score": 0.414,
+        "delta": -0.295,
+        "severity": "high",
+        "message": "6324.T \u25bc longterm: 71% \u2192 41% (-30%)"
+      },
+      {
+        "ticker": "ARKQ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.279,
+        "new_score": 0.574,
+        "delta": 0.295,
+        "severity": "high",
+        "message": "ARKQ \u25b2 macro: 28% \u2192 57% (+29%)"
+      },
+      {
+        "ticker": "CFG",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.509,
+        "new_score": 0.802,
+        "delta": 0.293,
+        "severity": "high",
+        "message": "CFG \u25b2 macro: 51% \u2192 80% (+29%)"
+      },
+      {
+        "ticker": "ANET",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.454,
+        "new_score": 0.747,
+        "delta": 0.293,
+        "severity": "high",
+        "message": "ANET \u25b2 mom: 45% \u2192 75% (+29%)"
+      },
+      {
+        "ticker": "CRH",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.221,
+        "new_score": 0.514,
+        "delta": 0.293,
+        "severity": "high",
+        "message": "CRH \u25b2 macro: 22% \u2192 51% (+29%)"
+      },
+      {
+        "ticker": "UFO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.2,
+        "new_score": 0.492,
+        "delta": 0.292,
+        "severity": "high",
+        "message": "UFO \u25b2 macro: 20% \u2192 49% (+29%)"
+      },
+      {
+        "ticker": "TM",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.493,
+        "new_score": 0.783,
+        "delta": 0.29,
+        "severity": "high",
+        "message": "TM \u25b2 mom: 49% \u2192 78% (+29%)"
+      },
+      {
+        "ticker": "URA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.062,
+        "new_score": 0.351,
+        "delta": 0.289,
+        "severity": "high",
+        "message": "URA \u25b2 macro: 6% \u2192 35% (+29%)"
+      },
+      {
+        "ticker": "FLEX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.316,
+        "new_score": 0.027,
+        "delta": -0.289,
+        "severity": "high",
+        "message": "FLEX \u25bc mom: 32% \u2192 3% (-29%)"
+      },
+      {
+        "ticker": "NBIS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.368,
+        "new_score": 0.081,
+        "delta": -0.287,
+        "severity": "high",
+        "message": "NBIS \u25bc macro: 37% \u2192 8% (-29%)"
+      },
+      {
+        "ticker": "SONY",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.865,
+        "new_score": 0.58,
+        "delta": -0.285,
+        "severity": "high",
+        "message": "SONY \u25bc macro: 86% \u2192 58% (-29%)"
+      },
+      {
+        "ticker": "QUAL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.691,
+        "new_score": 0.97,
+        "delta": 0.279,
+        "severity": "high",
+        "message": "QUAL \u25b2 macro: 69% \u2192 97% (+28%)"
+      },
+      {
+        "ticker": "CRCL",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.451,
+        "new_score": 0.172,
+        "delta": -0.279,
+        "severity": "high",
+        "message": "CRCL \u25bc mom: 45% \u2192 17% (-28%)"
+      },
+      {
+        "ticker": "IGV",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.806,
+        "new_score": 0.529,
+        "delta": -0.277,
+        "severity": "high",
+        "message": "IGV \u25bc macro: 81% \u2192 53% (-28%)"
+      },
+      {
+        "ticker": "300750.SZ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.041,
+        "new_score": 0.318,
+        "delta": 0.277,
+        "severity": "high",
+        "message": "300750.SZ \u25b2 macro: 4% \u2192 32% (+28%)"
+      },
+      {
+        "ticker": "CAT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.126,
+        "new_score": 0.402,
+        "delta": 0.276,
+        "severity": "high",
+        "message": "CAT \u25b2 macro: 13% \u2192 40% (+28%)"
+      },
+      {
+        "ticker": "RTX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.737,
+        "new_score": 0.461,
+        "delta": -0.276,
+        "severity": "high",
+        "message": "RTX \u25bc mom: 74% \u2192 46% (-28%)"
+      },
+      {
+        "ticker": "VG",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.787,
+        "new_score": 0.511,
+        "delta": -0.276,
+        "severity": "high",
+        "message": "VG \u25bc value: 79% \u2192 51% (-28%)"
+      },
+      {
+        "ticker": "BEN",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.621,
+        "new_score": 0.895,
+        "delta": 0.274,
+        "severity": "high",
+        "message": "BEN \u25b2 contrarian: 62% \u2192 90% (+27%)"
+      },
+      {
+        "ticker": "ARM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.374,
+        "new_score": 0.102,
+        "delta": -0.272,
+        "severity": "high",
+        "message": "ARM \u25bc macro: 37% \u2192 10% (-27%)"
+      },
+      {
+        "ticker": "BEAM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.356,
+        "new_score": 0.084,
+        "delta": -0.272,
+        "severity": "high",
+        "message": "BEAM \u25bc macro: 36% \u2192 8% (-27%)"
+      },
+      {
+        "ticker": "LLY",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.944,
+        "new_score": 0.673,
+        "delta": -0.271,
+        "severity": "high",
+        "message": "LLY \u25bc macro: 94% \u2192 67% (-27%)"
+      },
+      {
+        "ticker": "PWR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.428,
+        "new_score": 0.16,
+        "delta": -0.268,
+        "severity": "high",
+        "message": "PWR \u25bc mom: 43% \u2192 16% (-27%)"
+      },
+      {
+        "ticker": "SI=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.065,
+        "new_score": 0.333,
+        "delta": 0.268,
+        "severity": "high",
+        "message": "SI=F \u25b2 macro: 6% \u2192 33% (+27%)"
+      },
+      {
+        "ticker": "RSP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.706,
+        "new_score": 0.973,
+        "delta": 0.267,
+        "severity": "high",
+        "message": "RSP \u25b2 macro: 71% \u2192 97% (+27%)"
+      },
+      {
+        "ticker": "XYL",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.168,
+        "new_score": 0.435,
+        "delta": 0.267,
+        "severity": "high",
+        "message": "XYL \u25b2 macro: 17% \u2192 44% (+27%)"
+      },
+      {
+        "ticker": "VXX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.192,
+        "new_score": 0.458,
+        "delta": 0.266,
+        "severity": "high",
+        "message": "VXX \u25b2 mom: 19% \u2192 46% (+27%)"
+      },
+      {
+        "ticker": "BABA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.144,
+        "new_score": 0.408,
+        "delta": 0.264,
+        "severity": "high",
+        "message": "BABA \u25b2 macro: 14% \u2192 41% (+26%)"
+      },
+      {
+        "ticker": "601318.SS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.403,
+        "new_score": 0.667,
+        "delta": 0.264,
+        "severity": "high",
+        "message": "601318.SS \u25b2 macro: 40% \u2192 67% (+26%)"
+      },
+      {
+        "ticker": "MLM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.326,
+        "new_score": 0.589,
+        "delta": 0.263,
+        "severity": "high",
+        "message": "MLM \u25b2 macro: 33% \u2192 59% (+26%)"
+      },
+      {
+        "ticker": "IRWD",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.285,
+        "new_score": 0.547,
+        "delta": 0.262,
+        "severity": "high",
+        "message": "IRWD \u25b2 contrarian: 28% \u2192 55% (+26%)"
+      },
+      {
+        "ticker": "EWJ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.626,
+        "new_score": 0.886,
+        "delta": 0.26,
+        "severity": "high",
+        "message": "EWJ \u25b2 macro: 63% \u2192 89% (+26%)"
+      },
+      {
+        "ticker": "SMIN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.512,
+        "new_score": 0.769,
+        "delta": 0.257,
+        "severity": "high",
+        "message": "SMIN \u25b2 macro: 51% \u2192 77% (+26%)"
+      },
+      {
+        "ticker": "QQQ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.591,
+        "new_score": 0.847,
+        "delta": 0.256,
+        "severity": "high",
+        "message": "QQQ \u25b2 macro: 59% \u2192 85% (+26%)"
+      },
+      {
+        "ticker": "VKTX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.276,
+        "new_score": 0.021,
+        "delta": -0.255,
+        "severity": "high",
+        "message": "VKTX \u25bc macro: 28% \u2192 2% (-26%)"
+      },
+      {
+        "ticker": "BKR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.259,
+        "new_score": 0.511,
+        "delta": 0.252,
+        "severity": "high",
+        "message": "BKR \u25b2 macro: 26% \u2192 51% (+25%)"
+      },
+      {
+        "ticker": "J",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.835,
+        "new_score": 0.583,
+        "delta": -0.252,
+        "severity": "high",
+        "message": "J \u25bc macro: 84% \u2192 58% (-25%)"
+      },
+      {
+        "ticker": "HEWJ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.644,
+        "new_score": 0.895,
+        "delta": 0.251,
+        "severity": "high",
+        "message": "HEWJ \u25b2 macro: 64% \u2192 90% (+25%)"
+      },
+      {
+        "type": "regime_stress",
+        "severity": "high",
+        "message": "VIX entered stress regime: 19.4 \u2192 25.6",
+        "metric": "vix",
+        "old": 19.42,
+        "new": 25.64
+      }
+    ],
+    "medium": [
+      {
+        "ticker": "EPI",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.862,
+        "new_score": 0.934,
+        "severity": "medium",
+        "message": "EPI entered top decile in contrarian sleeve (86% \u2192 93%)"
+      },
+      {
+        "ticker": "XYZ",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.597,
+        "new_score": 0.901,
+        "severity": "medium",
+        "message": "XYZ entered top decile in contrarian sleeve (60% \u2192 90%)"
+      },
+      {
+        "ticker": "FIW",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.665,
+        "new_score": 0.907,
+        "severity": "medium",
+        "message": "FIW entered top decile in macro sleeve (66% \u2192 91%)"
+      },
+      {
+        "ticker": "INDY",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.844,
+        "new_score": 0.928,
+        "severity": "medium",
+        "message": "INDY entered top decile in contrarian sleeve (84% \u2192 93%)"
+      },
+      {
+        "ticker": "ASEA",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.559,
+        "new_score": 0.94,
+        "severity": "medium",
+        "message": "ASEA entered top decile in macro sleeve (56% \u2192 94%)"
+      },
+      {
+        "ticker": "IRWD",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.611,
+        "new_score": 0.922,
+        "severity": "medium",
+        "message": "IRWD entered top decile in value sleeve (61% \u2192 92%)"
+      },
+      {
+        "ticker": "000333.SZ",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.882,
+        "new_score": 0.925,
+        "severity": "medium",
+        "message": "000333.SZ entered top decile in contrarian sleeve (88% \u2192 92%)"
+      },
+      {
+        "ticker": "O",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.879,
+        "new_score": 0.931,
+        "severity": "medium",
+        "message": "O entered top decile in longterm sleeve (88% \u2192 93%)"
+      },
+      {
+        "ticker": "JNJ",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.838,
+        "new_score": 0.91,
+        "severity": "medium",
+        "message": "JNJ entered top decile in mom sleeve (84% \u2192 91%)"
+      },
+      {
+        "ticker": "IPAY",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.885,
+        "new_score": 0.949,
+        "severity": "medium",
+        "message": "IPAY entered top decile in contrarian sleeve (88% \u2192 95%)"
+      },
+      {
+        "ticker": "VRTX",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.894,
+        "new_score": 0.901,
+        "severity": "medium",
+        "message": "VRTX entered top decile in longterm sleeve (89% \u2192 90%)"
+      },
+      {
+        "ticker": "IHI",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.832,
+        "new_score": 0.913,
+        "severity": "medium",
+        "message": "IHI entered top decile in contrarian sleeve (83% \u2192 91%)"
+      },
+      {
+        "ticker": "XBI",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.894,
+        "new_score": 0.916,
+        "severity": "medium",
+        "message": "XBI entered top decile in contrarian sleeve (89% \u2192 92%)"
+      },
+      {
+        "ticker": "AMLP",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.641,
+        "new_score": 0.943,
+        "severity": "medium",
+        "message": "AMLP entered top decile in macro sleeve (64% \u2192 94%)"
+      },
+      {
+        "ticker": "D05.SI",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.853,
+        "new_score": 0.931,
+        "severity": "medium",
+        "message": "D05.SI entered top decile in macro sleeve (85% \u2192 93%)"
+      },
+      {
+        "ticker": "VNQ",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.526,
+        "new_score": 0.937,
+        "severity": "medium",
+        "message": "VNQ entered top decile in macro sleeve (53% \u2192 94%)"
+      },
+      {
+        "ticker": "EURUSD=X",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.94,
+        "severity": "medium",
+        "message": "EURUSD=X entered top decile in contrarian sleeve (74% \u2192 94%)"
+      },
+      {
+        "ticker": "CPN.BK",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.876,
+        "new_score": 0.904,
+        "severity": "medium",
+        "message": "CPN.BK entered top decile in longterm sleeve (88% \u2192 90%)"
+      },
+      {
+        "ticker": "EWM",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.388,
+        "new_score": 0.949,
+        "severity": "medium",
+        "message": "EWM entered top decile in macro sleeve (39% \u2192 95%)"
+      },
+      {
+        "ticker": "EWM",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.922,
+        "severity": "medium",
+        "message": "EWM entered top decile in contrarian sleeve (74% \u2192 92%)"
+      },
+      {
+        "ticker": "PHO",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.718,
+        "new_score": 0.91,
+        "severity": "medium",
+        "message": "PHO entered top decile in macro sleeve (72% \u2192 91%)"
+      },
+      {
+        "ticker": "JD",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.719,
+        "new_score": 0.945,
+        "severity": "medium",
+        "message": "JD entered top decile in value sleeve (72% \u2192 94%)"
+      },
+      {
+        "ticker": "XLI",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.453,
+        "new_score": 0.922,
+        "severity": "medium",
+        "message": "XLI entered top decile in macro sleeve (45% \u2192 92%)"
+      },
+      {
+        "ticker": "FXI",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.712,
+        "new_score": 0.904,
+        "severity": "medium",
+        "message": "FXI entered top decile in contrarian sleeve (71% \u2192 90%)"
+      },
+      {
+        "ticker": "VNQI",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.341,
+        "new_score": 0.919,
+        "severity": "medium",
+        "message": "VNQI entered top decile in macro sleeve (34% \u2192 92%)"
+      },
+      {
+        "ticker": "PLD",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.888,
+        "new_score": 0.91,
+        "severity": "medium",
+        "message": "PLD entered top decile in longterm sleeve (89% \u2192 91%)"
+      },
+      {
+        "ticker": "CGW",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.494,
+        "new_score": 0.946,
+        "severity": "medium",
+        "message": "CGW entered top decile in macro sleeve (49% \u2192 95%)"
+      },
+      {
+        "ticker": "SCCO",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.885,
+        "new_score": 0.907,
+        "severity": "medium",
+        "message": "SCCO entered top decile in longterm sleeve (88% \u2192 91%)"
+      },
+      {
+        "ticker": "USDINR=X",
+        "type": "entry",
+        "sleeve": "quality",
+        "old_score": 0.897,
+        "new_score": 0.907,
+        "severity": "medium",
+        "message": "USDINR=X entered top decile in quality sleeve (90% \u2192 91%)"
+      },
+      {
+        "ticker": "IBN",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.735,
+        "new_score": 0.937,
+        "severity": "medium",
+        "message": "IBN entered top decile in mom sleeve (74% \u2192 94%)"
+      },
+      {
+        "ticker": "IBN",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.7,
+        "new_score": 0.919,
+        "severity": "medium",
+        "message": "IBN entered top decile in contrarian sleeve (70% \u2192 92%)"
+      },
+      {
+        "ticker": "VNM",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.907,
+        "severity": "medium",
+        "message": "VNM entered top decile in contrarian sleeve (74% \u2192 91%)"
+      },
+      {
+        "ticker": "ABT",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.808,
+        "new_score": 0.922,
+        "severity": "medium",
+        "message": "ABT entered top decile in mom sleeve (81% \u2192 92%)"
+      },
+      {
+        "ticker": "PYPL",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.752,
+        "new_score": 0.919,
+        "severity": "medium",
+        "message": "PYPL entered top decile in mom sleeve (75% \u2192 92%)"
+      },
+      {
+        "ticker": "PYPL",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.796,
+        "new_score": 0.927,
+        "severity": "medium",
+        "message": "PYPL entered top decile in value sleeve (80% \u2192 93%)"
+      },
+      {
+        "ticker": "INDA",
+        "type": "entry",
+        "sleeve": "contrarian",
+        "old_score": 0.853,
+        "new_score": 0.937,
+        "severity": "medium",
+        "message": "INDA entered top decile in contrarian sleeve (85% \u2192 94%)"
+      },
+      {
+        "ticker": "600519.SS",
+        "type": "entry",
+        "sleeve": "longterm",
+        "old_score": 0.874,
+        "new_score": 0.925,
+        "severity": "medium",
+        "message": "600519.SS entered top decile in longterm sleeve (87% \u2192 92%)"
+      },
+      {
+        "ticker": "DXJ",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.685,
+        "new_score": 0.916,
+        "severity": "medium",
+        "message": "DXJ entered top decile in macro sleeve (68% \u2192 92%)"
+      },
+      {
+        "ticker": "NEM",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.701,
+        "new_score": 0.913,
+        "severity": "medium",
+        "message": "NEM entered top decile in value sleeve (70% \u2192 91%)"
+      },
+      {
+        "ticker": "MSFT",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.85,
+        "new_score": 0.904,
+        "severity": "medium",
+        "message": "MSFT entered top decile in mom sleeve (85% \u2192 90%)"
+      },
+      {
+        "ticker": "IYR",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.506,
+        "new_score": 0.934,
+        "severity": "medium",
+        "message": "IYR entered top decile in macro sleeve (51% \u2192 93%)"
+      },
+      {
+        "ticker": "XLV",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.882,
+        "new_score": 0.913,
+        "severity": "medium",
+        "message": "XLV entered top decile in macro sleeve (88% \u2192 91%)"
+      },
+      {
+        "ticker": "PTT.BK",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.85,
+        "new_score": 0.925,
+        "severity": "medium",
+        "message": "PTT.BK entered top decile in macro sleeve (85% \u2192 92%)"
+      },
+      {
+        "ticker": "MCK",
+        "type": "entry",
+        "sleeve": "value",
+        "old_score": 0.873,
+        "new_score": 0.932,
+        "severity": "medium",
+        "message": "MCK entered top decile in value sleeve (87% \u2192 93%)"
+      },
+      {
+        "ticker": "AWK",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.829,
+        "new_score": 0.928,
+        "severity": "medium",
+        "message": "AWK entered top decile in mom sleeve (83% \u2192 93%)"
+      },
+      {
+        "ticker": "0939.HK",
+        "type": "entry",
+        "sleeve": "mom",
+        "old_score": 0.826,
+        "new_score": 0.931,
+        "severity": "medium",
+        "message": "0939.HK entered top decile in mom sleeve (83% \u2192 93%)"
+      },
+      {
+        "ticker": "0939.HK",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.832,
+        "new_score": 0.901,
+        "severity": "medium",
+        "message": "0939.HK entered top decile in macro sleeve (83% \u2192 90%)"
+      },
+      {
+        "ticker": "IHE",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.838,
+        "new_score": 0.904,
+        "severity": "medium",
+        "message": "IHE entered top decile in macro sleeve (84% \u2192 90%)"
+      },
+      {
+        "ticker": "ADVANC.BK",
+        "type": "entry",
+        "sleeve": "macro",
+        "old_score": 0.471,
+        "new_score": 0.928,
+        "severity": "medium",
+        "message": "ADVANC.BK entered top decile in macro sleeve (47% \u2192 93%)"
+      },
+      {
+        "ticker": "FXY",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.941,
+        "new_score": 0,
+        "severity": "medium",
+        "message": "FXY dropped out of top decile in contrarian sleeve (94% \u2192 0%)"
+      },
+      {
+        "ticker": "PLTR",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.938,
+        "new_score": 0.696,
+        "severity": "medium",
+        "message": "PLTR dropped out of top decile in mom sleeve (94% \u2192 70%)"
+      },
+      {
+        "ticker": "AUDUSD=X",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.947,
+        "new_score": 0.793,
+        "severity": "medium",
+        "message": "AUDUSD=X dropped out of top decile in contrarian sleeve (95% \u2192 79%)"
+      },
+      {
+        "ticker": "BZ=F",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.909,
+        "new_score": 0.702,
+        "severity": "medium",
+        "message": "BZ=F dropped out of top decile in mom sleeve (91% \u2192 70%)"
+      },
+      {
+        "ticker": "WCLD",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.918,
+        "new_score": 0.793,
+        "severity": "medium",
+        "message": "WCLD dropped out of top decile in contrarian sleeve (92% \u2192 79%)"
+      },
+      {
+        "ticker": "MA",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.906,
+        "new_score": 0.775,
+        "severity": "medium",
+        "message": "MA dropped out of top decile in macro sleeve (91% \u2192 78%)"
+      },
+      {
+        "ticker": "SWKS",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.932,
+        "new_score": 0.845,
+        "severity": "medium",
+        "message": "SWKS dropped out of top decile in value sleeve (93% \u2192 84%)"
+      },
+      {
+        "ticker": "SWKS",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.921,
+        "new_score": 0.186,
+        "severity": "medium",
+        "message": "SWKS dropped out of top decile in macro sleeve (92% \u2192 19%)"
+      },
+      {
+        "ticker": "ROP",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.926,
+        "new_score": 0.444,
+        "severity": "medium",
+        "message": "ROP dropped out of top decile in macro sleeve (93% \u2192 44%)"
+      },
+      {
+        "ticker": "REGN",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.924,
+        "new_score": 0.378,
+        "severity": "medium",
+        "message": "REGN dropped out of top decile in macro sleeve (92% \u2192 38%)"
+      },
+      {
+        "ticker": "AMGN",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.928,
+        "new_score": 0.89,
+        "severity": "medium",
+        "message": "AMGN dropped out of top decile in value sleeve (93% \u2192 89%)"
+      },
+      {
+        "ticker": "AMGN",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.938,
+        "new_score": 0.709,
+        "severity": "medium",
+        "message": "AMGN dropped out of top decile in macro sleeve (94% \u2192 71%)"
+      },
+      {
+        "ticker": "ASML",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.912,
+        "new_score": 0.886,
+        "severity": "medium",
+        "message": "ASML dropped out of top decile in longterm sleeve (91% \u2192 89%)"
+      },
+      {
+        "ticker": "AMD",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.932,
+        "new_score": 0.243,
+        "severity": "medium",
+        "message": "AMD dropped out of top decile in macro sleeve (93% \u2192 24%)"
+      },
+      {
+        "ticker": "GILD",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.915,
+        "new_score": 0.73,
+        "severity": "medium",
+        "message": "GILD dropped out of top decile in macro sleeve (92% \u2192 73%)"
+      },
+      {
+        "ticker": "GILD",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.903,
+        "new_score": 0.898,
+        "severity": "medium",
+        "message": "GILD dropped out of top decile in longterm sleeve (90% \u2192 90%)"
+      },
+      {
+        "ticker": "VRTX",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.903,
+        "new_score": 0.736,
+        "severity": "medium",
+        "message": "VRTX dropped out of top decile in macro sleeve (90% \u2192 74%)"
+      },
+      {
+        "ticker": "FTNT",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.935,
+        "new_score": 0.267,
+        "severity": "medium",
+        "message": "FTNT dropped out of top decile in macro sleeve (94% \u2192 27%)"
+      },
+      {
+        "ticker": "ECO",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.946,
+        "new_score": 0.644,
+        "severity": "medium",
+        "message": "ECO dropped out of top decile in value sleeve (95% \u2192 64%)"
+      },
+      {
+        "ticker": "GPN",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.929,
+        "new_score": 0.315,
+        "severity": "medium",
+        "message": "GPN dropped out of top decile in macro sleeve (93% \u2192 32%)"
+      },
+      {
+        "ticker": "AMLP",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.932,
+        "new_score": 0.793,
+        "severity": "medium",
+        "message": "AMLP dropped out of top decile in contrarian sleeve (93% \u2192 79%)"
+      },
+      {
+        "ticker": "PTTEP.BK",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.903,
+        "new_score": 0.583,
+        "severity": "medium",
+        "message": "PTTEP.BK dropped out of top decile in contrarian sleeve (90% \u2192 58%)"
+      },
+      {
+        "ticker": "CIBR",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.914,
+        "new_score": 0.744,
+        "severity": "medium",
+        "message": "CIBR dropped out of top decile in mom sleeve (91% \u2192 74%)"
+      },
+      {
+        "ticker": "CIBR",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.941,
+        "new_score": 0.601,
+        "severity": "medium",
+        "message": "CIBR dropped out of top decile in macro sleeve (94% \u2192 60%)"
+      },
+      {
+        "ticker": "SBLK",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.9,
+        "new_score": 0.84,
+        "severity": "medium",
+        "message": "SBLK dropped out of top decile in value sleeve (90% \u2192 84%)"
+      },
+      {
+        "ticker": "BUG",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.924,
+        "new_score": 0.79,
+        "severity": "medium",
+        "message": "BUG dropped out of top decile in contrarian sleeve (92% \u2192 79%)"
+      },
+      {
+        "ticker": "J",
+        "type": "exit",
+        "sleeve": "value",
+        "old_score": 0.91,
+        "new_score": 0.831,
+        "severity": "medium",
+        "message": "J dropped out of top decile in value sleeve (91% \u2192 83%)"
+      },
+      {
+        "ticker": "LLY",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.944,
+        "new_score": 0.673,
+        "severity": "medium",
+        "message": "LLY dropped out of top decile in macro sleeve (94% \u2192 67%)"
+      },
+      {
+        "ticker": "CSCO",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.921,
+        "new_score": 0.892,
+        "severity": "medium",
+        "message": "CSCO dropped out of top decile in longterm sleeve (92% \u2192 89%)"
+      },
+      {
+        "ticker": "HACK",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.909,
+        "new_score": 0.781,
+        "severity": "medium",
+        "message": "HACK dropped out of top decile in contrarian sleeve (91% \u2192 78%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.932,
+        "new_score": 0.834,
+        "severity": "medium",
+        "message": "LNG dropped out of top decile in mom sleeve (93% \u2192 83%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.909,
+        "new_score": 0.598,
+        "severity": "medium",
+        "message": "LNG dropped out of top decile in macro sleeve (91% \u2192 60%)"
+      },
+      {
+        "ticker": "DDOG",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.912,
+        "new_score": 0.28,
+        "severity": "medium",
+        "message": "DDOG dropped out of top decile in mom sleeve (91% \u2192 28%)"
+      },
+      {
+        "ticker": "USO",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.92,
+        "new_score": 0.864,
+        "severity": "medium",
+        "message": "USO dropped out of top decile in mom sleeve (92% \u2192 86%)"
+      },
+      {
+        "ticker": "USO",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.918,
+        "new_score": 0.483,
+        "severity": "medium",
+        "message": "USO dropped out of top decile in macro sleeve (92% \u2192 48%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "exit",
+        "sleeve": "mom",
+        "old_score": 0.935,
+        "new_score": 0.383,
+        "severity": "medium",
+        "message": "MU dropped out of top decile in mom sleeve (94% \u2192 38%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.947,
+        "new_score": 0.231,
+        "severity": "medium",
+        "message": "MU dropped out of top decile in macro sleeve (95% \u2192 23%)"
+      },
+      {
+        "ticker": "CNC",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.912,
+        "new_score": 0.249,
+        "severity": "medium",
+        "message": "CNC dropped out of top decile in macro sleeve (91% \u2192 25%)"
+      },
+      {
+        "ticker": "USDJPY=X",
+        "type": "exit",
+        "sleeve": "contrarian",
+        "old_score": 0.935,
+        "new_score": 0.793,
+        "severity": "medium",
+        "message": "USDJPY=X dropped out of top decile in contrarian sleeve (94% \u2192 79%)"
+      },
+      {
+        "ticker": "NEM",
+        "type": "exit",
+        "sleeve": "quality",
+        "old_score": 0.903,
+        "new_score": 0.895,
+        "severity": "medium",
+        "message": "NEM dropped out of top decile in quality sleeve (90% \u2192 90%)"
+      },
+      {
+        "ticker": "PANW",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.909,
+        "new_score": 0.859,
+        "severity": "medium",
+        "message": "PANW dropped out of top decile in longterm sleeve (91% \u2192 86%)"
+      },
+      {
+        "ticker": "WMB",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.906,
+        "new_score": 0.841,
+        "severity": "medium",
+        "message": "WMB dropped out of top decile in longterm sleeve (91% \u2192 84%)"
+      },
+      {
+        "ticker": "AMAT",
+        "type": "exit",
+        "sleeve": "longterm",
+        "old_score": 0.9,
+        "new_score": 0.769,
+        "severity": "medium",
+        "message": "AMAT dropped out of top decile in longterm sleeve (90% \u2192 77%)"
+      },
+      {
+        "ticker": "IBB",
+        "type": "exit",
+        "sleeve": "macro",
+        "old_score": 0.9,
+        "new_score": 0.823,
+        "severity": "medium",
+        "message": "IBB dropped out of top decile in macro sleeve (90% \u2192 82%)"
+      },
+      {
+        "ticker": "ROBO",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.448,
+        "new_score": 0.199,
+        "delta": -0.249,
+        "severity": "medium",
+        "message": "ROBO \u25bc mom: 45% \u2192 20% (-25%)"
+      },
+      {
+        "ticker": "LMT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.844,
+        "new_score": 0.595,
+        "delta": -0.249,
+        "severity": "medium",
+        "message": "LMT \u25bc macro: 84% \u2192 60% (-25%)"
+      },
+      {
+        "ticker": "UVXY",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.124,
+        "new_score": 0.373,
+        "delta": 0.249,
+        "severity": "medium",
+        "message": "UVXY \u25b2 mom: 12% \u2192 37% (+25%)"
+      },
+      {
+        "ticker": "CCJ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.088,
+        "new_score": 0.336,
+        "delta": 0.248,
+        "severity": "medium",
+        "message": "CCJ \u25b2 macro: 9% \u2192 34% (+25%)"
+      },
+      {
+        "ticker": "INDY",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.41,
+        "new_score": 0.654,
+        "delta": 0.244,
+        "severity": "medium",
+        "message": "INDY \u25b2 mom: 41% \u2192 65% (+24%)"
+      },
+      {
+        "ticker": "PDD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.206,
+        "new_score": 0.45,
+        "delta": 0.244,
+        "severity": "medium",
+        "message": "PDD \u25b2 macro: 21% \u2192 45% (+24%)"
+      },
+      {
+        "ticker": "COPX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.291,
+        "new_score": 0.535,
+        "delta": 0.244,
+        "severity": "medium",
+        "message": "COPX \u25b2 macro: 29% \u2192 54% (+24%)"
+      },
+      {
+        "ticker": "PLTR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.938,
+        "new_score": 0.696,
+        "delta": -0.242,
+        "severity": "medium",
+        "message": "PLTR \u25bc mom: 94% \u2192 70% (-24%)"
+      },
+      {
+        "ticker": "FIW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.665,
+        "new_score": 0.907,
+        "delta": 0.242,
+        "severity": "medium",
+        "message": "FIW \u25b2 macro: 66% \u2192 91% (+24%)"
+      },
+      {
+        "ticker": "CGNX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.482,
+        "new_score": 0.24,
+        "delta": -0.242,
+        "severity": "medium",
+        "message": "CGNX \u25bc macro: 48% \u2192 24% (-24%)"
+      },
+      {
+        "ticker": "TSLA",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.637,
+        "new_score": 0.395,
+        "delta": -0.242,
+        "severity": "medium",
+        "message": "TSLA \u25bc mom: 64% \u2192 40% (-24%)"
+      },
+      {
+        "ticker": "JD",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.186,
+        "new_score": 0.428,
+        "delta": 0.242,
+        "severity": "medium",
+        "message": "JD \u25b2 mom: 19% \u2192 43% (+24%)"
+      },
+      {
+        "ticker": "XYZ",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.64,
+        "new_score": 0.88,
+        "delta": 0.24,
+        "severity": "medium",
+        "message": "XYZ \u25b2 mom: 64% \u2192 88% (+24%)"
+      },
+      {
+        "ticker": "CGNX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.475,
+        "new_score": 0.235,
+        "delta": -0.24,
+        "severity": "medium",
+        "message": "CGNX \u25bc mom: 48% \u2192 24% (-24%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.71,
+        "new_score": 0.47,
+        "delta": -0.24,
+        "severity": "medium",
+        "message": "MU \u25bc value: 71% \u2192 47% (-24%)"
+      },
+      {
+        "ticker": "TAN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.109,
+        "new_score": 0.345,
+        "delta": 0.236,
+        "severity": "medium",
+        "message": "TAN \u25b2 macro: 11% \u2192 34% (+24%)"
+      },
+      {
+        "ticker": "VG",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.524,
+        "new_score": 0.288,
+        "delta": -0.236,
+        "severity": "medium",
+        "message": "VG \u25bc contrarian: 52% \u2192 29% (-24%)"
+      },
+      {
+        "ticker": "AMZN",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.413,
+        "new_score": 0.648,
+        "delta": 0.235,
+        "severity": "medium",
+        "message": "AMZN \u25b2 mom: 41% \u2192 65% (+24%)"
+      },
+      {
+        "ticker": "SLV",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.068,
+        "new_score": 0.303,
+        "delta": 0.235,
+        "severity": "medium",
+        "message": "SLV \u25b2 macro: 7% \u2192 30% (+24%)"
+      },
+      {
+        "ticker": "LRCX",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.835,
+        "new_score": 0.601,
+        "delta": -0.234,
+        "severity": "medium",
+        "message": "LRCX \u25bc longterm: 84% \u2192 60% (-23%)"
+      },
+      {
+        "ticker": "NVT",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.488,
+        "new_score": 0.255,
+        "delta": -0.233,
+        "severity": "medium",
+        "message": "NVT \u25bc longterm: 49% \u2192 26% (-23%)"
+      },
+      {
+        "ticker": "FLR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.457,
+        "new_score": 0.69,
+        "delta": 0.233,
+        "severity": "medium",
+        "message": "FLR \u25b2 mom: 46% \u2192 69% (+23%)"
+      },
+      {
+        "ticker": "DXJ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.685,
+        "new_score": 0.916,
+        "delta": 0.231,
+        "severity": "medium",
+        "message": "DXJ \u25b2 macro: 68% \u2192 92% (+23%)"
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.233,
+        "new_score": 0.464,
+        "delta": 0.231,
+        "severity": "medium",
+        "message": "RELIANCE.NS \u25b2 mom: 23% \u2192 46% (+23%)"
+      },
+      {
+        "ticker": "CRSP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.476,
+        "new_score": 0.246,
+        "delta": -0.23,
+        "severity": "medium",
+        "message": "CRSP \u25bc macro: 48% \u2192 25% (-23%)"
+      },
+      {
+        "ticker": "AMGN",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.938,
+        "new_score": 0.709,
+        "delta": -0.229,
+        "severity": "medium",
+        "message": "AMGN \u25bc macro: 94% \u2192 71% (-23%)"
+      },
+      {
+        "ticker": "LNG",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.955,
+        "new_score": 0.726,
+        "delta": -0.229,
+        "severity": "medium",
+        "message": "LNG \u25bc value: 96% \u2192 73% (-23%)"
+      },
+      {
+        "ticker": "JD",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.719,
+        "new_score": 0.945,
+        "delta": 0.226,
+        "severity": "medium",
+        "message": "JD \u25b2 value: 72% \u2192 94% (+23%)"
+      },
+      {
+        "ticker": "URNM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.074,
+        "new_score": 0.3,
+        "delta": 0.226,
+        "severity": "medium",
+        "message": "URNM \u25b2 macro: 7% \u2192 30% (+23%)"
+      },
+      {
+        "ticker": "MSTR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.241,
+        "new_score": 0.015,
+        "delta": -0.226,
+        "severity": "medium",
+        "message": "MSTR \u25bc macro: 24% \u2192 2% (-23%)"
+      },
+      {
+        "ticker": "NEM",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.447,
+        "new_score": 0.673,
+        "delta": 0.226,
+        "severity": "medium",
+        "message": "NEM \u25b2 contrarian: 45% \u2192 67% (+23%)"
+      },
+      {
+        "ticker": "IHI",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.51,
+        "new_score": 0.735,
+        "delta": 0.225,
+        "severity": "medium",
+        "message": "IHI \u25b2 mom: 51% \u2192 74% (+22%)"
+      },
+      {
+        "ticker": "ACM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.171,
+        "new_score": 0.396,
+        "delta": 0.225,
+        "severity": "medium",
+        "message": "ACM \u25b2 macro: 17% \u2192 40% (+22%)"
+      },
+      {
+        "ticker": "DDOG",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.856,
+        "new_score": 0.631,
+        "delta": -0.225,
+        "severity": "medium",
+        "message": "DDOG \u25bc longterm: 86% \u2192 63% (-22%)"
+      },
+      {
+        "ticker": "AEM",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.54,
+        "new_score": 0.765,
+        "delta": 0.225,
+        "severity": "medium",
+        "message": "AEM \u25b2 mom: 54% \u2192 76% (+22%)"
+      },
+      {
+        "ticker": "GSAT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.638,
+        "new_score": 0.862,
+        "delta": 0.224,
+        "severity": "medium",
+        "message": "GSAT \u25b2 macro: 64% \u2192 86% (+22%)"
+      },
+      {
+        "ticker": "INFY",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.547,
+        "new_score": 0.324,
+        "delta": -0.223,
+        "severity": "medium",
+        "message": "INFY \u25bc macro: 55% \u2192 32% (-22%)"
+      },
+      {
+        "ticker": "HPE",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.62,
+        "new_score": 0.397,
+        "delta": -0.223,
+        "severity": "medium",
+        "message": "HPE \u25bc value: 62% \u2192 40% (-22%)"
+      },
+      {
+        "ticker": "3690.HK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.212,
+        "new_score": 0.434,
+        "delta": 0.222,
+        "severity": "medium",
+        "message": "3690.HK \u25b2 mom: 21% \u2192 43% (+22%)"
+      },
+      {
+        "ticker": "AVGO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.212,
+        "new_score": 0.432,
+        "delta": 0.22,
+        "severity": "medium",
+        "message": "AVGO \u25b2 macro: 21% \u2192 43% (+22%)"
+      },
+      {
+        "ticker": "FBTC",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.562,
+        "new_score": 0.342,
+        "delta": -0.22,
+        "severity": "medium",
+        "message": "FBTC \u25bc macro: 56% \u2192 34% (-22%)"
+      },
+      {
+        "ticker": "SMIN",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.958,
+        "delta": 0.22,
+        "severity": "medium",
+        "message": "SMIN \u25b2 contrarian: 74% \u2192 96% (+22%)"
+      },
+      {
+        "ticker": "000858.SZ",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.191,
+        "new_score": 0.411,
+        "delta": 0.22,
+        "severity": "medium",
+        "message": "000858.SZ \u25b2 macro: 19% \u2192 41% (+22%)"
+      },
+      {
+        "ticker": "ABT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.776,
+        "new_score": 0.556,
+        "delta": -0.22,
+        "severity": "medium",
+        "message": "ABT \u25bc macro: 78% \u2192 56% (-22%)"
+      },
+      {
+        "ticker": "SOXX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.49,
+        "new_score": 0.271,
+        "delta": -0.219,
+        "severity": "medium",
+        "message": "SOXX \u25bc mom: 49% \u2192 27% (-22%)"
+      },
+      {
+        "ticker": "IBN",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.7,
+        "new_score": 0.919,
+        "delta": 0.219,
+        "severity": "medium",
+        "message": "IBN \u25b2 contrarian: 70% \u2192 92% (+22%)"
+      },
+      {
+        "ticker": "MLPX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.679,
+        "new_score": 0.898,
+        "delta": 0.219,
+        "severity": "medium",
+        "message": "MLPX \u25b2 macro: 68% \u2192 90% (+22%)"
+      },
+      {
+        "ticker": "ROK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.622,
+        "new_score": 0.404,
+        "delta": -0.218,
+        "severity": "medium",
+        "message": "ROK \u25bc mom: 62% \u2192 40% (-22%)"
+      },
+      {
+        "ticker": "CPN.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.541,
+        "new_score": 0.757,
+        "delta": 0.216,
+        "severity": "medium",
+        "message": "CPN.BK \u25b2 macro: 54% \u2192 76% (+22%)"
+      },
+      {
+        "ticker": "BLOK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.244,
+        "new_score": 0.459,
+        "delta": 0.215,
+        "severity": "medium",
+        "message": "BLOK \u25b2 macro: 24% \u2192 46% (+22%)"
+      },
+      {
+        "ticker": "EQIX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.462,
+        "new_score": 0.676,
+        "delta": 0.214,
+        "severity": "medium",
+        "message": "EQIX \u25b2 macro: 46% \u2192 68% (+21%)"
+      },
+      {
+        "ticker": "IBIT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.553,
+        "new_score": 0.339,
+        "delta": -0.214,
+        "severity": "medium",
+        "message": "IBIT \u25bc macro: 55% \u2192 34% (-21%)"
+      },
+      {
+        "ticker": "9988.HK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.141,
+        "new_score": 0.354,
+        "delta": 0.213,
+        "severity": "medium",
+        "message": "9988.HK \u25b2 macro: 14% \u2192 35% (+21%)"
+      },
+      {
+        "ticker": "005930.KS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.555,
+        "new_score": 0.343,
+        "delta": -0.212,
+        "severity": "medium",
+        "message": "005930.KS \u25bc mom: 56% \u2192 34% (-21%)"
+      },
+      {
+        "ticker": "EIDO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.1,
+        "new_score": 0.312,
+        "delta": 0.212,
+        "severity": "medium",
+        "message": "EIDO \u25b2 macro: 10% \u2192 31% (+21%)"
+      },
+      {
+        "ticker": "NEM",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.701,
+        "new_score": 0.913,
+        "delta": 0.212,
+        "severity": "medium",
+        "message": "NEM \u25b2 value: 70% \u2192 91% (+21%)"
+      },
+      {
+        "ticker": "DELTA.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.112,
+        "new_score": 0.321,
+        "delta": 0.209,
+        "severity": "medium",
+        "message": "DELTA.BK \u25b2 macro: 11% \u2192 32% (+21%)"
+      },
+      {
+        "ticker": "CSCO",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.652,
+        "new_score": 0.443,
+        "delta": -0.209,
+        "severity": "medium",
+        "message": "CSCO \u25bc mom: 65% \u2192 44% (-21%)"
+      },
+      {
+        "ticker": "FSLR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.18,
+        "new_score": 0.389,
+        "delta": 0.209,
+        "severity": "medium",
+        "message": "FSLR \u25b2 mom: 18% \u2192 39% (+21%)"
+      },
+      {
+        "ticker": "PTTEP.BK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.841,
+        "new_score": 0.633,
+        "delta": -0.208,
+        "severity": "medium",
+        "message": "PTTEP.BK \u25bc mom: 84% \u2192 63% (-21%)"
+      },
+      {
+        "ticker": "BZ=F",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.909,
+        "new_score": 0.702,
+        "delta": -0.207,
+        "severity": "medium",
+        "message": "BZ=F \u25bc mom: 91% \u2192 70% (-21%)"
+      },
+      {
+        "ticker": "SOXQ",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.496,
+        "new_score": 0.289,
+        "delta": -0.207,
+        "severity": "medium",
+        "message": "SOXQ \u25bc mom: 50% \u2192 29% (-21%)"
+      },
+      {
+        "ticker": "FCG",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.796,
+        "new_score": 0.59,
+        "delta": -0.206,
+        "severity": "medium",
+        "message": "FCG \u25bc mom: 80% \u2192 59% (-21%)"
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.502,
+        "new_score": 0.708,
+        "delta": 0.206,
+        "severity": "medium",
+        "message": "RELIANCE.NS \u25b2 value: 50% \u2192 71% (+21%)"
+      },
+      {
+        "ticker": "EQT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.456,
+        "new_score": 0.661,
+        "delta": 0.205,
+        "severity": "medium",
+        "message": "EQT \u25b2 macro: 46% \u2192 66% (+20%)"
+      },
+      {
+        "ticker": "DELL",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.534,
+        "new_score": 0.329,
+        "delta": -0.205,
+        "severity": "medium",
+        "message": "DELL \u25bc value: 53% \u2192 33% (-20%)"
+      },
+      {
+        "ticker": "005930.KS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.429,
+        "new_score": 0.225,
+        "delta": -0.204,
+        "severity": "medium",
+        "message": "005930.KS \u25bc macro: 43% \u2192 22% (-20%)"
+      },
+      {
+        "ticker": "NTLA",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.469,
+        "new_score": 0.265,
+        "delta": -0.204,
+        "severity": "medium",
+        "message": "NTLA \u25bc mom: 47% \u2192 26% (-20%)"
+      },
+      {
+        "ticker": "EURUSD=X",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.94,
+        "delta": 0.202,
+        "severity": "medium",
+        "message": "EURUSD=X \u25b2 contrarian: 74% \u2192 94% (+20%)"
+      },
+      {
+        "ticker": "IBN",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.735,
+        "new_score": 0.937,
+        "delta": 0.202,
+        "severity": "medium",
+        "message": "IBN \u25b2 mom: 74% \u2192 94% (+20%)"
+      },
+      {
+        "ticker": "PTT.BK",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.891,
+        "new_score": 0.691,
+        "delta": -0.2,
+        "severity": "medium",
+        "message": "PTT.BK \u25bc contrarian: 89% \u2192 69% (-20%)"
+      },
+      {
+        "ticker": "MAGS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.606,
+        "new_score": 0.805,
+        "delta": 0.199,
+        "severity": "medium",
+        "message": "MAGS \u25b2 macro: 61% \u2192 80% (+20%)"
+      },
+      {
+        "ticker": "BEN",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.611,
+        "new_score": 0.81,
+        "delta": 0.199,
+        "severity": "medium",
+        "message": "BEN \u25b2 mom: 61% \u2192 81% (+20%)"
+      },
+      {
+        "ticker": "TCS.NS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.618,
+        "new_score": 0.42,
+        "delta": -0.198,
+        "severity": "medium",
+        "message": "TCS.NS \u25bc macro: 62% \u2192 42% (-20%)"
+      },
+      {
+        "ticker": "SCC.BK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.77,
+        "new_score": 0.572,
+        "delta": -0.198,
+        "severity": "medium",
+        "message": "SCC.BK \u25bc mom: 77% \u2192 57% (-20%)"
+      },
+      {
+        "ticker": "KMI",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.724,
+        "new_score": 0.526,
+        "delta": -0.198,
+        "severity": "medium",
+        "message": "KMI \u25bc contrarian: 72% \u2192 53% (-20%)"
+      },
+      {
+        "ticker": "MDT",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.691,
+        "new_score": 0.889,
+        "delta": 0.198,
+        "severity": "medium",
+        "message": "MDT \u25b2 contrarian: 69% \u2192 89% (+20%)"
+      },
+      {
+        "ticker": "MCK",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.694,
+        "new_score": 0.892,
+        "delta": 0.198,
+        "severity": "medium",
+        "message": "MCK \u25b2 contrarian: 69% \u2192 89% (+20%)"
+      },
+      {
+        "ticker": "PWR",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.497,
+        "new_score": 0.3,
+        "delta": -0.197,
+        "severity": "medium",
+        "message": "PWR \u25bc longterm: 50% \u2192 30% (-20%)"
+      },
+      {
+        "ticker": "HDB",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.271,
+        "new_score": 0.468,
+        "delta": 0.197,
+        "severity": "medium",
+        "message": "HDB \u25b2 macro: 27% \u2192 47% (+20%)"
+      },
+      {
+        "ticker": "EW",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.755,
+        "new_score": 0.952,
+        "delta": 0.197,
+        "severity": "medium",
+        "message": "EW \u25b2 mom: 76% \u2192 95% (+20%)"
+      },
+      {
+        "ticker": "MDT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.821,
+        "new_score": 0.625,
+        "delta": -0.196,
+        "severity": "medium",
+        "message": "MDT \u25bc macro: 82% \u2192 62% (-20%)"
+      },
+      {
+        "ticker": "FCG",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.988,
+        "new_score": 0.793,
+        "delta": -0.195,
+        "severity": "medium",
+        "message": "FCG \u25bc contrarian: 99% \u2192 79% (-19%)"
+      },
+      {
+        "ticker": "TSLA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.612,
+        "new_score": 0.417,
+        "delta": -0.195,
+        "severity": "medium",
+        "message": "TSLA \u25bc macro: 61% \u2192 42% (-20%)"
+      },
+      {
+        "ticker": "BIL",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.988,
+        "new_score": 0.793,
+        "delta": -0.195,
+        "severity": "medium",
+        "message": "BIL \u25bc contrarian: 99% \u2192 79% (-19%)"
+      },
+      {
+        "ticker": "SMH",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.522,
+        "new_score": 0.328,
+        "delta": -0.194,
+        "severity": "medium",
+        "message": "SMH \u25bc mom: 52% \u2192 33% (-19%)"
+      },
+      {
+        "ticker": "URI",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.735,
+        "new_score": 0.541,
+        "delta": -0.194,
+        "severity": "medium",
+        "message": "URI \u25bc contrarian: 74% \u2192 54% (-19%)"
+      },
+      {
+        "ticker": "KMI",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.864,
+        "new_score": 0.671,
+        "delta": -0.193,
+        "severity": "medium",
+        "message": "KMI \u25bc value: 86% \u2192 67% (-19%)"
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.538,
+        "new_score": 0.731,
+        "delta": 0.193,
+        "severity": "medium",
+        "message": "HDFCBANK.NS \u25b2 value: 54% \u2192 73% (+19%)"
+      },
+      {
+        "ticker": "COST",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.6,
+        "new_score": 0.793,
+        "delta": 0.193,
+        "severity": "medium",
+        "message": "COST \u25b2 macro: 60% \u2192 79% (+19%)"
+      },
+      {
+        "ticker": "ALB",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.026,
+        "new_score": 0.219,
+        "delta": 0.193,
+        "severity": "medium",
+        "message": "ALB \u25b2 macro: 3% \u2192 22% (+19%)"
+      },
+      {
+        "ticker": "PHO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.718,
+        "new_score": 0.91,
+        "delta": 0.192,
+        "severity": "medium",
+        "message": "PHO \u25b2 macro: 72% \u2192 91% (+19%)"
+      },
+      {
+        "ticker": "FXI",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.712,
+        "new_score": 0.904,
+        "delta": 0.192,
+        "severity": "medium",
+        "message": "FXI \u25b2 contrarian: 71% \u2192 90% (+19%)"
+      },
+      {
+        "ticker": "SYK",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.52,
+        "new_score": 0.712,
+        "delta": 0.192,
+        "severity": "medium",
+        "message": "SYK \u25b2 value: 52% \u2192 71% (+19%)"
+      },
+      {
+        "ticker": "XHE",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.735,
+        "new_score": 0.544,
+        "delta": -0.191,
+        "severity": "medium",
+        "message": "XHE \u25bc macro: 74% \u2192 54% (-19%)"
+      },
+      {
+        "ticker": "PTTEP.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.809,
+        "new_score": 0.619,
+        "delta": -0.19,
+        "severity": "medium",
+        "message": "PTTEP.BK \u25bc macro: 81% \u2192 62% (-19%)"
+      },
+      {
+        "ticker": "JD",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.429,
+        "new_score": 0.619,
+        "delta": 0.19,
+        "severity": "medium",
+        "message": "JD \u25b2 contrarian: 43% \u2192 62% (+19%)"
+      },
+      {
+        "ticker": "WMB",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.674,
+        "new_score": 0.484,
+        "delta": -0.19,
+        "severity": "medium",
+        "message": "WMB \u25bc value: 67% \u2192 48% (-19%)"
+      },
+      {
+        "ticker": "BHP",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.544,
+        "new_score": 0.733,
+        "delta": 0.189,
+        "severity": "medium",
+        "message": "BHP \u25b2 macro: 54% \u2192 73% (+19%)"
+      },
+      {
+        "ticker": "INDA",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.389,
+        "new_score": 0.578,
+        "delta": 0.189,
+        "severity": "medium",
+        "message": "INDA \u25b2 mom: 39% \u2192 58% (+19%)"
+      },
+      {
+        "ticker": "WMB",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.585,
+        "new_score": 0.396,
+        "delta": -0.189,
+        "severity": "medium",
+        "message": "WMB \u25bc contrarian: 58% \u2192 40% (-19%)"
+      },
+      {
+        "ticker": "ARM",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.401,
+        "new_score": 0.214,
+        "delta": -0.187,
+        "severity": "medium",
+        "message": "ARM \u25bc mom: 40% \u2192 21% (-19%)"
+      },
+      {
+        "ticker": "USDTHB=X",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.979,
+        "new_score": 0.793,
+        "delta": -0.186,
+        "severity": "medium",
+        "message": "USDTHB=X \u25bc contrarian: 98% \u2192 79% (-19%)"
+      },
+      {
+        "ticker": "HCA",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.724,
+        "new_score": 0.538,
+        "delta": -0.186,
+        "severity": "medium",
+        "message": "HCA \u25bc macro: 72% \u2192 54% (-19%)"
+      },
+      {
+        "ticker": "MCK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.841,
+        "new_score": 0.655,
+        "delta": -0.186,
+        "severity": "medium",
+        "message": "MCK \u25bc macro: 84% \u2192 66% (-19%)"
+      },
+      {
+        "ticker": "GILD",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.915,
+        "new_score": 0.73,
+        "delta": -0.185,
+        "severity": "medium",
+        "message": "GILD \u25bc macro: 92% \u2192 73% (-19%)"
+      },
+      {
+        "ticker": "LMT",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.674,
+        "new_score": 0.489,
+        "delta": -0.185,
+        "severity": "medium",
+        "message": "LMT \u25bc contrarian: 67% \u2192 49% (-19%)"
+      },
+      {
+        "ticker": "GDXJ",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.329,
+        "new_score": 0.514,
+        "delta": 0.185,
+        "severity": "medium",
+        "message": "GDXJ \u25b2 longterm: 33% \u2192 51% (+18%)"
+      },
+      {
+        "ticker": "EWM",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.922,
+        "delta": 0.184,
+        "severity": "medium",
+        "message": "EWM \u25b2 contrarian: 74% \u2192 92% (+18%)"
+      },
+      {
+        "ticker": "MLPX",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.976,
+        "new_score": 0.793,
+        "delta": -0.183,
+        "severity": "medium",
+        "message": "MLPX \u25bc contrarian: 98% \u2192 79% (-18%)"
+      },
+      {
+        "ticker": "FLR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.335,
+        "new_score": 0.517,
+        "delta": 0.182,
+        "severity": "medium",
+        "message": "FLR \u25b2 macro: 34% \u2192 52% (+18%)"
+      },
+      {
+        "ticker": "IBM",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.729,
+        "new_score": 0.547,
+        "delta": -0.182,
+        "severity": "medium",
+        "message": "IBM \u25bc macro: 73% \u2192 55% (-18%)"
+      },
+      {
+        "ticker": "COST",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.499,
+        "new_score": 0.681,
+        "delta": 0.182,
+        "severity": "medium",
+        "message": "COST \u25b2 mom: 50% \u2192 68% (+18%)"
+      },
+      {
+        "ticker": "EW",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.732,
+        "new_score": 0.55,
+        "delta": -0.182,
+        "severity": "medium",
+        "message": "EW \u25bc macro: 73% \u2192 55% (-18%)"
+      },
+      {
+        "ticker": "AMAT",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.378,
+        "new_score": 0.196,
+        "delta": -0.182,
+        "severity": "medium",
+        "message": "AMAT \u25bc mom: 38% \u2192 20% (-18%)"
+      },
+      {
+        "ticker": "VMC",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.468,
+        "new_score": 0.649,
+        "delta": 0.181,
+        "severity": "medium",
+        "message": "VMC \u25b2 macro: 47% \u2192 65% (+18%)"
+      },
+      {
+        "ticker": "WIT",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.587,
+        "new_score": 0.768,
+        "delta": 0.181,
+        "severity": "medium",
+        "message": "WIT \u25b2 mom: 59% \u2192 77% (+18%)"
+      },
+      {
+        "ticker": "AUDUSD=X",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.602,
+        "new_score": 0.422,
+        "delta": -0.18,
+        "severity": "medium",
+        "message": "AUDUSD=X \u25bc mom: 60% \u2192 42% (-18%)"
+      },
+      {
+        "ticker": "ELV",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.703,
+        "new_score": 0.883,
+        "delta": 0.18,
+        "severity": "medium",
+        "message": "ELV \u25b2 contrarian: 70% \u2192 88% (+18%)"
+      },
+      {
+        "ticker": "LMT",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.846,
+        "new_score": 0.667,
+        "delta": -0.179,
+        "severity": "medium",
+        "message": "LMT \u25bc value: 85% \u2192 67% (-18%)"
+      },
+      {
+        "ticker": "BZ=F",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.965,
+        "new_score": 0.787,
+        "delta": -0.178,
+        "severity": "medium",
+        "message": "BZ=F \u25bc contrarian: 96% \u2192 79% (-18%)"
+      },
+      {
+        "ticker": "600519.SS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.507,
+        "new_score": 0.684,
+        "delta": 0.177,
+        "severity": "medium",
+        "message": "600519.SS \u25b2 mom: 51% \u2192 68% (+18%)"
+      },
+      {
+        "ticker": "EPI",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.36,
+        "new_score": 0.536,
+        "delta": 0.176,
+        "severity": "medium",
+        "message": "EPI \u25b2 mom: 36% \u2192 54% (+18%)"
+      },
+      {
+        "ticker": "1299.HK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.339,
+        "new_score": 0.515,
+        "delta": 0.176,
+        "severity": "medium",
+        "message": "1299.HK \u25b2 mom: 34% \u2192 52% (+18%)"
+      },
+      {
+        "ticker": "O",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.324,
+        "new_score": 0.5,
+        "delta": 0.176,
+        "severity": "medium",
+        "message": "O \u25b2 mom: 32% \u2192 50% (+18%)"
+      },
+      {
+        "ticker": "CRDO",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.218,
+        "new_score": 0.042,
+        "delta": -0.176,
+        "severity": "medium",
+        "message": "CRDO \u25bc mom: 22% \u2192 4% (-18%)"
+      },
+      {
+        "ticker": "AOT.BK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.625,
+        "new_score": 0.801,
+        "delta": 0.176,
+        "severity": "medium",
+        "message": "AOT.BK \u25b2 mom: 62% \u2192 80% (+18%)"
+      },
+      {
+        "ticker": "JCI",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.726,
+        "new_score": 0.55,
+        "delta": -0.176,
+        "severity": "medium",
+        "message": "JCI \u25bc longterm: 73% \u2192 55% (-18%)"
+      },
+      {
+        "ticker": "OKTA",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.382,
+        "new_score": 0.207,
+        "delta": -0.175,
+        "severity": "medium",
+        "message": "OKTA \u25bc contrarian: 38% \u2192 21% (-18%)"
+      },
+      {
+        "ticker": "FSLR",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.194,
+        "new_score": 0.369,
+        "delta": 0.175,
+        "severity": "medium",
+        "message": "FSLR \u25b2 macro: 19% \u2192 37% (+18%)"
+      },
+      {
+        "ticker": "ASML",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.59,
+        "new_score": 0.416,
+        "delta": -0.174,
+        "severity": "medium",
+        "message": "ASML \u25bc mom: 59% \u2192 42% (-17%)"
+      },
+      {
+        "ticker": "AMAT",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.385,
+        "new_score": 0.213,
+        "delta": -0.172,
+        "severity": "medium",
+        "message": "AMAT \u25bc macro: 38% \u2192 21% (-17%)"
+      },
+      {
+        "ticker": "HPE",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.976,
+        "new_score": 0.804,
+        "delta": -0.172,
+        "severity": "medium",
+        "message": "HPE \u25bc mom: 98% \u2192 80% (-17%)"
+      },
+      {
+        "ticker": "SEZL",
+        "type": "move",
+        "sleeve": "quality",
+        "old_score": 0.369,
+        "new_score": 0.539,
+        "delta": 0.17,
+        "severity": "medium",
+        "message": "SEZL \u25b2 quality: 37% \u2192 54% (+17%)"
+      },
+      {
+        "ticker": "CIBR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.914,
+        "new_score": 0.744,
+        "delta": -0.17,
+        "severity": "medium",
+        "message": "CIBR \u25bc mom: 91% \u2192 74% (-17%)"
+      },
+      {
+        "ticker": "GULF.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.671,
+        "new_score": 0.841,
+        "delta": 0.17,
+        "severity": "medium",
+        "message": "GULF.BK \u25b2 macro: 67% \u2192 84% (+17%)"
+      },
+      {
+        "ticker": "VNM",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.738,
+        "new_score": 0.907,
+        "delta": 0.169,
+        "severity": "medium",
+        "message": "VNM \u25b2 contrarian: 74% \u2192 91% (+17%)"
+      },
+      {
+        "ticker": "MU",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.388,
+        "new_score": 0.219,
+        "delta": -0.169,
+        "severity": "medium",
+        "message": "MU \u25bc contrarian: 39% \u2192 22% (-17%)"
+      },
+      {
+        "ticker": "DBC",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.962,
+        "new_score": 0.793,
+        "delta": -0.169,
+        "severity": "medium",
+        "message": "DBC \u25bc contrarian: 96% \u2192 79% (-17%)"
+      },
+      {
+        "ticker": "LMT",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.776,
+        "new_score": 0.608,
+        "delta": -0.168,
+        "severity": "medium",
+        "message": "LMT \u25bc mom: 78% \u2192 61% (-17%)"
+      },
+      {
+        "ticker": "FSLR",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.362,
+        "new_score": 0.53,
+        "delta": 0.168,
+        "severity": "medium",
+        "message": "FSLR \u25b2 value: 36% \u2192 53% (+17%)"
+      },
+      {
+        "ticker": "VRTX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.903,
+        "new_score": 0.736,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "VRTX \u25bc macro: 90% \u2192 74% (-17%)"
+      },
+      {
+        "ticker": "CRDO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.209,
+        "new_score": 0.042,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "CRDO \u25bc macro: 21% \u2192 4% (-17%)"
+      },
+      {
+        "ticker": "S",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.503,
+        "new_score": 0.336,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "S \u25bc longterm: 50% \u2192 34% (-17%)"
+      },
+      {
+        "ticker": "CL=F",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.897,
+        "new_score": 0.73,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "CL=F \u25bc contrarian: 90% \u2192 73% (-17%)"
+      },
+      {
+        "ticker": "PYPL",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.752,
+        "new_score": 0.919,
+        "delta": 0.167,
+        "severity": "medium",
+        "message": "PYPL \u25b2 mom: 75% \u2192 92% (+17%)"
+      },
+      {
+        "ticker": "LRCX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.333,
+        "new_score": 0.166,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "LRCX \u25bc mom: 33% \u2192 17% (-17%)"
+      },
+      {
+        "ticker": "VLTO",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.888,
+        "new_score": 0.721,
+        "delta": -0.167,
+        "severity": "medium",
+        "message": "VLTO \u25bc macro: 89% \u2192 72% (-17%)"
+      },
+      {
+        "ticker": "ISRG",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.478,
+        "new_score": 0.645,
+        "delta": 0.167,
+        "severity": "medium",
+        "message": "ISRG \u25b2 mom: 48% \u2192 64% (+17%)"
+      },
+      {
+        "ticker": "TM",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.67,
+        "new_score": 0.836,
+        "delta": 0.166,
+        "severity": "medium",
+        "message": "TM \u25b2 value: 67% \u2192 84% (+17%)"
+      },
+      {
+        "ticker": "0700.HK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.165,
+        "new_score": 0.331,
+        "delta": 0.166,
+        "severity": "medium",
+        "message": "0700.HK \u25b2 mom: 16% \u2192 33% (+17%)"
+      },
+      {
+        "ticker": "PDBC",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.959,
+        "new_score": 0.793,
+        "delta": -0.166,
+        "severity": "medium",
+        "message": "PDBC \u25bc contrarian: 96% \u2192 79% (-17%)"
+      },
+      {
+        "ticker": "601012.SS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.136,
+        "new_score": 0.301,
+        "delta": 0.165,
+        "severity": "medium",
+        "message": "601012.SS \u25b2 mom: 14% \u2192 30% (+16%)"
+      },
+      {
+        "ticker": "J",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.841,
+        "new_score": 0.676,
+        "delta": -0.165,
+        "severity": "medium",
+        "message": "J \u25bc contrarian: 84% \u2192 68% (-16%)"
+      },
+      {
+        "ticker": "ROK",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.543,
+        "new_score": 0.379,
+        "delta": -0.164,
+        "severity": "medium",
+        "message": "ROK \u25bc value: 54% \u2192 38% (-16%)"
+      },
+      {
+        "ticker": "PNR",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.369,
+        "new_score": 0.533,
+        "delta": 0.164,
+        "severity": "medium",
+        "message": "PNR \u25b2 mom: 37% \u2192 53% (+16%)"
+      },
+      {
+        "ticker": "AEM",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.452,
+        "new_score": 0.616,
+        "delta": 0.164,
+        "severity": "medium",
+        "message": "AEM \u25b2 value: 45% \u2192 62% (+16%)"
+      },
+      {
+        "ticker": "SOXX",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.806,
+        "new_score": 0.643,
+        "delta": -0.163,
+        "severity": "medium",
+        "message": "SOXX \u25bc longterm: 81% \u2192 64% (-16%)"
+      },
+      {
+        "ticker": "CPALL.BK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.459,
+        "new_score": 0.622,
+        "delta": 0.163,
+        "severity": "medium",
+        "message": "CPALL.BK \u25b2 macro: 46% \u2192 62% (+16%)"
+      },
+      {
+        "ticker": "NEE",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.363,
+        "new_score": 0.524,
+        "delta": 0.161,
+        "severity": "medium",
+        "message": "NEE \u25b2 mom: 36% \u2192 52% (+16%)"
+      },
+      {
+        "ticker": "601012.SS",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.076,
+        "new_score": 0.237,
+        "delta": 0.161,
+        "severity": "medium",
+        "message": "601012.SS \u25b2 macro: 8% \u2192 24% (+16%)"
+      },
+      {
+        "ticker": "MRVL",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.956,
+        "new_score": 0.796,
+        "delta": -0.16,
+        "severity": "medium",
+        "message": "MRVL \u25bc longterm: 96% \u2192 80% (-16%)"
+      },
+      {
+        "ticker": "META",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.618,
+        "new_score": 0.778,
+        "delta": 0.16,
+        "severity": "medium",
+        "message": "META \u25b2 longterm: 62% \u2192 78% (+16%)"
+      },
+      {
+        "ticker": "HG=F",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.697,
+        "new_score": 0.856,
+        "delta": 0.159,
+        "severity": "medium",
+        "message": "HG=F \u25b2 macro: 70% \u2192 86% (+16%)"
+      },
+      {
+        "ticker": "KMI",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.761,
+        "new_score": 0.602,
+        "delta": -0.159,
+        "severity": "medium",
+        "message": "KMI \u25bc mom: 76% \u2192 60% (-16%)"
+      },
+      {
+        "ticker": "FLEX",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.297,
+        "new_score": 0.138,
+        "delta": -0.159,
+        "severity": "medium",
+        "message": "FLEX \u25bc macro: 30% \u2192 14% (-16%)"
+      },
+      {
+        "ticker": "BKR",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.468,
+        "new_score": 0.309,
+        "delta": -0.159,
+        "severity": "medium",
+        "message": "BKR \u25bc longterm: 47% \u2192 31% (-16%)"
+      },
+      {
+        "ticker": "S",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.441,
+        "new_score": 0.282,
+        "delta": -0.159,
+        "severity": "medium",
+        "message": "S \u25bc contrarian: 44% \u2192 28% (-16%)"
+      },
+      {
+        "ticker": "ROK",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.724,
+        "new_score": 0.565,
+        "delta": -0.159,
+        "severity": "medium",
+        "message": "ROK \u25bc longterm: 72% \u2192 56% (-16%)"
+      },
+      {
+        "ticker": "REGN",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.879,
+        "new_score": 0.721,
+        "delta": -0.158,
+        "severity": "medium",
+        "message": "REGN \u25bc contrarian: 88% \u2192 72% (-16%)"
+      },
+      {
+        "ticker": "FCX",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.643,
+        "new_score": 0.485,
+        "delta": -0.158,
+        "severity": "medium",
+        "message": "FCX \u25bc mom: 64% \u2192 48% (-16%)"
+      },
+      {
+        "ticker": "FXI",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.289,
+        "new_score": 0.446,
+        "delta": 0.157,
+        "severity": "medium",
+        "message": "FXI \u25b2 mom: 29% \u2192 45% (+16%)"
+      },
+      {
+        "ticker": "AMZN",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.588,
+        "new_score": 0.744,
+        "delta": 0.156,
+        "severity": "medium",
+        "message": "AMZN \u25b2 value: 59% \u2192 74% (+16%)"
+      },
+      {
+        "ticker": "INFY.NS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.513,
+        "new_score": 0.669,
+        "delta": 0.156,
+        "severity": "medium",
+        "message": "INFY.NS \u25b2 mom: 51% \u2192 67% (+16%)"
+      },
+      {
+        "ticker": "2318.HK",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.206,
+        "new_score": 0.361,
+        "delta": 0.155,
+        "severity": "medium",
+        "message": "2318.HK \u25b2 mom: 21% \u2192 36% (+16%)"
+      },
+      {
+        "ticker": "AUDUSD=X",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.947,
+        "new_score": 0.793,
+        "delta": -0.154,
+        "severity": "medium",
+        "message": "AUDUSD=X \u25bc contrarian: 95% \u2192 79% (-15%)"
+      },
+      {
+        "ticker": "GSAT",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.596,
+        "new_score": 0.75,
+        "delta": 0.154,
+        "severity": "medium",
+        "message": "GSAT \u25b2 mom: 60% \u2192 75% (+15%)"
+      },
+      {
+        "ticker": "TCS.NS",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.534,
+        "new_score": 0.687,
+        "delta": 0.153,
+        "severity": "medium",
+        "message": "TCS.NS \u25b2 mom: 53% \u2192 69% (+15%)"
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.303,
+        "new_score": 0.456,
+        "delta": 0.153,
+        "severity": "medium",
+        "message": "HDFCBANK.NS \u25b2 contrarian: 30% \u2192 46% (+15%)"
+      },
+      {
+        "ticker": "JCI",
+        "type": "move",
+        "sleeve": "value",
+        "old_score": 0.801,
+        "new_score": 0.648,
+        "delta": -0.153,
+        "severity": "medium",
+        "message": "JCI \u25bc value: 80% \u2192 65% (-15%)"
+      },
+      {
+        "ticker": "ACM",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.215,
+        "new_score": 0.367,
+        "delta": 0.152,
+        "severity": "medium",
+        "message": "ACM \u25b2 mom: 22% \u2192 37% (+15%)"
+      },
+      {
+        "ticker": "SOXQ",
+        "type": "move",
+        "sleeve": "longterm",
+        "old_score": 0.759,
+        "new_score": 0.607,
+        "delta": -0.152,
+        "severity": "medium",
+        "message": "SOXQ \u25bc longterm: 76% \u2192 61% (-15%)"
+      },
+      {
+        "ticker": "AEM",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.247,
+        "new_score": 0.399,
+        "delta": 0.152,
+        "severity": "medium",
+        "message": "AEM \u25b2 contrarian: 25% \u2192 40% (+15%)"
+      },
+      {
+        "ticker": "TM",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.438,
+        "new_score": 0.589,
+        "delta": 0.151,
+        "severity": "medium",
+        "message": "TM \u25b2 contrarian: 44% \u2192 59% (+15%)"
+      },
+      {
+        "ticker": "SPG",
+        "type": "move",
+        "sleeve": "mom",
+        "old_score": 0.732,
+        "new_score": 0.883,
+        "delta": 0.151,
+        "severity": "medium",
+        "message": "SPG \u25b2 mom: 73% \u2192 88% (+15%)"
+      },
+      {
+        "ticker": "SBLK",
+        "type": "move",
+        "sleeve": "macro",
+        "old_score": 0.791,
+        "new_score": 0.64,
+        "delta": -0.151,
+        "severity": "medium",
+        "message": "SBLK \u25bc macro: 79% \u2192 64% (-15%)"
+      },
+      {
+        "ticker": "SYK",
+        "type": "move",
+        "sleeve": "contrarian",
+        "old_score": 0.347,
+        "new_score": 0.498,
+        "delta": 0.151,
+        "severity": "medium",
+        "message": "SYK \u25b2 contrarian: 35% \u2192 50% (+15%)"
+      },
+      {
+        "type": "market_dip",
+        "severity": "medium",
+        "message": "S&P 500 dipped -2.7%: 7580 \u2192 7377",
+        "metric": "sp500",
+        "old": 7580.0698,
+        "new": 7376.8599
+      }
+    ],
+    "low": []
+  }
+}
